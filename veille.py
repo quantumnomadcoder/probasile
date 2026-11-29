@@ -49,6 +49,9 @@ TEXTES_DEFAUT = [
      "DIR2008-115"),
     ("LOI-CCE-2026", "justel", "https://www.ejustice.just.fgov.be/eli/loi/2026/06/17/2026004052/justel",
      "Loi du 17 juin 2026 relative au Conseil du contentieux des étrangers", "LOI-CCE-2026"),
+    ("LOI-DONNEES-OE-2026", "justel", "https://www.ejustice.just.fgov.be/eli/loi/2026/11/12/2026008461/justel",
+     "Loi du 12 novembre 2026 relative aux traitements de données à caractère personnel par l'Office des étrangers",
+     "LOI-DONNEES-OE-2026"),
     ("PAYS-SURS", "pays_surs", "LOI1980",
      "Arrêté royal établissant la liste des pays d'origine sûrs (art. 57/6/1, § 3, de la loi du 15 décembre 1980)", ""),
 ]
@@ -478,7 +481,7 @@ def texte_pdf(chemin):
 # ---------------------------------------------------------------------------------------------------
 # Textes ajoutés à la liste par défaut après la version 1.0 : ajoutés une seule fois au fichier de
 # l'utilisateur (s'il les retire ensuite, ils ne reviennent pas).
-TEXTES_AJOUTES = ["LOI-CCE-2026", "REG2026-2280", "DIR2008-115"]
+TEXTES_AJOUTES = ["LOI-CCE-2026", "REG2026-2280", "DIR2008-115", "LOI-DONNEES-OE-2026"]
 
 
 def chemin_textes(base):

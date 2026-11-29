@@ -30,9 +30,303 @@ aux utilisateurs qu'une nouvelle version existe.
 
 Une version néerlandaise et une version allemande de ce bulletin suivent ci-dessous, après la version française : [Nederlandse versie](#nederlandse-versie) · [Deutsche Fassung](#deutsche-fassung).
 
-Version du programme : 1.2.0
+Version du programme : 1.2.2
 
 Ce bulletin est rédigé par des juristes. Il explique en langage courant ce qui change dans le droit des étrangers et quels blocs de Probasile relire. Dans le programme : onglet **Rédaction → Vérifier la législation… → Lire le bulletin**. Les textes officiels font foi ; les textes sont désignés par leur nom officiel, suivi entre parenthèses de leur repère dans Probasile. Les repères entre doubles crochets (par exemple, pour l'article 61, § 5, c), du règlement (UE) 2024/1348 : `[[REG2024-1348, art. 61, §5, c)]]`) se collent tels quels dans un texte Probasile.
+
+## 2026-11-29 | Entretien d'asile : enregistrement audio et vidéoconférence, ce que la loi permet et ce qu'elle interdit
+Textes : Loi du 12 novembre 2026 relative aux traitements de données à caractère personnel par la Direction générale Office des étrangers, M.B., 25 novembre 2026, p. 61938 (LOI-DONNEES-OE-2026), art. 43 à 47 et 49 ; Loi du 15 décembre 1980 sur l’accès au territoire, le séjour, l’établissement et l’éloignement des étrangers, M.B., 31 décembre 1980 (LOI1980), art. 51/5/4, 51/10/1, 57/5quinquies, 57/5sexies et 57/11/1 ; Règlement (UE) 2024/1348 du Parlement européen et du Conseil du 14 mai 2024 instituant une procédure commune en matière de protection internationale dans l’Union et abrogeant la directive 2013/32/UE, J.O.U.E., L, 2024/1348, 22 mai 2024 (REG2024-1348), art. 13, 14 et 72 ; Règlement (UE) 2016/679 du Parlement européen et du Conseil du 27 avril 2016 relatif à la protection des personnes physiques à l’égard du traitement des données à caractère personnel et à la libre circulation de ces données, et abrogeant la directive 95/46/CE (règlement général sur la protection des données), J.O.U.E., L 119, 4 mai 2016, p. 1 (RGPD), art. 5, 12, 15, 77 et 79  
+Blocs : Entretien personnel : enregistrement audio, accès et vidéoconférence  
+Importance : haute  
+Lien : https://www.ejustice.just.fgov.be/eli/loi/2026/11/12/2026008461/moniteur
+
+**De quoi s'agit-il ?** La loi du 12 novembre 2026 sur les données traitées par l'Office des étrangers (voir l'information suivante) modifie aussi la procédure d'asile. Ses articles 43 à 46 organisent l'enregistrement audio de l'entretien personnel et l'entretien par vidéoconférence, à l'Office des étrangers et au Commissariat général aux réfugiés et aux apatrides (CGRA).
+
+**En vigueur depuis le 25 novembre 2026.** Les articles 43 à 46 sont entrés en vigueur le jour de la publication de la loi au Moniteur belge (article 49, alinéa 3). Le reste de la loi entre en vigueur le 5 décembre 2026.
+
+Quatre articles de la loi du 15 décembre 1980 sont concernés :
+
+- article 57/5quinquies (remplacé) : enregistrement audio de l'entretien au CGRA ;
+- article 57/5sexies (remplacé) : vidéoconférence au CGRA ;
+- article 51/5/4 (nouveau) : enregistrement audio de l'entretien à l'Office des étrangers, dans la procédure qui détermine l'État responsable de la demande (« Dublin ») ;
+- article 51/10/1 (nouveau) : vidéoconférence à l'Office des étrangers, pour la déclaration, le questionnaire et l'entretien.
+
+**« État responsable » : de quoi parle-t-on ?** Avant d'examiner une demande d'asile, l'Office des étrangers vérifie quel pays européen doit la traiter. C'est la procédure dite « Dublin » (règlement (UE) 2024/1351). Si un autre pays est responsable, par exemple celui qui a délivré un visa à la personne ou celui où elle a déjà demandé l'asile, la Belgique peut l'y transférer. Si « la Belgique est responsable », c'est elle qui examine la demande : le dossier passe alors de l'Office des étrangers au CGRA.
+
+**L'enregistrement audio au CGRA (article 57/5quinquies).**
+
+- L'entretien est enregistré en audio. Il n'y a jamais d'enregistrement vidéo. L'enregistrement est ajouté au dossier du demandeur (§ 1er).
+- Deux usages seulement sont permis : « vérifier la qualité de la transcription écrite de l'entretien personnel en cas de doute à cet égard », et « servir, le cas échéant, de moyen de preuve d'un tel défaut de qualité dans le cadre ou en vue de l'introduction d'un recours » (§ 2, alinéa 1er). S'y ajoute la gestion technique du système (§ 2, alinéa 2).
+- Tout le reste est interdit : l'enregistrement et ses métadonnées « ne sont pas traités à d'autres fins ». La loi cite trois interdictions : évaluer le personnel du CGRA, développer ou entraîner des systèmes de reconnaissance vocale ou de traduction automatiques, et établir la transcription de l'entretien à partir de l'enregistrement (§ 2, alinéa 3).
+- Le demandeur est informé à l'avance de l'enregistrement, de son but, des autres éléments essentiels du traitement de ses données et des mesures de confidentialité (§ 3).
+- L'accès : le demandeur a accès à l'enregistrement au CGRA « en vue d'introduire un recours », puis au Conseil du contentieux des étrangers pendant le recours (article 2.19 de la loi du 17 juin 2026). L'accès au CGRA doit être donné « dans un délai permettant au demandeur de se prévaloir de l'enregistrement audio dans le cadre de son recours ». Les modalités sont renvoyées à un arrêté royal (§ 4).
+- Qui peut écouter l'enregistrement : le demandeur, son avocat, son tuteur ou sa personne de confiance ; le Conseil du contentieux des étrangers et, en cas de litige, le Conseil d'État ; les membres habilités du personnel du CGRA pour qui c'est nécessaire ; le délégué à la protection des données et le conseiller en sécurité de l'information du CGRA ; l'Autorité de protection des données (§ 5, alinéa 4). La liste est fermée (« Seules les personnes suivantes ont accès »).
+- Le prestataire technique n'a accès qu'aux métadonnées (date, heures, durée, référence du dossier), jamais au contenu. Chaque accès est consigné (§ 5, alinéas 5 à 7).
+- Conservation : dix ans à partir de la décision définitive sur la demande. Destruction à l'expiration de ce délai, ou dès que le CGRA apprend que la personne a acquis la nationalité d'un État membre (§ 6).
+
+**L'enregistrement audio à l'Office des étrangers (article 51/5/4).** Les règles sont proches, mais moins protectrices sur trois points.
+
+- Le but est plus étroit : « vérifier l'exactitude du résumé écrit de l'entretien personnel en cas de doute à ce sujet » (§ 2). La loi ne dit pas ici que l'enregistrement sert de preuve dans un recours.
+- L'accès n'a pas de garantie propre. Il passe par la législation sur la transparence administrative et par l'article 15 du RGPD (§ 4). Il y a donc bien un délai, mais c'est le délai général : une réponse « dans les meilleurs délais et en tout état de cause dans un délai d'un mois », prolongeable de deux mois (RGPD, article 12, § 3). La loi ne garantit pas ici, comme elle le fait pour le CGRA, un accès à temps pour le recours.
+- La loi fixe quand l'enregistrement est effacé, et il peut l'être très vite (§ 6). En règle générale, il est conservé cinq ans à partir de la décision définitive qui désigne l'État responsable. Mais si la Belgique est responsable, il est effacé dès que le dossier est transmis au CGRA. Et s'il est déjà établi, à la fin de l'entretien, que la Belgique est responsable, il n'est pas conservé du tout. Dans ces deux cas, la preuve de ce qui a été dit à l'Office disparaît avant même l'entretien au CGRA.
+- Les mêmes interdictions s'appliquent : pas d'évaluation du personnel, pas d'entraînement de systèmes automatiques, pas de rédaction du résumé à partir de l'enregistrement (§ 2, alinéa 3). Seuls les membres habilités du personnel de l'Office, son délégué à la protection des données et son conseiller en sécurité y ont accès. S'y ajoutent le demandeur, les autorités de contrôle et les accès prévus par « toute autre disposition légale » (§ 5, alinéas 4 et 5). Cette dernière réserve n'existe pas pour le CGRA : elle rend la liste moins fermée à l'Office.
+
+**La vidéoconférence (articles 57/5sexies et 51/10/1).**
+
+- Elle est l'exception : « L'entretien personnel a lieu par vidéoconférence uniquement à titre exceptionnel », dans des « circonstances dûment justifiées » (§ 1er). Le règlement (UE) 2024/1348 ne l'admet lui aussi qu'« à titre dérogatoire » et « dans des circonstances dûment justifiées » (article 13, § 10).
+- La loi cite quatre cas : la protection de la santé publique ; un demandeur trop vulnérable pour se déplacer ou, pour des raisons de santé ou familiales, pour se présenter à un entretien ; un demandeur en détention ; la participation à distance d'un interprète spécialisé. La liste commence par « notamment » : elle n'est donc pas fermée.
+- Les circonstances qui justifient la vidéoconférence doivent être consignées dans le dossier (§ 1er).
+- Si la vidéoconférence est envisagée à cause de difficultés invoquées par le demandeur lui-même, elle n'a lieu qu'à sa demande (§ 2, alinéa 1er).
+- Dans les autres cas, le demandeur peut s'y opposer par écrit, dans la langue de la procédure, dans un délai fixé par arrêté royal (§ 2, alinéa 2). Si le motif est jugé valable, il est convoqué à une date ultérieure, ou des renseignements lui sont demandés par écrit (§ 3).
+- Si l'on constate pendant l'entretien que la vidéoconférence ne convient pas, l'entretien est poursuivi à une date ultérieure ou complété par écrit (§ 4).
+- Quatre garanties doivent être assurées (§ 5) : participer effectivement et suivre tout le déroulement ; s'exprimer, être vu et entendu « sans obstacles techniques », avec « les mêmes droits » qu'en présence physique ; communiquer « de manière effective et confidentielle » avec son avocat ou la personne qui assiste ; se voir et s'entendre pendant tout l'entretien.
+- Les images et les sons sont chiffrés de bout en bout. Le prestataire technique n'y a pas accès (§ 7). La vidéoconférence n'est ni enregistrée ni conservée : seul l'enregistrement audio de l'entretien subsiste (§ 8, alinéa 1er).
+- Les données techniques de connexion (adresse électronique ou nom d'utilisateur, adresse IP, adresse MAC, nom du réseau, date, heures, durée, interruptions, qualité de la connexion) sont conservées trente jours. Si le demandeur ou son avocat conteste le déroulement de la vidéoconférence dans ce délai, elles sont conservées jusqu'à la décision définitive et, en cas de recours qui conteste ce déroulement, jusqu'à la fin du recours (§ 6, alinéa 4, et § 8, alinéa 2).
+- La convocation annonce la vidéoconférence et informe sur le traitement des données (§ 9). Une différence à relever : à l'Office des étrangers, la convocation doit aussi mentionner la possibilité de s'opposer et le délai pour le faire (article 51/10/1, § 9). L'article 57/5sexies, § 9, ne le prévoit pas pour le CGRA. Attention à ne pas mal lire cette différence : le droit de s'opposer existe aussi au CGRA (article 57/5sexies, § 2, alinéa 2). Seule l'obligation de le rappeler dans la convocation manque. Le demandeur risque donc de ne pas savoir qu'il a ce droit : il faut y penser pour lui et écrire sans attendre.
+
+**Ce qu'il faut surveiller, et comment défendre la personne.**
+
+1. Demander l'accès à l'enregistrement tout de suite, par écrit. Le délai de recours est court (30, 10 ou 5 jours selon la procédure : voir l'information du 29 septembre 2026). Un accès qui arrive après ce délai ne sert à rien. La loi impose un accès « dans un délai permettant au demandeur de se prévaloir de l'enregistrement » (article 57/5quinquies, § 4). Le RGPD donne en plus le droit d'obtenir une copie de ses données, « dans les meilleurs délais » et au plus tard dans un délai d'un mois (articles 12, § 3, et 15, §§ 1er et 3). Un refus ou un retard touche au droit à un recours effectif (article 47 de la Charte des droits fondamentaux).
+2. Ne pas attendre l'arrêté royal. Les modalités d'accès au CGRA et le délai d'opposition à la vidéoconférence doivent être fixés par arrêté royal. Nous n'avons pas connaissance d'un tel arrêté au 29 novembre 2026. L'absence d'arrêté ne suspend pas les droits : ils sont dans la loi, et dans le règlement (UE) 2024/1348, directement applicable : « L'accès à l'enregistrement est aussi fourni dans le cadre de la procédure de recours » (article 14, § 6).
+3. En cas de désaccord sur ce qui a été dit, l'enregistrement l'emporte sur la transcription : « En cas de doute quant aux déclarations faites par le demandeur pendant l'entretien individuel, l'enregistrement audio prévaut » (règlement (UE) 2024/1348, article 14, § 4). Si la décision reproche une contradiction ou une imprécision, vérifier d'abord si elle figure dans l'enregistrement ou seulement dans la transcription ou la traduction.
+4. Corriger la transcription sans attendre d'y être invité. En principe, le CGRA doit faire deux choses après l'entretien : donner au demandeur la possibilité de corriger les erreurs de la transcription (traduction, malentendu, erreur de fait), et lui demander de confirmer qu'elle reflète bien ce qu'il a dit (règlement (UE) 2024/1348, article 14, §§ 3 et 4). Mais le règlement supprime ces deux obligations quand le droit national permet d'utiliser l'enregistrement comme preuve dans le recours (article 14, § 5, a)). Or la nouvelle loi belge le permet. Le CGRA peut donc soutenir qu'il n'a plus à inviter le demandeur à relire et à corriger la transcription avant de décider. Le risque : les erreurs n'apparaissent qu'après une décision négative, au stade du recours, avec un délai court. Il faut donc demander la transcription dès la fin de l'entretien et envoyer ses corrections par écrit avant la décision, sans attendre une invitation. L'accès à la transcription reste dû « le plus rapidement possible après l'entretien et, en tout état de cause, en temps utile » avant la décision (article 14, § 6).
+5. À l'Office des étrangers, agir encore plus vite. L'enregistrement peut être effacé dès la transmission du dossier au CGRA, ou ne pas être conservé du tout. Si le résumé écrit de l'entretien est inexact, le signaler par écrit immédiatement et demander l'accès à l'enregistrement et sa conservation.
+6. Surveiller les usages interdits. La transcription ne peut pas être produite à partir de l'enregistrement, et encore moins par un logiciel de reconnaissance vocale. L'enregistrement ne peut pas servir à entraîner un système automatique ni à évaluer le personnel. Tout usage hors des buts fixés par la loi est une violation de la loi et du principe de limitation des finalités (RGPD, article 5, § 1er, b)). Voies possibles : réclamation auprès de l'Autorité de protection des données (RGPD, article 77) et recours en justice (RGPD, article 79).
+7. Demander qui a eu accès. Chaque accès est consigné. La personne peut demander à qui ses données ont été communiquées (RGPD, article 15, § 1er, c)). Au CGRA, l'enregistrement ne peut aller à personne en dehors de la liste légale. En aucun cas il ne peut être transmis aux autorités du pays d'origine.
+8. Vidéoconférence : demander par écrit les « circonstances dûment justifiées » consignées au dossier, et s'opposer par écrit si elle ne convient pas (traumatisme, difficulté à se confier devant un écran, besoin de la présence de l'avocat ou de l'interprète, absence de local confidentiel, matériel insuffisant). Le risque le plus sérieux concerne les personnes détenues : la détention est citée comme motif, mais elle ne supprime ni le caractère exceptionnel de la vidéoconférence, ni les quatre garanties du § 5.
+9. En cas d'incident technique (coupure, son inaudible, interprète mal entendu, impossibilité de parler seul à seul avec l'avocat) : le faire acter pendant l'entretien, puis contester le déroulement par écrit dans les trente jours. Passé ce délai, les données techniques qui prouveraient l'incident sont détruites.
+
+**Dans Probasile.** Un nouveau bloc facultatif, « Entretien personnel : enregistrement audio, accès et vidéoconférence », reprend ces demandes pour une demande de protection internationale. Il n'est pas coché par défaut. Il se trouve dans « Choisir les blocs… », sous « La demande ».
+
+**Vérifications.** Les articles de la loi du 12 novembre 2026 ont été lus dans le Moniteur belge du 25 novembre 2026 (pages 61938 à 61959). Les articles 13, 14 et 72 du règlement (UE) 2024/1348 ont été relus dans le Journal officiel du 22 mai 2024, et les articles 5, 12, 15, 77 et 79 du RGPD dans le Journal officiel du 4 mai 2016. Les passages entre guillemets sont des citations de ces textes. Le règlement parle d'« entretien individuel », la loi belge d'« entretien personnel » : c'est le même entretien. Le lien ci-dessus est l'adresse officielle (ELI) construite à partir du numéro de la loi ; nous n'avons pas pu l'ouvrir pour la tester.
+
+## 2026-11-29 | Données personnelles à l'Office des étrangers : quelles données, pour qui, combien de temps, et quels droits
+Textes : Loi du 12 novembre 2026 relative aux traitements de données à caractère personnel par la Direction générale Office des étrangers, M.B., 25 novembre 2026, p. 61938 (LOI-DONNEES-OE-2026) ; Règlement (UE) 2016/679 du Parlement européen et du Conseil du 27 avril 2016 relatif à la protection des personnes physiques à l’égard du traitement des données à caractère personnel et à la libre circulation de ces données, et abrogeant la directive 95/46/CE (règlement général sur la protection des données), J.O.U.E., L 119, 4 mai 2016, p. 1 (RGPD), art. 5, 9, 12 à 22, 44 à 49, 77 et 79 ; Loi du 15 décembre 1980 sur l’accès au territoire, le séjour, l’établissement et l’éloignement des étrangers, M.B., 31 décembre 1980 (LOI1980), art. 30bis  
+Importance : haute  
+Lien : https://www.ejustice.just.fgov.be/eli/loi/2026/11/12/2026008461/moniteur
+
+**De quoi s'agit-il ?** Pour la première fois, une loi dit quelles données personnelles l'Office des étrangers peut traiter, sur qui, dans quels buts, à qui il peut les transmettre, combien de temps il les garde, et comment les droits des personnes peuvent être limités. La loi s'applique « sans préjudice » du RGPD et de la loi du 30 juillet 2018 sur la protection des données : ces textes restent pleinement applicables (article 2, § 1er). Si une loi particulière règle déjà un traitement, la nouvelle loi ne s'applique que pour ce que cette loi particulière ne règle pas.
+
+**Entrée en vigueur (article 49).**
+
+- Le 5 décembre 2026 : la loi dans son ensemble (dixième jour après la publication du 25 novembre 2026).
+- Le 25 novembre 2026 : les articles 43 à 46, sur l'enregistrement de l'entretien et la vidéoconférence (voir l'information précédente).
+- À une date que le Roi doit fixer : les articles 11 à 13 et 15 à 18, c'est-à-dire presque toutes les règles sur les durées de conservation. Tant que cet arrêté royal n'est pas pris, ces durées ne sont pas en vigueur. Seuls s'appliquent, dans ce chapitre, l'article 14 (empreintes digitales et images faciales) et l'article 16 (contentieux en cours).
+
+**Les missions qui justifient le traitement (article 4, § 1er).** Six missions : les demandes d'accès et de séjour ; l'enregistrement des demandes de protection internationale et la détermination de l'État responsable ; les demandes de séjour des personnes vulnérables, notamment les victimes de la traite et les mineurs non accompagnés ; l'éloignement ; la gestion des centres fermés et des maisons FITT ; la gestion de centres ouverts d'accueil.
+
+**Les personnes concernées (article 8).** Six catégories :
+
+1. les personnes qui ont demandé un visa ou une autorisation de voyage ;
+2. les personnes qui se présentent aux frontières extérieures ;
+3. les étrangers qui se trouvent en Belgique ou dans un autre État membre ;
+4. les étrangers hors de Belgique sous interdiction d'entrée ;
+5. les personnes en procédure de réinstallation ;
+6. « les Belges et les étrangers ayant un lien familial, professionnel, économique, social ou autre » avec l'une de ces personnes, quand ce lien doit être pris en compte.
+
+Cette sixième catégorie est très large. Elle couvre la famille, l'employeur, le garant, mais aussi la personne qui héberge, celle qui signe une attestation ou un témoignage. Leurs données sont gardées aussi longtemps que celles de l'étranger concerné (article 15). Il est utile de les en avertir.
+
+**Les données (article 6, § 1er).** Dix-neuf catégories :
+
+1. les données d'identification, y compris les images faciales et les empreintes digitales ;
+2. les particularités financières ;
+3. les caractéristiques personnelles ;
+4. les habitudes de vie ;
+5. les données relatives à la personnalité, au caractère ou au comportement ;
+6. la composition du ménage ;
+7. les loisirs et les intérêts ;
+8. les affiliations (autres que professionnelles, politiques ou syndicales) ;
+9. les infractions et les condamnations ;
+10. les habitudes de consommation ;
+11. les caractéristiques du logement ;
+12. la santé, y compris les données génétiques ;
+13. les études et la formation ;
+14. la profession et l'emploi ;
+15. l'origine raciale ou ethnique ;
+16. la vie sexuelle et l'orientation sexuelle ;
+17. les opinions politiques ;
+18. l'affiliation syndicale ;
+19. les convictions philosophiques ou religieuses.
+
+**Les données sensibles (article 4, §§ 2 à 4, et article 7).**
+
+- Origine, opinions politiques, convictions, appartenance syndicale, données génétiques, vie et orientation sexuelles : seulement si c'est nécessaire pour un motif d'intérêt public important fondé sur la législation, ou pour un droit en justice.
+- Données biométriques : seulement pour un motif d'intérêt public important fondé sur la législation.
+- Santé : pour un droit en justice, un motif d'intérêt public important, un diagnostic ou une prise en charge, ou la santé publique. Les données de santé sont traitées « sous la surveillance d'un professionnel des soins de santé » tenu au secret professionnel (article 7). C'est à retenir pour les demandes fondées sur l'article 9ter.
+
+**Les buts (article 9).** Dix-sept finalités : identifier les personnes ; traiter les visas et les autorisations de voyage ; contrôler aux frontières ; contrôler le séjour et décider de l'éloignement et de l'interdiction d'entrée ; traiter les demandes de séjour ; la réinstallation ; la procédure de protection internationale (enregistrement, État responsable, transmission au CGRA, suivi du séjour, demandes de retrait du statut) ; délivrer et retirer les titres de séjour ; organiser le refoulement, l'éloignement et le transfert, y compris l'obtention des documents de voyage et les mesures de contrainte ; suivre les interdictions d'entrée ; infliger et récupérer les amendes ; gérer le contentieux ; lutter contre la fraude à l'identité et les abus de procédure ; récupérer les frais de soins, de séjour et d'éloignement ; rechercher et constater les infractions ; remplir les obligations européennes et internationales. S'y ajoutent les rapports et les statistiques (§ 2).
+
+**À qui l'Office des étrangers peut communiquer des données : la liste complète (article 10, § 1er).** Quarante-huit destinataires ou catégories de destinataires. Chacun ne peut recevoir des données que dans le but indiqué.
+
+1. Les postes diplomatiques ou consulaires d'un autre État membre : délivrance des visas.
+2. Les postes diplomatiques ou consulaires belges : délivrance des visas ; recherche de la solution durable pour un mineur étranger non accompagné dont le tuteur a demandé le séjour.
+3. La Direction générale Affaires consulaires du SPF Affaires étrangères : délivrance des visas.
+4. Les prestataires de services externes avec lesquels la Belgique coopère : délivrance des visas.
+5. Les intermédiaires commerciaux avec lesquels la Belgique coopère : délivrance des visas.
+6. Les autorités de contrôle aux frontières extérieures, belges ou d'un autre État membre : vérification et surveillance ; décisions d'entrée, de refoulement et de maintien ; réception des demandes de protection internationale à la frontière ; décisions contre les transporteurs.
+7. Les transporteurs : contrôle des passagers ; refoulement et éloignement ; sanctions administratives ; récupération des frais.
+8. Les communes : identification ; suivi du séjour, y compris l'éloignement et le maintien éventuels ; demandes de visa ou de séjour ; titres de séjour ; tenue des registres ; notification des décisions.
+9. Les avocats, personnes et autorités qui représentent ou défendent l'État belge devant les juridictions.
+10. Les juridictions saisies d'un recours.
+11. Les centres publics d'action sociale (CPAS) et le SPP Intégration sociale : vérifier que la personne n'est pas une charge pour le système d'aide sociale ; récupérer les frais de séjour et de soins ; récupérer les allocations d'aide sociale.
+12. Les instances de la sécurité sociale : charge pour le système d'aide sociale ; assurance maladie ; droit d'exercer des médecins qui interviennent dans les procédures de séjour.
+13. Le SPF Finances : solvabilité du garant ; ressources suffisantes ; récupération des amendes et des frais de soins, de séjour et d'éloignement ; Caisse des dépôts et consignations ; notification de décisions par les douanes.
+14. La police fédérale et la police locale : faire respecter la législation sur l'accès, le séjour et l'éloignement.
+15. Le Commissariat général aux réfugiés et aux apatrides : traitement des demandes de protection internationale ; suivi du séjour des demandeurs et des bénéficiaires, y compris les demandes de retrait ou d'abrogation du statut ; réinstallation ; demandes de séjour comme apatride.
+16. Fedasil (Agence fédérale pour l'accueil des demandeurs d'asile) : accueil et aide matérielle ; retour volontaire ; réinstallation ; suivi des demandes de protection internationale et de séjour des personnes hébergées ; suivi de leur séjour, « en ce compris leur éventuel éloignement ».
+17. Les établissements d'enseignement, en Belgique ou dans un autre État membre : séjour pour études ou formation.
+18. Le Service des Tutelles et les tuteurs : demandes des mineurs étrangers non accompagnés ; identification, y compris l'examen médical de détermination de l'âge ; notifications aux tuteurs ; recherche de la famille et solution durable.
+19. Les administrations fédérales, régionales et communautaires compétentes pour les travailleurs étrangers : autorisations de travail et cartes professionnelles ; suivi du séjour et du travail ; titres et permis ; recherche des infractions.
+20. Les autorités centrales en matière d'adoption : regroupement familial des parents adoptants.
+21. Les ambassades et les consulats étrangers en Belgique : identification en vue du refoulement, de l'éloignement ou du transfert ; obtention des documents de voyage ; exécution des accords de réadmission ; continuité du traitement médical des personnes éloignées.
+22. Les médiateurs fédéraux : réclamations et enquêtes sur le fonctionnement de l'Office des étrangers.
+23. Les organisations gouvernementales ou non gouvernementales et les associations auxquelles les étrangers peuvent faire appel pour être informés, assistés ou défendus.
+24. Les prisons, les établissements de défense sociale et les tribunaux de l'application des peines : demandes et suivi du séjour des détenus et internés ; éloignement ; procédures pénales impliquant un départ ; continuité des soins lors d'un transfert vers un centre fermé.
+25. Le Service fédéral d'audit interne.
+26. Les administrations régionales et communautaires chargées des allocations familiales.
+27. Les autorités compétentes des États membres et des pays tiers : visas, autorisations de voyage et séjour ; suivi du séjour ; refoulement, éloignement et transfert, « en particulier, les procédures d'identification et d'obtention des documents de voyage requis », les accords de réadmission et l'organisation des départs, volontaires ou non ; continuité du traitement médical.
+28. L'Autorité centrale de l'état civil : reconnaissance des actes et des jugements étrangers.
+29. Le Service des Cultes et de la Laïcité du SPF Justice : séjour des ministres des cultes.
+30. Les institutions, organes et agences de l'Union européenne : visas, frontières, libre circulation, protection internationale, migration, retour et réintégration.
+31. Le Haut-Commissariat des Nations unies pour les réfugiés : exercice de ses missions.
+32. La Sûreté de l'État : ses missions légales ; évaluation par l'Office de la menace pour l'ordre public et la sécurité nationale.
+33. Le Service général du renseignement et de la sécurité : idem.
+34. L'Organe de coordination pour l'analyse de la menace (OCAM) : idem.
+35. Le Centre de crise national : gestion des crises nationales.
+36. Les autorités policières ou judiciaires belges : recherche, poursuite et répression des infractions ; procédures pénales impliquant qu'une personne quitte la Belgique ou s'y rende ; évaluation de la menace pour l'ordre public ou la sécurité nationale.
+37. Les Archives de l'État : dépôt des documents de plus de trente ans.
+38. L'Organisation internationale pour les migrations : retour volontaire et réintégration ; réinstallation.
+39. L'Organe de contrôle de l'information policière, le Comité permanent de contrôle des services de renseignement et de sécurité et l'Autorité de protection des données : demandes d'accès et plaintes.
+40. La Cour des comptes.
+41. La Croix-Rouge : rétablissement des liens familiaux.
+42. Child Focus : disparition et exploitation d'enfants.
+43. L'Inspection générale de la police fédérale et de la police locale : contrôle de l'éloignement.
+44. La Direction Évaluation de l'Intégrité pour les Pouvoirs publics : analyses de risque et avis aux communes.
+45. Les hôpitaux qui réalisent les tests ADN de filiation pour le regroupement familial.
+46. L'Unité d'information des passagers : contrôle des frontières et lutte contre l'immigration illégale.
+47. L'Unité nationale ETIAS : autorisations de voyage.
+48. La Direction générale Identité et Affaires citoyennes : registre d'attente, exactitude des registres, contestations sur la résidence principale.
+
+Le Roi peut « préciser ou compléter » cette liste par arrêté délibéré en Conseil des ministres, après avis de l'Autorité de protection des données (article 10, § 2). La liste peut donc s'allonger sans nouvelle loi.
+
+**Ce qui pose problème, et comment défendre la personne.**
+
+1. Le pays d'origine. Les ambassades et consulats étrangers (21°) et les autorités de pays tiers (27°) peuvent recevoir des données pour identifier une personne et obtenir un laissez-passer. L'article 10 ne prévoit aucune exception écrite pour les demandeurs de protection internationale. Cette protection existe pourtant ailleurs, et la loi ne l'écarte pas. Le règlement (UE) 2024/1348 interdit aux autorités, « tout au long de la procédure de protection internationale et après qu'une décision finale a été prise », de divulguer « aux auteurs présumés de persécutions ou d'atteintes graves des informations concernant une demande de protection internationale individuelle, ou le fait qu'une demande a été présentée » (article 7, § 2, a)). L'interdiction vaut donc aussi après un refus : même pour obtenir un laissez-passer, l'Office ne peut pas révéler à l'ambassade que la personne a demandé l'asile. Le RGPD n'admet en outre un transfert vers un pays tiers que si les conditions de son chapitre V sont respectées (articles 44 à 49). Dans toute demande d'une personne qui craint ses autorités, il est prudent d'écrire noir sur blanc qu'elle s'oppose à tout contact avec ces autorités, et de rappeler cette interdiction.
+2. On ne sait pas encore quelles données vont à qui. La loi dit que l'Office peut communiquer « certaines » des données. C'est un arrêté royal qui doit relier les catégories de données, les personnes, les buts et les destinataires (articles 6, § 2, et 9, § 3). En attendant, c'est le RGPD qui fixe la limite : seules les données « adéquates, pertinentes et limitées à ce qui est nécessaire » peuvent être transmises (article 5, § 1er, c)). Une transmission de données de santé, d'orientation sexuelle ou d'opinions politiques à un destinataire qui n'en a pas besoin est contestable.
+3. Les services de renseignement et la police (14°, 32° à 34°, 36°) reçoivent des données pour évaluer la « menace pour l'ordre public et la sécurité nationale ». Cette évaluation pèse sur l'interdiction d'entrée, le délai de départ, la rétention et, à partir du 1er mars 2027, la visite domiciliaire (voir l'information suivante). Demander l'accès à ce qui fonde cette évaluation est d'autant plus important.
+4. Les CPAS, la sécurité sociale et le fisc (11° à 13°) : les données circulent pour vérifier qu'une personne n'est pas « une charge pour le système d'aide sociale ». Une demande d'aide peut donc être connue de l'Office.
+5. Fedasil (16°) reçoit des données pour suivre le séjour des personnes hébergées, « en ce compris leur éventuel éloignement ».
+6. Les associations (23°). L'Office peut leur communiquer des données. Cela ne crée aucune obligation pour une association de transmettre des données à l'Office.
+
+**Les durées de conservation (articles 11 à 18).** Rappel : les articles 11 à 13 et 15 à 18 attendent un arrêté royal.
+
+- Règle générale : les données sont « disponibles et consultables » pendant cinq ans (article 12, § 1er).
+- Ces cinq ans ne commencent pas tant que la personne est en Belgique. Ils courent à partir du moment où l'Office apprend qu'elle a quitté le territoire, sauf si elle a encore un visa valable ou fait l'objet d'une interdiction d'entrée (article 13, § 3). En cas d'interdiction d'entrée, ils courent à partir de son expiration ou de sa levée (article 13, § 5). En pratique, les données sont donc gardées pendant tout le séjour, puis cinq ans.
+- Autres points de départ : pour un visa, l'expiration du visa ou la décision de refus (article 13, § 1er) ; à la frontière, le refoulement (§ 2) ; pour une réinstallation, l'avis de sélection du CGRA (§ 6).
+- En centre fermé : les données sur la vie dans le centre sont consultables jusqu'à la sortie du centre (article 12, § 3), et le redeviennent en cas de nouveau maintien (article 17, § 3).
+- Empreintes digitales et images faciales prises sur la base de l'article 30bis de la loi du 15 décembre 1980 : cinq ans, puis destruction. Destruction immédiate en cas de décès ou d'acquisition de la nationalité belge (article 14). L'arrêté royal du 21 avril 2007 sur ce délai est abrogé (article 48), de même que l'article 30bis, § 2, alinéa 2 (article 42).
+- En cas de décès ou d'acquisition de la nationalité belge, les autres données sont archivées et rendues indisponibles (article 12, § 2).
+- Si un contentieux est en cours à la fin du délai, les données restent consultables pour ce seul contentieux (article 16).
+- Après le délai, les données ne sont pas détruites : elles sont archivées jusqu'à leur transfert aux Archives de l'État ou leur destruction (article 17, § 1er). Elles redeviennent consultables dans cinq cas, dont une « décision individuelle et motivée du Directeur général » et la demande de la personne elle-même pour exercer ses droits (article 17, § 2).
+
+**Les droits de la personne (articles 19 à 25).**
+
+- La demande s'adresse à l'Office des étrangers (article 19). Elle porte sur les droits des articles 13 à 22 du RGPD : information, accès, rectification, effacement, limitation, opposition.
+- L'Office peut « retarder, limiter ou exclure » cinq droits : l'information, l'accès, la rectification, l'effacement et la limitation du traitement (article 21). Le droit d'opposition (RGPD, article 21) ne figure pas dans cette liste.
+- Cinq motifs seulement (article 20) : l'ordre public et la sécurité nationale ; la prévention, la détection et la poursuite des infractions pénales ; les manquements à la déontologie des professions réglementées ; la protection de la personne concernée ou des droits et libertés d'autrui ; le secret professionnel.
+- La limitation ne vaut que pour les données « en lien avec » ces intérêts (article 22). Pour le reste du dossier, l'accès reste dû.
+- Elle est réexaminée tous les six mois, et à la clôture de la procédure administrative, disciplinaire ou pénale (article 23).
+- La personne est informée par écrit de la limitation et de ses motifs, sauf si cela compromet l'intérêt protégé (article 24, § 1er). Elle est informée de la possibilité d'introduire une réclamation auprès de l'Autorité de protection des données et un recours en justice (article 24, § 3), et de la fin de la limitation (§ 4).
+- Les motifs sont inscrits dans un registre tenu à la disposition de l'Autorité de protection des données (article 24, § 2). Le délégué à la protection des données de l'Office est informé de chaque limitation et peut en demander le réexamen (article 25).
+
+En pratique : une réponse du type « accès refusé pour raisons d'ordre public » ne suffit pas. Demander quelles données sont concernées, rappeler que le reste du dossier doit être communiqué, demander le réexamen au délégué à la protection des données, puis saisir l'Autorité de protection des données.
+
+**Les banques de données de l'Office (articles 26 à 39).**
+
+- Le personnel n'a accès qu'aux données dont il a besoin, est tenu à la confidentialité et doit être formé (articles 26 à 28).
+- Les autorités publiques belges et les organismes publics de droit belge peuvent demander un accès aux banques de données (article 29). Le Directeur général l'accorde à quatre conditions (licéité, finalités déterminées, données adéquates et non excessives, sécurité), après avis du délégué à la protection des données (article 31).
+- Ces autorisations et ces avis sont publiés sur le site de l'Office des étrangers (article 32). C'est le moyen de savoir quelles administrations ont un accès direct.
+- Chaque traitement est enregistré : auteur, date et heure, nature, personne concernée et, en cas de communication, « l'identité du destinataire » (articles 33 et 34). Ces traces sont gardées dix ans (article 36). Elles permettent de répondre précisément à la question « à qui mes données ont-elles été transmises ? » (RGPD, article 15, § 1er, c)).
+- Les accès accordés avant la loi restent valables si leur mise en conformité commence dans les quatre mois et se termine dans les deux ans ; sinon ils sont révoqués (article 40).
+
+**Vérifications.** Tous les articles cités de la loi du 12 novembre 2026 ont été lus dans le Moniteur belge du 25 novembre 2026. La liste des destinataires est complète, mais leurs buts sont résumés : pour le détail, voir l'article 10 au Moniteur. L'article 7 du règlement (UE) 2024/1348 et les articles 5, 15 et 44 du RGPD ont été relus dans le Journal officiel ; les autres articles du RGPD sont cités sans relecture. Aucun arrêté royal d'exécution n'était connu au 29 novembre 2026.
+
+## 2026-11-29 | Visite domiciliaire : à partir du 1er mars 2027, la police pourra entrer dans un logement pour un éloignement
+Textes : Loi du 12 novembre 2026 modifiant la loi du 15 décembre 1980 sur l’accès au territoire, le séjour, l’établissement et l’éloignement des étrangers en ce qui concerne la visite domiciliaire, M.B., 25 novembre 2026, p. 61959 (LOI-VISITE-2026) ; Loi du 15 décembre 1980 sur l’accès au territoire, le séjour, l’établissement et l’éloignement des étrangers, M.B., 31 décembre 1980 (LOI1980), art. 74/7 et 74/7/1  
+Importance : haute  
+Lien : https://www.ejustice.just.fgov.be/eli/loi/2026/11/12/2026008468/moniteur
+
+**De quoi s'agit-il ?** La loi du 12 novembre 2026 permet à la police d'entrer dans le lieu où réside un étranger pour l'arrêter en vue de son éloignement, avec l'autorisation d'un juge d'instruction. Elle remplace l'article 74/7 de la loi du 15 décembre 1980 et y insère un article 74/7/1.
+
+**Pas avant le 1er mars 2027.** La loi entre en vigueur le 1er mars 2027. Le Roi peut fixer une date plus proche (article 7 de la loi). Aucun arrêté en ce sens n'était connu au 29 novembre 2026. D'ici là, rien ne change : le domicile est inviolable (article 15 de la Constitution), et la police ne peut pas entrer dans un logement pour un contrôle de séjour sans le consentement de l'occupant.
+
+**Qui peut être visé : six conditions, toutes nécessaires (article 74/7/1, § 1er).**
+
+1. Il existe « des motifs raisonnables de considérer que l'étranger représente un danger pour l'ordre public ou la sécurité nationale ».
+2. Il fait l'objet d'une mesure exécutoire de refoulement, d'éloignement ou de transfert.
+3. Il ne coopère pas à l'exécution de cette mesure.
+4. Il réside dans un lieu non accessible au public, et il existe des motifs raisonnables de croire qu'il s'y trouve.
+5. L'autorisation est nécessaire, et « aucune autre mesure moins intrusive ne peut être appliquée efficacement ».
+6. L'autorisation est proportionnée par rapport aux intérêts de l'étranger et des tiers qui résident à cette adresse.
+
+La loi ajoute trois limites :
+
+- « Aucune autorisation de visite domiciliaire ne peut être demandée à l'égard d'un mineur. »
+- « Le simple fait d'être en séjour irrégulier sur le territoire ne constitue pas en soi un danger pour l'ordre public ou la sécurité nationale. »
+- Une infraction pénale ne suffit pas non plus à elle seule, même si elle peut être prise en compte.
+
+**Chez qui.** Dans le lieu de résidence de l'étranger, « même s'il s'agit du domicile ou du lieu de résidence d'un tiers » (§ 1er). La personne qui héberge est donc concernée.
+
+**La procédure (article 74/7/1, § 2).**
+
+- Le ministre ou son délégué (l'Office des étrangers) saisit le juge d'instruction du lieu de résidence, par une requête unilatérale et motivée. La personne visée n'est ni prévenue ni entendue.
+- La requête contient six éléments : l'identité de l'étranger et ses vulnérabilités connues ; l'adresse ; la base légale ; tous les documents qui montrent que les conditions sont réunies ; l'identité des tiers qui résident à l'adresse et leurs vulnérabilités connues ; la situation familiale de l'étranger. Le dossier administratif complet y est joint.
+- Le juge peut demander des informations complémentaires. Il rend une décision motivée dans les sept jours ouvrables et fixe les modalités d'exécution.
+- « Cette décision n'est pas susceptible d'appel. »
+- En cas de refus, une nouvelle demande n'est possible que « sur la base d'un élément nouveau », et elle doit mentionner les demandes antérieures et les décisions rendues.
+- L'autorisation est exécutée « dans un délai raisonnable ».
+
+**Les enfants (§ 2).** Si des mineurs résident à l'adresse, le juge examine si l'autorisation est proportionnelle à « l'intérêt supérieur de l'enfant » et fixe les modalités d'exécution à leur égard. En leur présence, « une approche la moins intrusive possible est adoptée », en veillant au droit des enfants à l'information et en évitant la séparation des membres de la famille. La loi annonce un « encadrement multidisciplinaire, assorti de directives claires et d'un suivi structurel ».
+
+**Le déroulement (§§ 3 et 4, et article 74/7).**
+
+- Uniquement entre 5 heures et 21 heures (§ 3).
+- La police peut requérir un serrurier (§ 3).
+- La police est accompagnée d'un ou de plusieurs fonctionnaires de l'Office des étrangers (article 74/7, alinéa 3).
+- Seule la personne visée par l'autorisation peut être arrêtée : « seul l'étranger à l'égard duquel cette autorisation de visite domiciliaire a été obtenue, peut être arrêté administrativement » (article 74/7, alinéa 2). Les autres personnes présentes ne peuvent pas être arrêtées à cette occasion, quelle que soit leur situation de séjour.
+- L'arrestation administrative dure vingt-quatre heures au plus (article 74/7, alinéa 1er).
+- Un procès-verbal est dressé et remis à la personne visée. Une copie de l'autorisation signée par le juge lui est remise pendant la visite (§ 3).
+- Les autres personnes présentes qui résident dans le logement ou en sont propriétaires peuvent, sur demande, avoir accès au procès-verbal et à l'autorisation. Leur identité est vérifiée et inscrite au procès-verbal (§ 3).
+- La police peut demander à la personne visée ses documents d'identité. C'est seulement si elle ne répond pas à cette demande que la police peut rechercher « ces documents d'identité ou de séjour » dans le logement (§ 4, alinéa 1er).
+- Si la personne est arrêtée, les documents trouvés ou présentés sont emportés et mentionnés au procès-verbal (§ 4, alinéa 2).
+
+**Comment défendre la personne.**
+
+1. Avant le 1er mars 2027 (ou la date fixée par le Roi), aucune visite domiciliaire ne peut avoir lieu sur cette base.
+2. Demander à voir l'autorisation. Elle doit être signée par un juge d'instruction, viser une personne nommée et une adresse précise. Elle doit être remise en copie. Les habitants et le propriétaire ont le droit de la consulter.
+3. Noter l'heure. Avant 5 heures ou après 21 heures, la visite est illégale.
+4. Vérifier qui est arrêté. Seule la personne nommée dans l'autorisation peut l'être. L'arrestation d'une autre personne présente, par exemple un autre occupant sans titre de séjour, n'a pas de base dans cette loi.
+5. Vérifier les six conditions, surtout la première. Le séjour irrégulier ne suffit pas. Une condamnation ne suffit pas à elle seule. Demander sur quels faits concrets le « danger pour l'ordre public » est fondé. Vérifier aussi que la mesure d'éloignement est bien exécutoire : un recours suspensif ou une demande de protection internationale en cours y font obstacle.
+6. Vérifier la « non-coopération » et l'absence de mesure moins intrusive. Une personne qui s'est présentée aux convocations, qui a une adresse connue ou qui suit un trajet de retour peut soutenir que ces conditions ne sont pas remplies.
+7. La fouille est limitée. Elle ne porte que sur des documents d'identité ou de séjour, et seulement si la personne n'a pas répondu à la demande de les présenter. La loi ne vise ni les téléphones, ni les ordinateurs, ni les papiers des autres habitants. Tout ce qui est emporté doit figurer au procès-verbal.
+8. Les enfants. Vérifier que le juge a examiné leur intérêt supérieur et fixé des modalités, que la famille n'a pas été séparée et que les enfants ont été informés.
+9. La personne qui héberge. Ses intérêts et ses vulnérabilités doivent avoir été pris en compte par le juge (condition 6 ; requête, 5°). Son identité sera relevée. Elle ne peut pas être arrêtée dans ce cadre.
+10. Les recours. La décision du juge d'instruction n'est pas susceptible d'appel. L'arrestation administrative elle-même (vingt-quatre heures au plus, article 74/7) ne figure pas parmi les mesures que l'article 71 de la loi du 15 décembre 1980 permet d'attaquer. En revanche, la détention décidée ensuite en vue de l'éloignement (article 7) peut être contestée par une requête à la chambre du conseil du tribunal correctionnel du lieu de résidence ou du lieu où la personne a été trouvée. Ce recours peut être réintroduit de mois en mois (article 71). C'est là, et dans le recours contre la mesure d'éloignement, que l'irrégularité de la visite (autorisation, horaire, conditions, personne arrêtée) peut être invoquée. Garder le procès-verbal et la copie de l'autorisation, et noter les noms des témoins.
+11. La Cour constitutionnelle. Un recours en annulation peut être introduit dans les six mois de la publication, soit jusqu'au 25 mai 2027. Une demande de suspension doit l'être dans les trois mois, soit jusqu'au 25 février 2027, donc avant l'entrée en vigueur du 1er mars 2027 (loi spéciale du 6 janvier 1989 sur la Cour constitutionnelle, articles 3, § 1er, et 21). Un précédent peut être invoqué. En 2017, la Cour a annulé la disposition qui permettait une perquisition par la « mini-instruction », sans ouverture d'une instruction. Elle a jugé qu'« en raison de la gravité de l'ingérence dans le droit au respect de la vie privée et de l'inviolabilité du domicile qu'elle implique », la perquisition ne pouvait être autorisée que dans un cadre où les personnes intéressées disposent « d'un droit organisé de demander un accès au dossier » et où la régularité de la procédure peut être contrôlée (arrêt n° 148/2017 du 21 décembre 2017, B.22.4 ; violation des articles 10, 11, 15 et 22 de la Constitution). Cet arrêt concerne la procédure pénale : c'est un argument par analogie. Il porte, parce que la visite domiciliaire est autorisée ici sur requête unilatérale, sans que la personne ait accès au dossier, et sans appel.
+12. L'évaluation. Le ministre doit remettre une évaluation à la Chambre au plus tard dix-huit mois après l'entrée en vigueur, avec « une attention particulière à l'impact sur les mineurs » (article 6 de la loi). Les incidents documentés par les associations et les avocats y auront leur place.
+
+**Dans Probasile.** Aucun bloc ne change. La visite domiciliaire concerne l'exécution forcée, pas la demande de non-délivrance d'un ordre de quitter le territoire. La veille (« Vérifier la législation… ») signalera les articles 74/7 et 74/7/1 quand Justel les aura intégrés à la loi du 15 décembre 1980.
+
+**Vérifications.** Les articles 74/7 et 74/7/1 ont été lus dans le Moniteur belge du 25 novembre 2026 (pages 61959 à 61961) ; les passages entre guillemets en sont des citations. L'arrêt n° 148/2017 de la Cour constitutionnelle a été relu (considérant B.22.4 et dispositif). L'article 71 de la loi du 15 décembre 1980 a été relu sur Justel, et les délais de six et de trois mois dans la loi spéciale du 6 janvier 1989. Un seul point n'a pas été relu : la description de la situation avant le 1er mars 2027, donnée d'après le principe de l'article 15 de la Constitution. Le lien ci-dessus est l'adresse officielle (ELI) construite à partir du numéro de la loi ; nous n'avons pas pu l'ouvrir pour la tester.
+
+## 2026-11-29 | Probasile 1.2.2 : un bloc sur l'enregistrement de l'entretien, deux lois dans les références
+Importance : information
+
+**Bloc.** Un nouveau bloc facultatif pour la demande de protection internationale : « Entretien personnel : enregistrement audio, accès et vidéoconférence » (voir la première information ci-dessus). Il n'est pas coché par défaut. Aucun autre bloc n'est modifié. Comme à chaque nouvelle version, la bibliothèque est mise à jour si vous ne l'aviez pas modifiée. Sinon, la nouvelle version est posée à côté de la vôtre.
+
+**Références.** Trois références sont ajoutées : la loi du 12 novembre 2026 sur les données traitées par l'Office des étrangers (LOI-DONNEES-OE-2026), la loi du 12 novembre 2026 sur la visite domiciliaire (LOI-VISITE-2026) et le règlement général sur la protection des données (RGPD). La mention « à vérifier » de la loi du 15 décembre 1980 signale les deux lois qui la modifient.
+
+**Veille.** « Vérifier la législation… » suit désormais la loi du 12 novembre 2026 sur les données traitées par l'Office des étrangers. Les modifications de la loi du 15 décembre 1980 (articles 30bis, 51/5/4, 51/10/1, 57/5quinquies, 57/5sexies, 57/11/1, 74/7 et 74/7/1) apparaîtront dans le rapport quand Justel les aura intégrées.
 
 ## 2026-10-31 | Nouveau règlement européen sur le retour : ce qui s'applique aujourd'hui et à partir du 17 octobre 2027
 Textes : Règlement (UE) 2026/2280 du Parlement européen et du Conseil du 7 octobre 2026 établissant un système commun en matière de retour des ressortissants de pays tiers en séjour irrégulier dans l’Union, et abrogeant la directive 2008/115/CE du Parlement européen et du Conseil, la directive 2001/40/CE du Conseil et la décision 2004/191/CE du Conseil, J.O.U.E., L, 2026/2280, 15 octobre 2026 (REG2026-2280) ; Directive 2008/115/CE du Parlement européen et du Conseil du 16 décembre 2008 relative aux normes et procédures communes applicables dans les États membres au retour des ressortissants de pays tiers en séjour irrégulier, J.O.U.E., L 348, 24 décembre 2008, p. 98 (DIR2008-115) ; Loi du 15 décembre 1980 sur l’accès au territoire, le séjour, l’établissement et l’éloignement des étrangers, M.B., 31 décembre 1980 (LOI1980), art. 7, 74/11, 74/13, 74/14 et 74/17 ; Loi du 17 juin 2026 relative au Conseil du contentieux des étrangers, M.B., 19 juin 2026 (LOI-CCE-2026)  
@@ -57,7 +351,7 @@ Les blocs de Probasile couvrent les deux régimes : ils citent la règle d'aujou
 - L'examen du risque. Dès aujourd'hui, la directive et l'article 74/13 de la loi imposent d'examiner le risque avant d'adopter la décision. À partir du 17 octobre 2027, dès que la personne invoque un risque, ou que l'autorité en a connaissance, celle-ci doit l'orienter vers la procédure d'asile ou évaluer le risque, au plus tard avant l'éloignement (article 10, § 7). Attention : une nouvelle évaluation n'a lieu qu'en cas d'informations « étayées ». Il faut donc documenter le risque tôt, avec des pièces et des sources.
 - Le juge. Le recours permet « un examen complet tant des faits que des points de droit », et le juge vérifie le non-refoulement quand le dossier suggère un risque (article 26). L'aide juridique gratuite est due sur demande, sauf exceptions (article 25, §§ 1er et 4).
 - Les enfants. L'intérêt supérieur de l'enfant est une « considération primordiale » (article 15, applicable depuis le 16 octobre 2026). Le règlement confirme ainsi une exigence qui s'impose déjà à toute décision de retour (directive, article 5 ; loi du 15 décembre 1980, article 74/13). Les mineurs non accompagnés ne peuvent pas être envoyés vers un « hub de retour » (article 14, § 5, applicable depuis le 16 octobre 2026) et, à partir du 17 octobre 2027, ils doivent être entendus (article 17). Le refus d'une évaluation de l'âge ne crée qu'une présomption réfragable (article 16, § 6).
-- La Convention de Genève s'impose. La Belgique l'a ratifiée le 22 juillet 1953 et a adhéré au Protocole de 1967 le 8 avril 1969. Le droit de l'Union doit la respecter, et les règles européennes doivent être interprétées conformément à elle (article 78 TFUE ; article 18 de la Charte ; C.J.U.E., arrêt M, 14 mai 2019, points 74 et 81). La loi du 15 décembre 1980 réserve elle-même les « dispositions plus favorables contenues dans un traité international » (article 7). Au surplus, l'article 351 TFUE préserve les obligations nées de conventions conclues avant 1958, ce qui couvre la Convention de 1951 (mais pas le Protocole de 1967).
+- La Convention de Genève s'impose. La Belgique l'a ratifiée le 22 juillet 1953 et a adhéré au Protocole de 1967 le 8 avril 1969. Le droit de l'Union doit la respecter, et les règles européennes doivent être interprétées conformément à elle (article 78 TFUE ; article 18 de la Charte ; C.J.U.E., arrêt M, 14 mai 2019, points 74 et 81). La loi du 15 décembre 1980 réserve elle-même les « dispositions plus favorables contenues dans un traité international » (article 7). Au surplus, l'article 351 TFUE préserve les obligations nées de conventions conclues avant 1958, ce qui couvre la Convention de 1951 (mais pas le Protocole de 1967). Le bloc démontre que l'article 33 s'impose dans les trois hypothèses : s'il a un effet direct, il prime la loi (Cass., 27 mai 1971, Le Ski) ; s'il n'en a pas, la Belgique reste liée, la loi réserve les traités plus favorables et la Cour constitutionnelle contrôle le respect des conventions sans exiger d'effet direct (C. arb., 22 juillet 2003, n° 106/2003, B.4.2) ; enfin, le droit de l'Union l'impose directement, le règlement (UE) 2024/1347 exigeant le respect du non-refoulement « conformément au droit de l'Union et au droit international » (article 21), sans les exceptions de l'ancienne directive.
 
 **Ce qui se durcit à partir du 17 octobre 2027.**
 
@@ -75,12 +369,12 @@ Les blocs de Probasile couvrent les deux régimes : ils citent la règle d'aujou
 
 1. Dans une demande de non-délivrance d'ordre de quitter le territoire, les nouveaux blocs « Retour… », « Convention de Genève… » et « Non-refoulement… » sont cochés par défaut. Ils citent déjà l'article 4 du règlement, applicable depuis le 16 octobre 2026 ; le bloc sur l'intérêt supérieur de l'enfant cite l'article 15.
 2. Étayez le risque le plus tôt possible : c'est la condition d'un nouvel examen (article 10, § 7).
-3. Après une décision, introduisez le recours et la demande de suspension sans attendre. Vérifiez le délai indiqué dans la décision : il peut être plus court lorsque la décision de retour est suivie d'une décision d'éloignement ou que la personne est détenue.
+3. Après une décision, introduisez le recours sans attendre et demandez la suspension dans la requête même : la loi du 17 juin 2026 exige que la demande soit formulée « dans le premier acte de procédure possible », et le juge « est tenu » de suspendre la décision de retour s'il constate un risque de violation du principe de non-refoulement, des articles 2 ou 3 de la Convention européenne des droits de l'homme ou de l'article 4 de la Charte (article 2.31, § 4). Le recours contre une décision d'éloignement est suspensif de plein droit (article 2.31, § 5). Le délai est de 30 jours (article 2.15, § 1er), mais il tombe à 5 jours à compter d'une décision d'éloignement qui suit la décision de retour, et à 10 jours si la personne est maintenue ou si la décision de retour est assortie d'une décision d'éloignement (article 2.15, §§ 1er et 2).
 4. Pour les enfants, invoquez l'article 15 du règlement et l'article 74/13 de la loi du 15 décembre 1980.
 
-**À vérifier.** Les citations du règlement ont été relues sur le Journal officiel. Les arrêts de la Cour de justice cités dans les nouveaux blocs (Gnandi, Abdida, B. c. CPAS de Liège, M. A., K.A., TQ, X (cannabis thérapeutique), AA, FMS, Kadzoev, examen d'office de la rétention) sont cités pour leur enseignement : leurs numéros de points n'ont pas pu être relus ici. Ils sont marqués « à vérifier » dans les références de Probasile. Les délais belges de recours plus courts (5 ou 10 jours) ont été lus dans le texte adopté en commission (Doc. Chambre 56 1399/007), pas au Moniteur belge. Aucune loi belge d'exécution du règlement n'était connue au 31 octobre 2026. Enfin, le règlement ne contient pas de disposition transitoire pour les décisions adoptées avant le 17 octobre 2027 et exécutées ou contestées après cette date.
+**Vérifications.** Les citations du règlement ont été relues sur le Journal officiel. Les arrêts de la Cour de justice et de la Cour européenne des droits de l'homme cités dans les nouveaux blocs ont été relus sur leur texte officiel (formation, ECLI, points). La loi du 17 juin 2026 a été relue sur Justel (articles 2.15 et 2.31). Aucune loi belge d'exécution du règlement n'était connue au 1er novembre 2026. Enfin, le règlement ne contient pas de disposition transitoire pour les décisions adoptées avant le 17 octobre 2027 et exécutées ou contestées après cette date.
 
-## 2026-10-31 | Probasile 1.2 : le règlement retour dans les blocs, la veille et la jurisprudence
+## 2026-10-31 | Probasile 1.2.1 : le règlement retour dans les blocs, la veille et la jurisprudence
 Importance : information
 
 **Blocs.** Dix nouveaux blocs couvrent le règlement (UE) 2026/2280 et la directive 2008/115/CE (voir l'information ci-dessus). Le dispositif de la demande de non-délivrance d'ordre de quitter le territoire demande aussi, à titre subsidiaire, le report de l'éloignement et l'absence d'interdiction d'entrée. Le bloc par défaut « Non-refoulement (renvois) » de la demande de protection internationale reprend le bloc sur la Convention de Genève. Comme à chaque nouvelle version, la bibliothèque est mise à jour si vous ne l'aviez pas modifiée. Sinon, la nouvelle version est posée à côté de la vôtre.
@@ -122,7 +416,7 @@ Ces délais s'inscrivent dans le cadre du règlement (UE) 2024/1348 : 5 à 10 jo
 
 Autres changements : l'audience devient l'exception (il faut la demander), la requête est limitée en longueur, et le juge peut accéder à des pièces confidentielles.
 
-À vérifier : les chiffres ci-dessus viennent de sources secondaires (Office des étrangers, presse, cabinets d'avocats). Le texte de la loi n'a pas pu être relu ici, en particulier la répartition exacte des décisions entre les trois procédures. Le délai qui fait foi est celui indiqué dans la décision notifiée, qui doit mentionner les voies de recours (règlement (UE) 2024/1348, article 36, § 3). La veille de Probasile suit désormais cette loi.
+Mise à jour du 1er novembre 2026 : ces délais ont été vérifiés sur le texte de la loi (Justel, article 2.15). Voir aussi l'information du 31 octobre 2026 sur le retour, qui détaille les délais applicables aux décisions de retour et d'éloignement et la suspension (article 2.31). Le délai qui fait foi est celui indiqué dans la décision notifiée, qui doit mentionner les voies de recours (règlement (UE) 2024/1348, article 36, § 3). La veille de Probasile suit désormais cette loi.
 
 ## 2026-09-29 | Probasile 1.0.4 : l'onglet Jurisprudence s'enrichit
 Importance : information
@@ -308,6 +602,300 @@ Le rapport au Roi rappelle aussi qu'être originaire d'un pays d'origine sûr n'
 
 Deze Nederlandse versie is een vertaling ter informatie; de Franse versie hierboven en de officiële teksten zijn authentiek. Het programma Probasile werkt in het Frans: de namen van knoppen en blokken staan daarom in het Frans, soms met een vertaling tussen haakjes. Citaten uit Franstalige bronnen (koninklijk besluit, verslag aan de Koning, arresten) en uit Europese verordeningen zijn vrij vertaald: controleer de officiële Nederlandse tekst (Belgisch Staatsblad, Publicatieblad van de Europese Unie) voordat u ze citeert. De teksten worden aangeduid met hun officiële naam, gevolgd door hun kenmerk in Probasile tussen haakjes.
 
+### 2026-11-29 | Asielonderhoud: geluidsopname en videoconferentie, wat de wet toelaat en wat ze verbiedt
+Teksten: Wet van 12 november 2026 betreffende de verwerkingen van persoonsgegevens door de Algemene Directie Dienst Vreemdelingenzaken, B.S. 25 november 2026, blz. 61938 (LOI-DONNEES-OE-2026), art. 43 tot 47 en 49; Wet van 15 december 1980 betreffende de toegang tot het grondgebied, het verblijf, de vestiging en de verwijdering van vreemdelingen, B.S. 31 december 1980 (LOI1980), art. 51/5/4, 51/10/1, 57/5quinquies, 57/5sexies en 57/11/1; Verordening (EU) 2024/1348 van het Europees Parlement en de Raad van 14 mei 2024 tot vaststelling van een gemeenschappelijke procedure voor internationale bescherming in de Unie en tot intrekking van Richtlijn 2013/32/EU, PB L, 2024/1348, 22 mei 2024 (REG2024-1348), art. 13, 14 en 72; Verordening (EU) 2016/679 van het Europees Parlement en de Raad van 27 april 2016 betreffende de bescherming van natuurlijke personen in verband met de verwerking van persoonsgegevens en betreffende het vrije verkeer van die gegevens en tot intrekking van Richtlijn 95/46/EG (algemene verordening gegevensbescherming), PB L 119, 4 mei 2016, blz. 1 (RGPD), art. 5, 12, 15, 77 en 79  
+Blokken: Entretien personnel : enregistrement audio, accès et vidéoconférence  
+Belang: hoog  
+Link: https://www.ejustice.just.fgov.be/eli/loi/2026/11/12/2026008461/moniteur
+
+**Waarover gaat het?** De wet van 12 november 2026 over de gegevens die de Dienst Vreemdelingenzaken verwerkt (zie de volgende informatie) wijzigt ook de asielprocedure. De artikelen 43 tot 46 regelen de geluidsopname van het persoonlijk onderhoud en het onderhoud per videoconferentie, bij de Dienst Vreemdelingenzaken (DVZ) en bij het Commissariaat-generaal voor de Vluchtelingen en de Staatlozen (CGVS).
+
+**In werking sinds 25 november 2026.** De artikelen 43 tot 46 zijn in werking getreden op de dag van de bekendmaking van de wet in het Belgisch Staatsblad (artikel 49, derde lid). De rest van de wet treedt in werking op 5 december 2026.
+
+Vier artikelen van de wet van 15 december 1980 zijn betrokken:
+
+- artikel 57/5quinquies (vervangen): geluidsopname van het onderhoud bij het CGVS;
+- artikel 57/5sexies (vervangen): videoconferentie bij het CGVS;
+- artikel 51/5/4 (nieuw): geluidsopname van het onderhoud bij de DVZ, in de procedure die de verantwoordelijke lidstaat bepaalt (« Dublin »);
+- artikel 51/10/1 (nieuw): videoconferentie bij de DVZ, voor de verklaring, de vragenlijst en het onderhoud.
+
+**« Verantwoordelijke lidstaat »: waarover gaat het?** Voordat een asielverzoek wordt onderzocht, gaat de DVZ na welk Europees land het moet behandelen. Dat is de zogenaamde « Dublinprocedure » (Verordening (EU) 2024/1351). Als een ander land verantwoordelijk is, bijvoorbeeld het land dat de persoon een visum heeft gegeven of het land waar hij al asiel heeft gevraagd, kan België hem daarheen overdragen. Als « België verantwoordelijk is », onderzoekt België zelf het verzoek: het dossier gaat dan van de DVZ naar het CGVS.
+
+**De geluidsopname bij het CGVS (artikel 57/5quinquies).**
+
+- Van het onderhoud wordt een geluidsopname gemaakt. Er wordt nooit een beeldopname gemaakt. De opname wordt in het dossier van de verzoeker gevoegd (§ 1).
+- Slechts twee gebruiken zijn toegelaten: « de kwaliteit van de schriftelijke weergave van het persoonlijk onderhoud te verifiëren in geval van twijfel daaromtrent », en « in voorkomend geval, als bewijsmiddel te dienen voor een dergelijk kwaliteitsgebrek in het kader van of met het oog op het instellen van een beroep » (§ 2, eerste lid). Daarbij komt het technische beheer van het systeem (§ 2, tweede lid).
+- Al het overige is verboden: de opname en de metagegevens ervan « worden niet voor andere doeleinden verwerkt ». De wet noemt drie verboden: het personeel van het CGVS beoordelen, systemen voor automatische spraakherkenning of automatische vertaling ontwikkelen of trainen, en de schriftelijke weergave van het onderhoud opmaken op basis van de opname (§ 2, derde lid).
+- De verzoeker wordt vooraf ingelicht over de opname, het doel ervan, de andere essentiële elementen van de verwerking van zijn gegevens en de maatregelen voor de vertrouwelijkheid (§ 3).
+- De toegang: de verzoeker heeft toegang tot de opname bij het CGVS « met het oog op het instellen van een beroep », en daarna bij de Raad voor Vreemdelingenbetwistingen tijdens het beroep (artikel 2.19 van de wet van 17 juni 2026). De toegang bij het CGVS moet worden verleend « binnen een termijn die de verzoeker toelaat zich in het kader van zijn beroep op de geluidsopname te beroepen ». De nadere regels worden bij koninklijk besluit vastgelegd (§ 4).
+- Wie de opname mag beluisteren: de verzoeker, zijn advocaat, zijn voogd of vertrouwenspersoon; de Raad voor Vreemdelingenbetwistingen en, bij een geschil, de Raad van State; de gemachtigde personeelsleden van het CGVS voor wie dat noodzakelijk is; de functionaris voor gegevensbescherming en de informatieveiligheidsconsulent van het CGVS; de Gegevensbeschermingsautoriteit (§ 5, vierde lid). De lijst is gesloten (alleen deze personen hebben toegang).
+- De dienstverlener die het systeem levert, heeft alleen toegang tot de metagegevens (datum, uren, duur, dossierreferentie), nooit tot de inhoud. Elke toegang wordt geregistreerd (§ 5, vijfde tot zevende lid).
+- Bewaring: tien jaar vanaf de definitieve beslissing over het verzoek. Vernietiging bij het verstrijken van die termijn, of zodra het CGVS verneemt dat de persoon de nationaliteit van een lidstaat heeft verkregen (§ 6).
+
+**De geluidsopname bij de DVZ (artikel 51/5/4).** De regels lijken erop, maar beschermen op drie punten minder.
+
+- Het doel is enger: « de juistheid van de schriftelijke samenvatting van het persoonlijk onderhoud te verifiëren in geval van twijfel daaromtrent » (§ 2). De wet zegt hier niet dat de opname als bewijs dient in een beroep.
+- De toegang heeft geen eigen waarborg. Hij verloopt via de wetgeving over de openbaarheid van bestuur en via artikel 15 van de AVG (§ 4). Er is dus wel een termijn, maar het is de algemene termijn: een antwoord onverwijld en in elk geval binnen een maand, verlengbaar met twee maanden (AVG, artikel 12, lid 3). De wet waarborgt hier niet, zoals voor het CGVS, een toegang die op tijd komt voor het beroep.
+- De wet bepaalt wanneer de opname wordt gewist, en dat kan zeer snel zijn (§ 6). In de regel wordt ze vijf jaar bewaard vanaf de definitieve beslissing die de verantwoordelijke lidstaat aanwijst. Maar als België verantwoordelijk is, wordt ze gewist zodra het dossier aan het CGVS wordt overgemaakt. En als op het einde van het onderhoud al vaststaat dat België verantwoordelijk is, wordt ze helemaal niet bewaard. In die twee gevallen verdwijnt het bewijs van wat bij de DVZ is gezegd nog vóór het onderhoud bij het CGVS.
+- Dezelfde verboden gelden: geen beoordeling van het personeel, geen training van automatische systemen, geen opmaak van de samenvatting op basis van de opname (§ 2, derde lid). Alleen de gemachtigde personeelsleden van de DVZ, haar functionaris voor gegevensbescherming en haar informatieveiligheidsconsulent hebben toegang. Daarbij komen de vreemdeling, de toezichthoudende autoriteiten en de toegang die voortvloeit « uit enige andere wettelijke bepaling » (§ 5, vierde en vijfde lid). Dat laatste voorbehoud bestaat niet voor het CGVS: bij de DVZ is de lijst dus minder gesloten.
+
+**De videoconferentie (artikelen 57/5sexies en 51/10/1).**
+
+- Ze is de uitzondering: « Het persoonlijk onderhoud vindt slechts bij wijze van uitzondering per videoconferentie plaats », in « gerechtvaardigde omstandigheden » (§ 1). Ook Verordening (EU) 2024/1348 laat ze alleen bij wijze van afwijking toe, in naar behoren gemotiveerde omstandigheden (artikel 13, lid 10).
+- De wet noemt vier gevallen: de bescherming van de volksgezondheid; een verzoeker die te kwetsbaar is om te reizen of, om gezondheids- of gezinsredenen, voor een onderhoud; een verzoeker in bewaring; de deelname op afstand van een gespecialiseerde tolk. De lijst begint met « met name »: ze is dus niet gesloten.
+- De omstandigheden die de videoconferentie rechtvaardigen, moeten in het dossier worden opgenomen (§ 1).
+- Als de videoconferentie wordt overwogen wegens moeilijkheden die de verzoeker zelf aanvoert, vindt ze alleen op zijn verzoek plaats (§ 2, eerste lid).
+- In de andere gevallen kan de verzoeker schriftelijk bezwaar maken, in de proceduretaal, binnen een termijn die bij koninklijk besluit wordt bepaald (§ 2, tweede lid). Als de reden geldig wordt bevonden, wordt hij op een latere datum opgeroepen, of wordt hem gevraagd bepaalde inlichtingen schriftelijk te bezorgen (§ 3).
+- Als tijdens het onderhoud blijkt dat de videoconferentie niet aangewezen is, wordt het onderhoud op een latere datum voortgezet of schriftelijk aangevuld (§ 4).
+- Vier waarborgen moeten verzekerd zijn (§ 5): daadwerkelijk deelnemen en het hele verloop volgen; zich kunnen uitdrukken, gezien en gehoord worden « zonder technische belemmeringen », met « dezelfde rechten » als bij fysieke aanwezigheid; « daadwerkelijk en vertrouwelijk » communiceren met de advocaat of de persoon die bijstaat; elkaar het hele onderhoud lang zien en horen.
+- Beeld en geluid worden end-to-end versleuteld. De dienstverlener heeft er geen toegang toe (§ 7). De videoconferentie wordt niet opgenomen en niet bewaard: alleen de geluidsopname van het onderhoud blijft bestaan (§ 8, eerste lid).
+- De technische verbindingsgegevens (e-mailadres of gebruikersnaam, IP-adres, MAC-adres, naam van het netwerk, datum, uren, duur, onderbrekingen, kwaliteit van de verbinding) worden dertig dagen bewaard. Als de verzoeker of zijn advocaat het verloop van de videoconferentie binnen die termijn betwist, worden ze bewaard tot de beslissing definitief is en, bij een beroep waarin dat verloop wordt betwist, tot het einde van het beroep (§ 6, vierde lid, en § 8, tweede lid).
+- De oproeping kondigt de videoconferentie aan en informeert over de gegevensverwerking (§ 9). Een verschil om te onthouden: bij de DVZ moet de oproeping ook de mogelijkheid van bezwaar en de termijn daarvoor vermelden (artikel 51/10/1, § 9). Artikel 57/5sexies, § 9, bepaalt dat niet voor het CGVS. Lees dat verschil niet verkeerd: het recht om bezwaar te maken bestaat ook bij het CGVS (artikel 57/5sexies, § 2, tweede lid). Alleen de verplichting om het in de oproeping te vermelden ontbreekt. De verzoeker weet dus mogelijk niet dat hij dat recht heeft: denk er voor hem aan en schrijf meteen.
+
+**Waarop u moet letten, en hoe u de persoon verdedigt.**
+
+1. Vraag de toegang tot de opname meteen, schriftelijk. De beroepstermijn is kort (30, 10 of 5 dagen naargelang de procedure: zie de informatie van 29 september 2026). Een toegang die na die termijn komt, dient tot niets. De wet legt een toegang op « binnen een termijn die de verzoeker toelaat zich in het kader van zijn beroep op de geluidsopname te beroepen » (artikel 57/5quinquies, § 4). De AVG geeft bovendien het recht op een kopie van de eigen gegevens, onverwijld en uiterlijk binnen een maand (artikelen 12, lid 3, en 15, leden 1 en 3). Een weigering of een vertraging raakt aan het recht op een doeltreffende voorziening in rechte (artikel 47 van het Handvest van de grondrechten).
+2. Wacht niet op het koninklijk besluit. De nadere regels voor de toegang bij het CGVS en de termijn voor bezwaar tegen de videoconferentie moeten bij koninklijk besluit worden bepaald. Op 29 november 2026 is ons geen dergelijk besluit bekend. Het ontbreken van een besluit schort de rechten niet op: ze staan in de wet, en in Verordening (EU) 2024/1348, die rechtstreeks toepasselijk is en bepaalt dat de toegang tot de opname ook in de beroepsprocedure wordt verleend (artikel 14, lid 6).
+3. Bij onenigheid over wat gezegd is, primeert de opname op de schriftelijke weergave: bij twijfel over de verklaringen van de verzoeker tijdens het onderhoud geeft de geluidsopname de doorslag (Verordening (EU) 2024/1348, artikel 14, lid 4). Als de beslissing een tegenstrijdigheid of een onduidelijkheid verwijt, ga dan eerst na of ze in de opname zit of alleen in de weergave of de vertaling.
+4. Verbeter de schriftelijke weergave zonder te wachten tot u daartoe wordt uitgenodigd. In beginsel moet het CGVS na het onderhoud twee dingen doen: de verzoeker de mogelijkheid geven om fouten in de weergave te verbeteren (vertaling, misverstand, feitelijke fout), en hem vragen te bevestigen dat ze correct weergeeft wat hij heeft gezegd (Verordening (EU) 2024/1348, artikel 14, leden 3 en 4). Maar de verordening schrapt die twee verplichtingen wanneer het nationale recht toelaat de opname als bewijs te gebruiken in het beroep (artikel 14, lid 5, a)). De nieuwe Belgische wet laat dat toe. Het CGVS kan dus aanvoeren dat het de verzoeker niet meer hoeft uit te nodigen om de weergave na te lezen en te verbeteren voor het beslist. Het risico: de fouten komen pas aan het licht na een negatieve beslissing, in het beroep, met een korte termijn. Vraag de weergave dus meteen na het onderhoud en stuur uw verbeteringen schriftelijk vóór de beslissing, zonder op een uitnodiging te wachten. De toegang tot de weergave blijft verschuldigd, zo snel mogelijk na het onderhoud en in elk geval tijdig vóór de beslissing (artikel 14, lid 6).
+5. Bij de DVZ: handel nog sneller. De opname kan worden gewist zodra het dossier aan het CGVS wordt overgemaakt, of helemaal niet worden bewaard. Als de schriftelijke samenvatting van het onderhoud onjuist is, meld dat onmiddellijk schriftelijk en vraag de toegang tot de opname en de bewaring ervan.
+6. Let op verboden gebruik. De schriftelijke weergave mag niet worden opgemaakt op basis van de opname, en nog minder door spraakherkenningssoftware. De opname mag niet dienen om een automatisch systeem te trainen of het personeel te beoordelen. Elk gebruik buiten de wettelijke doeleinden schendt de wet en het beginsel van doelbinding (AVG, artikel 5, lid 1, b)). Mogelijke wegen: klacht bij de Gegevensbeschermingsautoriteit (AVG, artikel 77) en beroep bij de rechter (AVG, artikel 79).
+7. Vraag wie toegang heeft gehad. Elke toegang wordt geregistreerd. De persoon kan vragen aan wie zijn gegevens zijn meegedeeld (AVG, artikel 15, lid 1, c)). Bij het CGVS mag de opname naar niemand buiten de wettelijke lijst gaan. In geen geval mag ze aan de autoriteiten van het land van herkomst worden bezorgd.
+8. Videoconferentie: vraag schriftelijk naar de « gerechtvaardigde omstandigheden » die in het dossier zijn opgenomen, en maak schriftelijk bezwaar als ze niet past (trauma, moeite om voor een scherm te vertellen, nood aan de aanwezigheid van de advocaat of de tolk, geen vertrouwelijk lokaal, ontoereikend materiaal). Het grootste risico betreft personen in bewaring: de bewaring wordt als reden genoemd, maar ze neemt noch het uitzonderlijke karakter van de videoconferentie weg, noch de vier waarborgen van § 5.
+9. Bij een technisch incident (onderbreking, onhoorbaar geluid, slecht verstaanbare tolk, onmogelijkheid om onder vier ogen met de advocaat te spreken): laat het tijdens het onderhoud noteren en betwist het verloop schriftelijk binnen dertig dagen. Daarna worden de technische gegevens die het incident zouden bewijzen, vernietigd.
+
+**In Probasile.** Een nieuw facultatief blok, « Entretien personnel : enregistrement audio, accès et vidéoconférence » (persoonlijk onderhoud: geluidsopname, toegang en videoconferentie), neemt deze verzoeken op voor een verzoek om internationale bescherming. Het is niet standaard aangevinkt. U vindt het in « Choisir les blocs… », onder « La demande ».
+
+**Controles.** De artikelen van de wet van 12 november 2026 zijn gelezen in het Belgisch Staatsblad van 25 november 2026 (blz. 61938 tot 61959); de passages tussen aanhalingstekens zijn citaten uit de officiële Nederlandse tekst. De artikelen 13, 14 en 72 van Verordening (EU) 2024/1348 en de artikelen 5, 12, 15, 77 en 79 van de AVG zijn nagelezen in de Franse versie van het Publicatieblad; ze zijn hier vrij vertaald, niet geciteerd. De link hierboven is het officiële adres (ELI), opgebouwd uit het nummer van de wet; we hebben het niet kunnen openen om het te testen.
+
+### 2026-11-29 | Persoonsgegevens bij de Dienst Vreemdelingenzaken: welke gegevens, voor wie, hoelang, en welke rechten
+Teksten: Wet van 12 november 2026 betreffende de verwerkingen van persoonsgegevens door de Algemene Directie Dienst Vreemdelingenzaken, B.S. 25 november 2026, blz. 61938 (LOI-DONNEES-OE-2026); Verordening (EU) 2016/679 van het Europees Parlement en de Raad van 27 april 2016 betreffende de bescherming van natuurlijke personen in verband met de verwerking van persoonsgegevens en betreffende het vrije verkeer van die gegevens en tot intrekking van Richtlijn 95/46/EG (algemene verordening gegevensbescherming), PB L 119, 4 mei 2016, blz. 1 (RGPD), art. 5, 9, 12 tot 22, 44 tot 49, 77 en 79; Wet van 15 december 1980 betreffende de toegang tot het grondgebied, het verblijf, de vestiging en de verwijdering van vreemdelingen, B.S. 31 december 1980 (LOI1980), art. 30bis  
+Belang: hoog  
+Link: https://www.ejustice.just.fgov.be/eli/loi/2026/11/12/2026008461/moniteur
+
+**Waarover gaat het?** Voor het eerst zegt een wet welke persoonsgegevens de Dienst Vreemdelingenzaken (DVZ) mag verwerken, over wie, voor welke doeleinden, aan wie hij ze mag meedelen, hoelang hij ze bewaart, en hoe de rechten van de personen kunnen worden beperkt. De wet geldt « onverminderd » de AVG en de wet van 30 juli 2018 over gegevensbescherming: die teksten blijven volledig van toepassing (artikel 2, § 1). Als een bijzondere wet een verwerking al regelt, geldt de nieuwe wet alleen voor wat die bijzondere wet niet regelt.
+
+**Inwerkingtreding (artikel 49).**
+
+- Op 5 december 2026: de wet in haar geheel (tiende dag na de bekendmaking van 25 november 2026).
+- Op 25 november 2026: de artikelen 43 tot 46, over de opname van het onderhoud en de videoconferentie (zie de vorige informatie).
+- Op een datum die de Koning moet bepalen: de artikelen 11 tot 13 en 15 tot 18, dat wil zeggen bijna alle regels over de bewaartermijnen. Zolang dat koninklijk besluit er niet is, zijn die termijnen niet in werking. In dat hoofdstuk gelden alleen artikel 14 (vingerafdrukken en gezichtsopnames) en artikel 16 (hangende geschillen).
+
+**De opdrachten die de verwerking rechtvaardigen (artikel 4, § 1).** Zes opdrachten: de aanvragen voor toegang en verblijf; de registratie van de verzoeken om internationale bescherming en de bepaling van de verantwoordelijke lidstaat; de verblijfsaanvragen van kwetsbare personen, met name slachtoffers van mensenhandel en niet-begeleide minderjarigen; de verwijdering; het beheer van de gesloten centra en de FITT-woningen; het beheer van open opvangcentra.
+
+**De betrokken personen (artikel 8).** Zes categorieën:
+
+1. de personen die een visum of een reisautorisatie hebben aangevraagd;
+2. de personen die zich aan de buitengrenzen aanbieden;
+3. de vreemdelingen die zich in België of in een andere lidstaat bevinden;
+4. de vreemdelingen buiten België met een inreisverbod;
+5. de personen in een hervestigingsprocedure;
+6. « de Belgen en de vreemdelingen die een familiale, professionele, economische, sociale of andere band hebben » met een van die personen, wanneer die band in aanmerking moet worden genomen.
+
+Die zesde categorie is zeer ruim. Ze omvat de familie, de werkgever, de garant, maar ook de persoon die onderdak geeft en de persoon die een attest of een getuigenis ondertekent. Hun gegevens worden even lang bewaard als die van de betrokken vreemdeling (artikel 15). Het is nuttig hen daarvan op de hoogte te brengen.
+
+**De gegevens (artikel 6, § 1).** Negentien categorieën:
+
+1. identificatiegegevens, met inbegrip van gezichtsopnames en vingerafdrukken;
+2. financiële bijzonderheden;
+3. persoonlijke kenmerken;
+4. leefgewoonten;
+5. gegevens betreffende de persoonlijkheid, het karakter en/of het gedrag;
+6. samenstelling van het gezin;
+7. hobby's en interesses;
+8. lidmaatschappen (andere dan professionele, politieke of vakbondslidmaatschappen);
+9. strafbare feiten en veroordelingen;
+10. consumptiegewoonten;
+11. kenmerken van de woning;
+12. gezondheid, met inbegrip van genetische gegevens;
+13. studies en vorming;
+14. beroep en tewerkstelling;
+15. ras of etnische afkomst;
+16. seksueel gedrag en seksuele gerichtheid;
+17. politieke opinies;
+18. lidmaatschap van een vakbond;
+19. levensbeschouwelijke of religieuze overtuigingen.
+
+**De gevoelige gegevens (artikel 4, §§ 2 tot 4, en artikel 7).**
+
+- Afkomst, politieke opvattingen, overtuigingen, vakbondslidmaatschap, genetische gegevens, seksueel gedrag en seksuele gerichtheid: alleen als dat noodzakelijk is om redenen van zwaarwegend algemeen belang op grond van de wetgeving, of voor een rechtsvordering.
+- Biometrische gegevens: alleen om redenen van zwaarwegend algemeen belang op grond van de wetgeving.
+- Gezondheid: voor een rechtsvordering, om redenen van zwaarwegend algemeen belang, voor een diagnose of zorgverlening, of voor de volksgezondheid. Gezondheidsgegevens worden verwerkt « onder toezicht van een gezondheidszorgbeoefenaar » die aan het beroepsgeheim gebonden is (artikel 7). Dat is belangrijk voor aanvragen op grond van artikel 9ter.
+
+**De doeleinden (artikel 9).** Zeventien doeleinden: de personen identificeren; visa en reisautorisaties behandelen; controleren aan de grenzen; het verblijf controleren en beslissen over verwijdering en inreisverbod; verblijfsaanvragen behandelen; hervestiging; de procedure voor internationale bescherming (registratie, verantwoordelijke lidstaat, overdracht aan het CGVS, opvolging van het verblijf, verzoeken tot intrekking van de status); verblijfstitels afgeven en intrekken; terugdrijving, verwijdering en overdracht organiseren, met inbegrip van het verkrijgen van reisdocumenten en dwangmaatregelen; inreisverboden opvolgen; boetes opleggen en innen; geschillen beheren; identiteitsfraude en misbruik van procedures bestrijden; kosten van gezondheidszorg, verblijf en verwijdering terugvorderen; inbreuken opsporen en vaststellen; Europese en internationale verplichtingen nakomen. Daarbij komen verslagen en statistieken (§ 2).
+
+**Aan wie de DVZ gegevens mag meedelen: de volledige lijst (artikel 10, § 1).** Achtenveertig ontvangers of categorieën van ontvangers. Elk van hen mag alleen gegevens ontvangen voor het vermelde doel.
+
+1. De diplomatieke of consulaire posten van een andere lidstaat: afgifte van visa.
+2. De Belgische diplomatieke of consulaire posten: afgifte van visa; zoeken naar de duurzame oplossing voor een niet-begeleide minderjarige vreemdeling van wie de voogd een verblijfsaanvraag heeft ingediend.
+3. De Algemene Directie Consulaire Zaken van de FOD Buitenlandse Zaken: afgifte van visa.
+4. De externe dienstverleners waarmee België samenwerkt: afgifte van visa.
+5. De commerciële tussenpersonen waarmee België samenwerkt: afgifte van visa.
+6. De autoriteiten voor grenscontrole aan de buitengrenzen, Belgische of van een andere lidstaat: verificatie en toezicht; beslissingen over binnenkomst, terugdrijving en vasthouding; ontvangst van verzoeken om internationale bescherming aan de grens; beslissingen tegen vervoerders.
+7. De vervoerders: controle van de passagiers; terugdrijving en verwijdering; administratieve sancties; terugvordering van kosten.
+8. De gemeenten: identificatie; opvolging van het verblijf, « met inbegrip van hun eventuele verwijdering en hun eventuele vasthouding »; visum- en verblijfsaanvragen; verblijfstitels; bijhouden van de registers; kennisgeving van beslissingen.
+9. De advocaten, personen en overheden die de Belgische Staat voor de rechtscolleges vertegenwoordigen of verdedigen.
+10. De rechtscolleges waarbij een beroep is ingesteld.
+11. De openbare centra voor maatschappelijk welzijn (OCMW's) en de POD Maatschappelijke Integratie: nagaan of de persoon niet ten laste komt van het socialebijstandsstelsel; verblijfs- en gezondheidskosten terugvorderen; sociale bijstand terugvorderen.
+12. De instellingen van de sociale zekerheid: ten laste komen van het socialebijstandsstelsel; ziekteverzekering; recht van artsen die in verblijfsprocedures optreden om de geneeskunde uit te oefenen.
+13. De FOD Financiën: solvabiliteit van de garant; voldoende bestaansmiddelen; inning van boetes en van kosten van gezondheidszorg, verblijf en verwijdering; Deposito- en Consignatiekas; kennisgeving van beslissingen door de douane.
+14. De federale en de lokale politie: de wetgeving over toegang, verblijf en verwijdering doen naleven.
+15. Het Commissariaat-generaal voor de Vluchtelingen en de Staatlozen: behandeling van verzoeken om internationale bescherming; opvolging van het verblijf van verzoekers en begunstigden, met inbegrip van verzoeken tot intrekking of opheffing van de status; hervestiging; verblijfsaanvragen als staatloze.
+16. Fedasil (Federaal Agentschap voor de opvang van asielzoekers): opvang en materiële hulp; vrijwillige terugkeer; hervestiging; opvolging van de verzoeken om internationale bescherming en de verblijfsaanvragen van de opgevangen personen; opvolging van hun verblijf, met inbegrip van hun eventuele verwijdering.
+17. De onderwijsinstellingen, in België of in een andere lidstaat: verblijf voor studie of opleiding.
+18. De Dienst Voogdij en de voogden: aanvragen van niet-begeleide minderjarige vreemdelingen; identificatie, met inbegrip van het medisch onderzoek voor leeftijdsbepaling; kennisgevingen aan de voogden; opsporing van de familie en duurzame oplossing.
+19. De federale, gewestelijke en gemeenschapsadministraties bevoegd voor buitenlandse werknemers: arbeidsvergunningen en beroepskaarten; opvolging van verblijf en werk; titels en vergunningen; opsporing van inbreuken.
+20. De centrale autoriteiten inzake adoptie: gezinshereniging van adoptieouders.
+21. De buitenlandse ambassades en consulaten in België: identificatie met het oog op terugdrijving, verwijdering of overdracht; verkrijgen van reisdocumenten; uitvoering van overnameovereenkomsten; continuïteit van de medische behandeling van verwijderde personen.
+22. De federale ombudsmannen: klachten en onderzoeken over de werking van de DVZ.
+23. De gouvernementele of niet-gouvernementele organisaties en de verenigingen waarop vreemdelingen een beroep kunnen doen om te worden geïnformeerd, bijgestaan of verdedigd.
+24. De gevangenissen, de inrichtingen tot bescherming van de maatschappij en de strafuitvoeringsrechtbanken: aanvragen en opvolging van het verblijf van gedetineerden en geïnterneerden; verwijdering; strafprocedures die een vertrek inhouden; continuïteit van de zorg bij een overbrenging naar een gesloten centrum.
+25. De Federale Interneauditdienst.
+26. De gewestelijke en gemeenschapsadministraties bevoegd voor de kinderbijslag.
+27. De bevoegde autoriteiten van de lidstaten en van derde landen: visa, reisautorisaties en verblijf; opvolging van het verblijf; terugdrijving, verwijdering en overdracht, in het bijzonder de procedures voor identificatie en voor het verkrijgen van de vereiste reisdocumenten, de overnameovereenkomsten en de organisatie van het vertrek, vrijwillig of niet; continuïteit van de medische behandeling.
+28. De Centrale Autoriteit Burgerlijke Stand: erkenning van buitenlandse akten en vonnissen.
+29. De Dienst Erediensten en Vrijzinnigheid van de FOD Justitie: verblijf van bedienaars van de erediensten.
+30. De instellingen, organen en agentschappen van de Europese Unie: visa, grenzen, vrij verkeer, internationale bescherming, migratie, terugkeer en re-integratie.
+31. Het Hoog Commissariaat voor de vluchtelingen van de Verenigde Naties: uitvoering van zijn opdrachten.
+32. De Veiligheid van de Staat: haar wettelijke opdrachten; beoordeling door de DVZ van de dreiging voor de openbare orde en de nationale veiligheid.
+33. De Algemene Dienst Inlichting en Veiligheid: idem.
+34. Het Coördinatieorgaan voor de dreigingsanalyse (OCAD): idem.
+35. Het Nationaal Crisiscentrum: beheer van nationale crisissen.
+36. De Belgische politionele of gerechtelijke overheden: opsporing, vervolging en bestraffing van misdrijven; strafprocedures die inhouden dat een persoon België verlaat of ernaartoe komt; beoordeling van de dreiging voor de openbare orde of de nationale veiligheid.
+37. Het Rijksarchief: neerlegging van documenten van meer dan dertig jaar oud.
+38. De Internationale Organisatie voor Migratie: vrijwillige terugkeer en re-integratie; hervestiging.
+39. Het Controleorgaan op de politionele informatie, het Vast Comité van Toezicht op de inlichtingen- en veiligheidsdiensten en de Gegevensbeschermingsautoriteit: verzoeken om toegang en klachten.
+40. Het Rekenhof.
+41. Het Rode Kruis: herstel van familiebanden.
+42. Child Focus: verdwijning en uitbuiting van kinderen.
+43. De Algemene Inspectie van de federale politie en van de lokale politie: toezicht op de verwijdering.
+44. De Directie Integriteitsbeoordeling voor Openbare Besturen: risicoanalyses en adviezen aan de gemeenten.
+45. De ziekenhuizen die de DNA-tests voor afstamming uitvoeren bij gezinshereniging.
+46. De Passagiersinformatie-eenheid: grenscontrole en strijd tegen illegale immigratie.
+47. De nationale ETIAS-eenheid: reisautorisaties.
+48. De Algemene Directie Identiteit en Burgerzaken: wachtregister, juistheid van de registers, betwistingen over de hoofdverblijfplaats.
+
+De Koning kan deze lijst « nader bepalen of aanvullen » bij een besluit vastgesteld na overleg in de Ministerraad, na advies van de Gegevensbeschermingsautoriteit (artikel 10, § 2). De lijst kan dus langer worden zonder nieuwe wet.
+
+**Wat problematisch is, en hoe u de persoon verdedigt.**
+
+1. Het land van herkomst. De buitenlandse ambassades en consulaten (21°) en de autoriteiten van derde landen (27°) kunnen gegevens ontvangen om een persoon te identificeren en een doorlaatbewijs te verkrijgen. Artikel 10 bevat geen uitdrukkelijke uitzondering voor verzoekers om internationale bescherming. Die bescherming bestaat wel elders, en de wet zet ze niet opzij. Verordening (EU) 2024/1348 verbiedt de autoriteiten, tijdens de hele procedure en ook na de definitieve beslissing, aan de vermeende actoren van vervolging of ernstige schade informatie over een individueel verzoek om internationale bescherming bekend te maken, of het feit dat een verzoek is ingediend (artikel 7, lid 2, a)). Het verbod geldt dus ook na een weigering: zelfs om een doorlaatbewijs te verkrijgen, mag de DVZ de ambassade niet meedelen dat de persoon asiel heeft gevraagd. De AVG laat een doorgifte naar een derde land bovendien alleen toe als de voorwaarden van hoofdstuk V zijn nageleefd (artikelen 44 tot 49). In elk verzoek van een persoon die zijn autoriteiten vreest, is het voorzichtig zwart op wit te schrijven dat hij zich verzet tegen elk contact met die autoriteiten, en dat verbod in herinnering te brengen.
+2. Het is nog niet bekend welke gegevens naar wie gaan. De wet zegt dat de DVZ « bepaalde » van de gegevens mag meedelen. Een koninklijk besluit moet de categorieën van gegevens, de personen, de doeleinden en de ontvangers met elkaar in verband brengen (artikelen 6, § 2, en 9, § 3). In afwachting bepaalt de AVG de grens: alleen gegevens die toereikend en ter zake dienend zijn en beperkt blijven tot wat noodzakelijk is, mogen worden doorgegeven (artikel 5, lid 1, c)). Een doorgifte van gegevens over gezondheid, seksuele gerichtheid of politieke opvattingen aan een ontvanger die ze niet nodig heeft, is betwistbaar.
+3. De inlichtingendiensten en de politie (14°, 32° tot 34°, 36°) ontvangen gegevens om de « dreiging voor de openbare orde en de nationale veiligheid » te beoordelen. Die beoordeling weegt op het inreisverbod, de vertrektermijn, de bewaring en, vanaf 1 maart 2027, de woonstbetreding (zie de volgende informatie). Des te belangrijker is het om toegang te vragen tot wat die beoordeling onderbouwt.
+4. De OCMW's, de sociale zekerheid en de fiscus (11° tot 13°): de gegevens circuleren om na te gaan of een persoon niet « ten laste komt » van het socialebijstandsstelsel. Een hulpaanvraag kan dus bij de DVZ bekend raken.
+5. Fedasil (16°) ontvangt gegevens om het verblijf van de opgevangen personen op te volgen, met inbegrip van hun eventuele verwijdering.
+6. De verenigingen (23°). De DVZ mag hun gegevens meedelen. Dat schept voor een vereniging geen enkele verplichting om gegevens aan de DVZ te bezorgen.
+
+**De bewaartermijnen (artikelen 11 tot 18).** Ter herinnering: de artikelen 11 tot 13 en 15 tot 18 wachten op een koninklijk besluit.
+
+- Algemene regel: de gegevens zijn « beschikbaar en raadpleegbaar » gedurende vijf jaar (artikel 12, § 1).
+- Die vijf jaar beginnen niet te lopen zolang de persoon in België is. Ze lopen vanaf het ogenblik waarop de DVZ verneemt dat hij het grondgebied heeft verlaten, tenzij hij nog een geldig visum heeft of onder een inreisverbod valt (artikel 13, § 3). Bij een inreisverbod lopen ze vanaf het verstrijken of de opheffing ervan (artikel 13, § 5). In de praktijk worden de gegevens dus het hele verblijf lang bewaard, en daarna nog vijf jaar.
+- Andere beginpunten: voor een visum, het verstrijken van het visum of de weigeringsbeslissing (artikel 13, § 1); aan de grens, de terugdrijving (§ 2); voor een hervestiging, het selectieadvies van het CGVS (§ 6).
+- In een gesloten centrum: de gegevens over het leven in het centrum zijn raadpleegbaar tot het vertrek uit het centrum (artikel 12, § 3), en worden dat opnieuw bij een nieuwe vasthouding (artikel 17, § 3).
+- Vingerafdrukken en gezichtsopnames genomen op grond van artikel 30bis van de wet van 15 december 1980: vijf jaar, daarna vernietiging. Onmiddellijke vernietiging bij overlijden of verkrijging van de Belgische nationaliteit (artikel 14). Het koninklijk besluit van 21 april 2007 over die termijn wordt opgeheven (artikel 48), net als artikel 30bis, § 2, tweede lid (artikel 42).
+- Bij overlijden of verkrijging van de Belgische nationaliteit worden de andere gegevens gearchiveerd en onbeschikbaar gemaakt (artikel 12, § 2).
+- Als er bij het einde van de termijn een geschil hangende is, blijven de gegevens raadpleegbaar voor dat geschil alleen (artikel 16).
+- Na de termijn worden de gegevens niet vernietigd: ze worden gearchiveerd tot hun overdracht aan het Rijksarchief of hun vernietiging (artikel 17, § 1). Ze worden opnieuw raadpleegbaar in vijf gevallen, waaronder een individuele en gemotiveerde beslissing van de Directeur-generaal en het verzoek van de persoon zelf om zijn rechten uit te oefenen (artikel 17, § 2).
+
+**De rechten van de persoon (artikelen 19 tot 25).**
+
+- Het verzoek wordt gericht aan de DVZ (artikel 19). Het gaat om de rechten van de artikelen 13 tot 22 van de AVG: informatie, inzage, rectificatie, wissing, beperking, bezwaar.
+- De DVZ kan vijf rechten « uitstellen, beperken of uitsluiten »: informatie, inzage, rectificatie, wissing en beperking van de verwerking (artikel 21). Het recht van bezwaar (AVG, artikel 21) staat niet in die lijst.
+- Slechts vijf gronden (artikel 20): de openbare orde en de nationale veiligheid; de voorkoming, de opsporing en de vervolging van strafbare feiten; schendingen van de beroepscodes voor gereglementeerde beroepen; de bescherming van de betrokkene of van de rechten en vrijheden van anderen; het beroepsgeheim.
+- De beperking geldt alleen voor de gegevens « die verband houden met » die belangen (artikel 22). Voor de rest van het dossier blijft de inzage verschuldigd.
+- Ze wordt om de zes maanden opnieuw onderzocht, en bij het afsluiten van de administratieve, tuchtrechtelijke of strafrechtelijke procedure (artikel 23).
+- De persoon wordt schriftelijk ingelicht over de beperking en de redenen ervan, tenzij dat het beschermde belang in gevaar brengt (artikel 24, § 1). Hij wordt ingelicht over de mogelijkheid om klacht in te dienen bij de Gegevensbeschermingsautoriteit en een beroep in te stellen bij de rechter (artikel 24, § 3), en over het einde van de beperking (§ 4).
+- De redenen worden opgenomen in een register dat ter beschikking staat van de Gegevensbeschermingsautoriteit (artikel 24, § 2). De functionaris voor gegevensbescherming van de DVZ wordt van elke beperking op de hoogte gebracht en kan een nieuw onderzoek vragen (artikel 25).
+
+In de praktijk: een antwoord als « inzage geweigerd om redenen van openbare orde » volstaat niet. Vraag welke gegevens het betreft, herinner eraan dat de rest van het dossier moet worden meegedeeld, vraag een nieuw onderzoek aan de functionaris voor gegevensbescherming, en wend u daarna tot de Gegevensbeschermingsautoriteit.
+
+**De gegevensbanken van de DVZ (artikelen 26 tot 39).**
+
+- Het personeel heeft alleen toegang tot de gegevens die het nodig heeft, is gebonden aan een vertrouwelijkheidsplicht en moet worden opgeleid (artikelen 26 tot 28).
+- De Belgische openbare overheden en de openbare instellingen naar Belgisch recht kunnen toegang vragen tot de gegevensbanken (artikel 29). De Directeur-generaal verleent die onder vier voorwaarden (rechtmatigheid, welbepaalde doeleinden, toereikende en niet-overmatige gegevens, veiligheid), na advies van de functionaris voor gegevensbescherming (artikel 31).
+- Die machtigingen en adviezen worden op de website van de DVZ bekendgemaakt (artikel 32). Zo kunt u nagaan welke administraties rechtstreeks toegang hebben.
+- Elke verwerking wordt geregistreerd: auteur, datum en uur, aard, betrokken persoon en, bij een mededeling, de identiteit van de ontvanger (artikelen 33 en 34). Die sporen worden tien jaar bewaard (artikel 36). Ze maken een precies antwoord mogelijk op de vraag « aan wie zijn mijn gegevens meegedeeld? » (AVG, artikel 15, lid 1, c)).
+- De toegangen die vóór de wet zijn verleend, blijven geldig als hun aanpassing binnen vier maanden begint en binnen twee jaar eindigt; anders worden ze ingetrokken (artikel 40).
+
+**Controles.** Alle geciteerde artikelen van de wet van 12 november 2026 zijn gelezen in het Belgisch Staatsblad van 25 november 2026. De lijst van de ontvangers is volledig, maar hun doeleinden zijn samengevat: zie voor de details artikel 10 in het Staatsblad. Artikel 7 van Verordening (EU) 2024/1348 en de artikelen 5, 15 en 44 van de AVG zijn nagelezen in de Franse versie van het Publicatieblad en hier vrij vertaald; de andere artikelen van de AVG zijn zonder nalezing aangehaald. Op 29 november 2026 was geen uitvoeringsbesluit bekend.
+
+### 2026-11-29 | Woonstbetreding: vanaf 1 maart 2027 mag de politie een woning betreden voor een verwijdering
+Teksten: Wet van 12 november 2026 tot wijziging van de wet van 15 december 1980 betreffende de toegang tot het grondgebied, het verblijf, de vestiging en de verwijdering van vreemdelingen wat de woonstbetreding betreft, B.S. 25 november 2026, blz. 61959 (LOI-VISITE-2026); Wet van 15 december 1980 betreffende de toegang tot het grondgebied, het verblijf, de vestiging en de verwijdering van vreemdelingen, B.S. 31 december 1980 (LOI1980), art. 74/7 en 74/7/1  
+Belang: hoog  
+Link: https://www.ejustice.just.fgov.be/eli/loi/2026/11/12/2026008468/moniteur
+
+**Waarover gaat het?** De wet van 12 november 2026 laat de politie toe de verblijfplaats van een vreemdeling te betreden om hem aan te houden met het oog op zijn verwijdering, met een machtiging van een onderzoeksrechter. Ze vervangt artikel 74/7 van de wet van 15 december 1980 en voegt een artikel 74/7/1 in.
+
+**Niet vóór 1 maart 2027.** De wet treedt in werking op 1 maart 2027. De Koning kan een vroegere datum bepalen (artikel 7 van de wet). Op 29 november 2026 was geen dergelijk besluit bekend. Tot dan verandert er niets: de woning is onschendbaar (artikel 15 van de Grondwet), en de politie mag voor een verblijfscontrole geen woning betreden zonder de toestemming van de bewoner.
+
+**Wie kan worden geviseerd: zes voorwaarden, alle zes vereist (artikel 74/7/1, § 1).**
+
+1. « Er bestaan redelijke gronden om aan te nemen dat de vreemdeling een gevaar voor de openbare orde of de nationale veiligheid vormt. »
+2. Hij maakt het voorwerp uit van een uitvoerbare maatregel tot terugdrijving, verwijdering of overdracht.
+3. Hij werkt niet mee aan de uitvoering van die maatregel.
+4. Hij verblijft in een plaats die niet voor het publiek toegankelijk is, en er zijn redelijke gronden om aan te nemen dat hij zich daar bevindt.
+5. De machtiging is noodzakelijk, en « geen andere, minder ingrijpende maatregel » kan doeltreffend worden toegepast.
+6. De machtiging is proportioneel ten aanzien van de belangen van de vreemdeling en van de derden die op dat adres verblijven.
+
+De wet voegt drie grenzen toe:
+
+- « Ten aanzien van een minderjarige kan geen machtiging tot woonstbetreding worden verzocht. »
+- « Het louter zich bevinden in onwettig verblijf op het grondgebied is op zich niet voldoende om beschouwd te worden als een gevaar voor de openbare orde of nationale veiligheid. »
+- Een strafrechtelijk feit volstaat op zich evenmin, ook al kan het in rekening worden genomen.
+
+**Bij wie.** In de verblijfplaats van de vreemdeling, ook als het de woon- of verblijfplaats van een derde is (§ 1). De persoon die onderdak geeft, is dus betrokken.
+
+**De procedure (artikel 74/7/1, § 2).**
+
+- De minister of zijn gemachtigde (de DVZ) wendt zich tot de onderzoeksrechter van de verblijfplaats, met een eenzijdig en gemotiveerd verzoekschrift. De geviseerde persoon wordt niet verwittigd en niet gehoord.
+- Het verzoekschrift bevat zes elementen: de identiteit van de vreemdeling en zijn gekende kwetsbaarheden; het adres; de wettelijke basis; alle documenten waaruit blijkt dat de voorwaarden vervuld zijn; de identiteit van de derden die op het adres verblijven en hun gekende kwetsbaarheden; de gezinssituatie van de vreemdeling. Het volledige administratieve dossier wordt bijgevoegd.
+- De rechter kan bijkomende informatie vragen. Hij neemt een gemotiveerde beslissing binnen zeven werkdagen en bepaalt de modaliteiten van de uitvoering.
+- « Tegen deze beslissing kan geen beroep worden ingesteld. »
+- Bij een weigering kan een nieuw verzoek alleen worden ingediend « op grond van een nieuw element », en het moet de eerdere verzoeken en beslissingen vermelden.
+- De machtiging wordt « binnen een redelijke termijn » uitgevoerd.
+
+**De kinderen (§ 2).** Als er minderjarigen op het adres verblijven, gaat de rechter na of de machtiging proportioneel is ten aanzien van « het hoger belang van het kind » en bepaalt hij de modaliteiten van de uitvoering ten aanzien van hen. In hun aanwezigheid wordt « een zo weinig mogelijk ingrijpende aanpak gehanteerd », met aandacht voor het recht op informatie van kinderen en het vermijden van scheiding van gezinsleden. De wet kondigt « een multidisciplinaire omkadering met duidelijke richtlijnen en structurele nazorg » aan.
+
+**Het verloop (§§ 3 en 4, en artikel 74/7).**
+
+- Alleen tussen 5 uur en 21 uur (§ 3).
+- De politie kan de bijstand van een slotenmaker vorderen (§ 3).
+- De politie wordt begeleid door een of meer ambtenaren van de DVZ (artikel 74/7, derde lid).
+- Alleen de persoon voor wie de machtiging geldt, mag worden aangehouden: « kan enkel de vreemdeling ten aanzien van wie deze machtiging tot woonstbetreding werd bekomen, bestuurlijk worden aangehouden » (artikel 74/7, tweede lid). De andere aanwezigen mogen bij die gelegenheid niet worden aangehouden, wat hun verblijfssituatie ook is.
+- De bestuurlijke aanhouding duurt ten hoogste vierentwintig uur (artikel 74/7, eerste lid).
+- Er wordt een proces-verbaal opgemaakt en overhandigd aan de geviseerde persoon. Een afschrift van de door de rechter ondertekende machtiging wordt hem tijdens de woonstbetreding overhandigd (§ 3).
+- De andere aanwezigen die in de woning verblijven of er eigenaar van zijn, kunnen op verzoek toegang krijgen tot het proces-verbaal en tot de machtiging. Hun identiteit wordt geverifieerd en in het proces-verbaal genoteerd (§ 3).
+- De politie kan de geviseerde persoon om zijn identiteitsdocumenten vragen. Alleen als hij daaraan geen gevolg geeft, mag de politie in de woning zoeken naar « deze identiteits- of verblijfsdocumenten » (§ 4, eerste lid).
+- Als de persoon wordt aangehouden, worden de gevonden of voorgelegde documenten meegenomen en in het proces-verbaal vermeld (§ 4, tweede lid).
+
+**Hoe u de persoon verdedigt.**
+
+1. Vóór 1 maart 2027 (of de datum die de Koning bepaalt) kan op deze basis geen woonstbetreding plaatsvinden.
+2. Vraag de machtiging te zien. Ze moet ondertekend zijn door een onderzoeksrechter en een met naam genoemde persoon en een precies adres vermelden. Er moet een afschrift worden overhandigd. De bewoners en de eigenaar hebben het recht ze in te zien.
+3. Noteer het uur. Vóór 5 uur of na 21 uur is de woonstbetreding onwettig.
+4. Ga na wie wordt aangehouden. Alleen de persoon die in de machtiging is genoemd, mag dat. De aanhouding van een andere aanwezige, bijvoorbeeld een andere bewoner zonder verblijfstitel, heeft in deze wet geen basis.
+5. Ga de zes voorwaarden na, vooral de eerste. Onwettig verblijf volstaat niet. Een veroordeling volstaat op zich niet. Vraag op welke concrete feiten het « gevaar voor de openbare orde » steunt. Ga ook na of de verwijderingsmaatregel wel uitvoerbaar is: een schorsend beroep of een lopend verzoek om internationale bescherming staat dat in de weg.
+6. Ga de « niet-medewerking » en het ontbreken van een minder ingrijpende maatregel na. Een persoon die op de oproepingen is ingegaan, een gekend adres heeft of een terugkeertraject volgt, kan aanvoeren dat die voorwaarden niet vervuld zijn.
+7. De doorzoeking is beperkt. Ze betreft alleen identiteits- of verblijfsdocumenten, en alleen als de persoon geen gevolg heeft gegeven aan het verzoek om ze voor te leggen. De wet heeft het niet over telefoons, computers of de papieren van de andere bewoners. Alles wat wordt meegenomen, moet in het proces-verbaal staan.
+8. De kinderen. Ga na of de rechter hun hoger belang heeft onderzocht en modaliteiten heeft bepaald, of het gezin niet is gescheiden en of de kinderen zijn geïnformeerd.
+9. De persoon die onderdak geeft. De rechter moet rekening hebben gehouden met zijn belangen en kwetsbaarheden (voorwaarde 6; verzoekschrift, 5°). Zijn identiteit wordt genoteerd. Hij mag in dit kader niet worden aangehouden.
+10. De rechtsmiddelen. Tegen de beslissing van de onderzoeksrechter kan geen beroep worden ingesteld. De bestuurlijke aanhouding zelf (ten hoogste vierentwintig uur, artikel 74/7) staat niet bij de maatregelen die op grond van artikel 71 van de wet van 15 december 1980 kunnen worden aangevochten. De vasthouding die daarna met het oog op de verwijdering wordt beslist (artikel 7), kan daarentegen worden aangevochten met een verzoekschrift bij de raadkamer van de correctionele rechtbank van de verblijfplaats of van de plaats waar de persoon is aangetroffen. Dat beroep kan van maand tot maand opnieuw worden ingesteld (artikel 71). Daar, en in het beroep tegen de verwijderingsmaatregel, kan de onregelmatigheid van de woonstbetreding (machtiging, uur, voorwaarden, aangehouden persoon) worden ingeroepen. Bewaar het proces-verbaal en het afschrift van de machtiging, en noteer de namen van de getuigen.
+11. Het Grondwettelijk Hof. Een beroep tot vernietiging kan worden ingesteld binnen zes maanden na de bekendmaking, dus tot 25 mei 2027. Een vordering tot schorsing moet binnen drie maanden worden ingesteld, dus tot 25 februari 2027, vóór de inwerkingtreding op 1 maart 2027 (bijzondere wet van 6 januari 1989 op het Grondwettelijk Hof, artikelen 3, § 1, en 21). Er is een precedent. In 2017 vernietigde het Hof de bepaling die een huiszoeking toeliet via het « mini-onderzoek », zonder opening van een gerechtelijk onderzoek. Het oordeelde dat de huiszoeking, wegens de ernst van de inmenging in het recht op eerbiediging van het privéleven en in de onschendbaarheid van de woning, alleen kon worden toegestaan in een kader waarin de betrokkenen een georganiseerd recht hebben om inzage in het dossier te vragen en waarin de regelmatigheid van de procedure kan worden getoetst (arrest nr. 148/2017 van 21 december 2017, B.22.4; schending van de artikelen 10, 11, 15 en 22 van de Grondwet). Dat arrest betreft de strafprocedure: het is een argument naar analogie. Het weegt, omdat de woonstbetreding hier wordt toegestaan op eenzijdig verzoekschrift, zonder dat de persoon inzage heeft in het dossier, en zonder beroep.
+12. De evaluatie. De minister moet uiterlijk achttien maanden na de inwerkingtreding een evaluatie aan de Kamer bezorgen, waarbij « bijzondere aandacht » gaat naar « de impact op minderjarigen » (artikel 6 van de wet). De incidenten die verenigingen en advocaten documenteren, horen daarin thuis.
+
+**In Probasile.** Geen enkel blok verandert. De woonstbetreding betreft de gedwongen uitvoering, niet het verzoek tot niet-afgifte van een bevel om het grondgebied te verlaten. De opvolging (« Vérifier la législation… ») zal de artikelen 74/7 en 74/7/1 melden zodra Justel ze in de wet van 15 december 1980 heeft opgenomen.
+
+**Controles.** De artikelen 74/7 en 74/7/1 zijn gelezen in het Belgisch Staatsblad van 25 november 2026 (blz. 61959 tot 61961); de passages tussen aanhalingstekens zijn citaten uit de officiële Nederlandse tekst. Arrest nr. 148/2017 van het Grondwettelijk Hof is nagelezen in het Frans (overweging B.22.4 en dictum) en hier vrij vertaald. Artikel 71 van de wet van 15 december 1980 is nagelezen op Justel, en de termijnen van zes en drie maanden in de bijzondere wet van 6 januari 1989. Eén punt is niet nagelezen: de beschrijving van de toestand vóór 1 maart 2027, gegeven op grond van het beginsel van artikel 15 van de Grondwet. De link hierboven is het officiële adres (ELI), opgebouwd uit het nummer van de wet; we hebben het niet kunnen openen om het te testen.
+
+### 2026-11-29 | Probasile 1.2.2: een blok over de opname van het onderhoud, twee wetten in de referenties
+Belang: informatie
+
+**Blok.** Een nieuw facultatief blok voor het verzoek om internationale bescherming: « Entretien personnel : enregistrement audio, accès et vidéoconférence » (zie de eerste informatie hierboven). Het is niet standaard aangevinkt. Geen enkel ander blok is gewijzigd. Zoals bij elke nieuwe versie wordt de bibliotheek bijgewerkt als u ze niet had gewijzigd. Anders wordt de nieuwe versie naast de uwe geplaatst.
+
+**Referenties.** Drie referenties zijn toegevoegd: de wet van 12 november 2026 over de gegevens die de Dienst Vreemdelingenzaken verwerkt (LOI-DONNEES-OE-2026), de wet van 12 november 2026 over de woonstbetreding (LOI-VISITE-2026) en de algemene verordening gegevensbescherming (RGPD). De vermelding « à vérifier » bij de wet van 15 december 1980 wijst op de twee wetten die haar wijzigen.
+
+**Opvolging.** « Vérifier la législation… » volgt voortaan de wet van 12 november 2026 over de gegevens die de Dienst Vreemdelingenzaken verwerkt. De wijzigingen van de wet van 15 december 1980 (artikelen 30bis, 51/5/4, 51/10/1, 57/5quinquies, 57/5sexies, 57/11/1, 74/7 en 74/7/1) verschijnen in het verslag zodra Justel ze heeft opgenomen.
+
 ### 2026-10-31 | Nieuwe Europese terugkeerverordening: wat vandaag geldt en wat vanaf 17 oktober 2027 geldt
 Teksten: Verordening (EU) 2026/2280 van het Europees Parlement en de Raad van 7 oktober 2026 tot vaststelling van een gemeenschappelijk systeem voor de terugkeer van illegaal in de Unie verblijvende onderdanen van derde landen en tot intrekking van Richtlijn 2008/115/EG van het Europees Parlement en de Raad, Richtlijn 2001/40/EG van de Raad en Beschikking 2004/191/EG van de Raad, PB L, 2026/2280, 15 oktober 2026 (REG2026-2280) ; Richtlijn 2008/115/EG van het Europees Parlement en de Raad van 16 december 2008 over gemeenschappelijke normen en procedures in de lidstaten voor de terugkeer van onderdanen van derde landen die illegaal op hun grondgebied verblijven, PB L 348, 24 december 2008, blz. 98 (DIR2008-115) ; Wet van 15 december 1980 betreffende de toegang tot het grondgebied, het verblijf, de vestiging en de verwijdering van vreemdelingen, B.S. 31 december 1980 (LOI1980), art. 7, 74/11, 74/13, 74/14 en 74/17 ; Wet van 17 juni 2026 betreffende de Raad voor Vreemdelingenbetwistingen, B.S. 19 juni 2026 (LOI-CCE-2026)  
 Blokken: Retour : ce qui s’applique aujourd’hui et à partir du 17 octobre 2027 ; Convention de Genève : la Belgique est liée, et le droit de l’Union doit la respecter ; Non-refoulement : vérifier le risque et reporter l’éloignement ; Recours : effet suspensif et délai de trente jours ; Intérêt supérieur de l’enfant : ce qui s’applique déjà ; Pays de retour et accords avec des pays tiers (« hubs de retour ») ; Délai de départ et interdiction d’entrée : la mesure la moins lourde ; Rétention et mesures de contrainte : les garde-fous ; Après un refus : une décision de retour toujours soumise au non-refoulement ; Personne gravement malade : protection contre l’éloignement en droit de l’Union ; Dispositif  
@@ -331,7 +919,7 @@ De blokken van Probasile dekken beide regelingen: ze citeren de regel van vandaa
 - Onderzoek van het risico. Vandaag al verplichten de richtlijn en artikel 74/13 van de wet ertoe het risico te onderzoeken vóór de beslissing. Vanaf 17 oktober 2027 moet de overheid, zodra de persoon een risico aanvoert of zij ervan op de hoogte is, hem naar de asielprocedure doorverwijzen of het risico beoordelen, uiterlijk vóór de verwijdering (artikel 10, § 7). Let op: een nieuwe beoordeling volgt alleen bij « gestaafde » informatie. Documenteer het risico dus vroeg, met stukken en bronnen.
 - De rechter. Het beroep omvat « een volledig onderzoek van zowel de feiten als de rechtsgronden », en de rechter gaat het non-refoulement na wanneer het dossier op een risico wijst (artikel 26). Kosteloze rechtsbijstand is op verzoek verschuldigd, behoudens uitzonderingen (artikel 25, §§ 1 en 4).
 - Kinderen. Het belang van het kind is een « primaire overweging » (artikel 15, van toepassing sinds 16 oktober 2026). De verordening bevestigt zo een vereiste dat nu al voor elk terugkeerbesluit geldt (richtlijn, artikel 5; wet van 15 december 1980, artikel 74/13). Niet-begeleide minderjarigen mogen niet naar een « terugkeerhub » worden gestuurd (artikel 14, § 5, van toepassing sinds 16 oktober 2026) en moeten vanaf 17 oktober 2027 worden gehoord (artikel 17). De weigering van een leeftijdsbepaling schept enkel een weerlegbaar vermoeden (artikel 16, § 6).
-- Het Verdrag van Genève is bindend. België heeft het op 22 juli 1953 geratificeerd en is op 8 april 1969 tot het Protocol van 1967 toegetreden. Het Unierecht moet het eerbiedigen, en de Europese regels moeten in overeenstemming ermee worden uitgelegd (artikel 78 VWEU; artikel 18 van het Handvest; HvJ EU, arrest M, 14 mei 2019, punten 74 en 81). De wet van 15 december 1980 behoudt zelf de « gunstigere bepalingen opgenomen in een internationaal verdrag » (artikel 7). Bovendien vrijwaart artikel 351 VWEU de verplichtingen uit verdragen die vóór 1958 zijn gesloten, wat het Verdrag van 1951 dekt (maar niet het Protocol van 1967).
+- Het Verdrag van Genève is bindend. België heeft het op 22 juli 1953 geratificeerd en is op 8 april 1969 tot het Protocol van 1967 toegetreden. Het Unierecht moet het eerbiedigen, en de Europese regels moeten in overeenstemming ermee worden uitgelegd (artikel 78 VWEU; artikel 18 van het Handvest; HvJ EU, arrest M, 14 mei 2019, punten 74 en 81). De wet van 15 december 1980 behoudt zelf de « gunstigere bepalingen opgenomen in een internationaal verdrag » (artikel 7). Bovendien vrijwaart artikel 351 VWEU de verplichtingen uit verdragen die vóór 1958 zijn gesloten, wat het Verdrag van 1951 dekt (maar niet het Protocol van 1967). Het blok toont aan dat artikel 33 in de drie hypothesen geldt: heeft het directe werking, dan gaat het voor op de wet (Cass. 27 mei 1971, Le Ski); heeft het die niet, dan blijft België gebonden, behoudt de wet de gunstigere verdragen en toetst het Grondwettelijk Hof de naleving van verdragen zonder directe werking te eisen (Arbitragehof 22 juli 2003, nr. 106/2003, B.4.2); ten slotte legt het Unierecht het rechtstreeks op, aangezien Verordening (EU) 2024/1347 de eerbiediging van non-refoulement « overeenkomstig het Unierecht en het internationaal recht » vereist (artikel 21), zonder de uitzonderingen van de vroegere richtlijn.
 
 **Wat strenger wordt vanaf 17 oktober 2027.**
 
@@ -349,12 +937,12 @@ De blokken van Probasile dekken beide regelingen: ze citeren de regel van vandaa
 
 1. In een verzoek tot niet-afgifte van een bevel om het grondgebied te verlaten zijn de nieuwe blokken « Retour… », « Convention de Genève… » en « Non-refoulement… » standaard aangevinkt. Ze citeren al artikel 4 van de verordening, dat sinds 16 oktober 2026 geldt; het blok over het belang van het kind citeert artikel 15.
 2. Staaf het risico zo vroeg mogelijk: dat is de voorwaarde voor een nieuw onderzoek (artikel 10, § 7).
-3. Stel na een beslissing meteen beroep en een vordering tot schorsing in. Controleer de termijn die in de beslissing staat: hij kan korter zijn wanneer op het terugkeerbesluit een verwijderingsbeslissing volgt of wanneer de persoon is vastgehouden.
+3. Stel na een beslissing meteen beroep in en vraag de schorsing in het verzoekschrift zelf: de wet van 17 juni 2026 eist dat de vordering « in de eerste mogelijke proceshandeling » wordt geformuleerd, en de rechter is verplicht het terugkeerbesluit te schorsen als hij een risico op schending vaststelt van het non-refoulementbeginsel, van artikel 2 of 3 van het Europees Verdrag voor de Rechten van de Mens of van artikel 4 van het Handvest (artikel 2.31, § 4). Het beroep tegen een verwijderingsbeslissing is van rechtswege schorsend (artikel 2.31, § 5). De termijn bedraagt 30 dagen (artikel 2.15, § 1), maar valt terug tot 5 dagen vanaf een verwijderingsbeslissing die op het terugkeerbesluit volgt, en tot 10 dagen als de persoon wordt vastgehouden of als aan het terugkeerbesluit een verwijderingsbeslissing is gekoppeld (artikel 2.15, §§ 1 en 2).
 4. Roep voor kinderen artikel 15 van de verordening en artikel 74/13 van de wet van 15 december 1980 in.
 
-**Na te gaan.** De citaten uit de verordening zijn in het Publicatieblad nagelezen. De arresten van het Hof van Justitie in de nieuwe blokken (Gnandi, Abdida, B. t. OCMW van Luik, M. A., K.A., TQ, X (medicinale cannabis), AA, FMS, Kadzoev, ambtshalve onderzoek van de bewaring) worden geciteerd voor hun leer: de nummers van de punten konden hier niet worden nagelezen. Ze zijn in de referenties van Probasile als « à vérifier » gemarkeerd. De kortere Belgische beroepstermijnen (5 of 10 dagen) zijn gelezen in de tekst aangenomen in commissie (Parl. St. Kamer 56 1399/007), niet in het Belgisch Staatsblad. Op 31 oktober 2026 was geen Belgische uitvoeringswet van de verordening bekend. Ten slotte bevat de verordening geen overgangsbepaling voor beslissingen die vóór 17 oktober 2027 zijn genomen en daarna worden uitgevoerd of betwist.
+**Controles.** De citaten uit de verordening zijn in het Publicatieblad nagelezen. De arresten van het Hof van Justitie en van het Europees Hof voor de Rechten van de Mens in de nieuwe blokken zijn in hun officiële tekst nagelezen (kamer, ECLI, punten). De wet van 17 juni 2026 is op Justel nagelezen (artikelen 2.15 en 2.31). Op 1 november 2026 was geen Belgische uitvoeringswet van de verordening bekend. Ten slotte bevat de verordening geen overgangsbepaling voor beslissingen die vóór 17 oktober 2027 zijn genomen en daarna worden uitgevoerd of betwist.
 
-### 2026-10-31 | Probasile 1.2: de terugkeerverordening in de blokken, de opvolging en de rechtspraak
+### 2026-10-31 | Probasile 1.2.1: de terugkeerverordening in de blokken, de opvolging en de rechtspraak
 Belang: informatie
 
 **Blokken.** Tien nieuwe blokken behandelen Verordening (EU) 2026/2280 en Richtlijn 2008/115/EG (zie de informatie hierboven). Het beschikkend gedeelte van het verzoek tot niet-afgifte van een bevel om het grondgebied te verlaten vraagt ook, in ondergeschikte orde, het uitstel van de verwijdering en geen inreisverbod. Het standaardblok « Non-refoulement (renvois) » van het verzoek om internationale bescherming neemt het blok over het Verdrag van Genève over. Zoals bij elke nieuwe versie wordt de bibliotheek bijgewerkt als u ze niet had gewijzigd. Anders wordt de nieuwe versie naast de uwe geplaatst.
@@ -396,7 +984,7 @@ Deze termijnen passen in het kader van Verordening (EU) 2024/1348: 5 tot 10 dage
 
 Andere wijzigingen: de terechtzitting wordt de uitzondering (ze moet worden gevraagd), het verzoekschrift wordt beperkt in lengte, en de rechter kan vertrouwelijke stukken inzien.
 
-Na te gaan: de cijfers hierboven komen uit secundaire bronnen (Dienst Vreemdelingenzaken, pers, advocatenkantoren). De tekst van de wet kon hier niet worden nagelezen, in het bijzonder de precieze verdeling van de beslissingen over de drie procedures. De termijn die geldt, is de termijn die vermeld staat in de ter kennis gebrachte beslissing, die de rechtsmiddelen moet vermelden (Verordening (EU) 2024/1348, artikel 36, § 3). De wetgevingsopvolging van Probasile volgt deze wet voortaan.
+Bijwerking van 1 november 2026: deze termijnen zijn nagekeken in de tekst van de wet (Justel, artikel 2.15). Zie ook de informatie van 31 oktober 2026 over terugkeer, met de termijnen voor terugkeer- en verwijderingsbeslissingen en de schorsing (artikel 2.31). De termijn die geldt, is de termijn die vermeld staat in de ter kennis gebrachte beslissing, die de rechtsmiddelen moet vermelden (Verordening (EU) 2024/1348, artikel 36, § 3). De wetgevingsopvolging van Probasile volgt deze wet voortaan.
 
 ### 2026-09-29 | Probasile 1.0.4: het tabblad Jurisprudence wordt uitgebreid
 Belang: informatie
@@ -585,6 +1173,300 @@ Het verslag aan de Koning herinnert er ook aan dat afkomstig zijn uit een veilig
 
 Diese deutsche Fassung ist eine Übersetzung zur Information; maßgeblich sind die französische Fassung oben und die amtlichen Texte. Das Programm Probasile ist französischsprachig: Die Namen der Schaltflächen und Bausteine stehen daher auf Französisch, teilweise mit einer Übersetzung in Klammern. Zitate aus französischsprachigen Quellen (Königlicher Erlass, Bericht an den König, Urteile) und aus EU-Verordnungen sind frei übersetzt: Prüfen Sie vor dem Zitieren den amtlichen deutschen Wortlaut (Belgisches Staatsblatt, Amtsblatt der Europäischen Union). Die Texte werden mit ihrer amtlichen Bezeichnung angegeben, gefolgt von ihrem Kürzel in Probasile in Klammern.
 
+### 2026-11-29 | Asylanhörung: Tonaufzeichnung und Videokonferenz, was das Gesetz erlaubt und was es verbietet
+Texte: Gesetz vom 12. November 2026 über die Verarbeitungen personenbezogener Daten durch die Generaldirektion Ausländeramt, B.S. vom 25. November 2026, S. 61938 (LOI-DONNEES-OE-2026), Art. 43 bis 47 und 49; Gesetz vom 15. Dezember 1980 über die Einreise ins Staatsgebiet, den Aufenthalt, die Niederlassung und das Entfernen von Ausländern, B.S. vom 31. Dezember 1980 (LOI1980), Art. 51/5/4, 51/10/1, 57/5quinquies, 57/5sexies und 57/11/1; Verordnung (EU) 2024/1348 des Europäischen Parlaments und des Rates vom 14. Mai 2024 zur Einführung eines gemeinsamen Verfahrens zur Gewährung internationalen Schutzes in der Union und zur Aufhebung der Richtlinie 2013/32/EU, ABl. L, 2024/1348, 22.5.2024 (REG2024-1348), Art. 13, 14 und 72; Verordnung (EU) 2016/679 des Europäischen Parlaments und des Rates vom 27. April 2016 zum Schutz natürlicher Personen bei der Verarbeitung personenbezogener Daten, zum freien Datenverkehr und zur Aufhebung der Richtlinie 95/46/EG (Datenschutz-Grundverordnung), ABl. L 119, 4.5.2016, S. 1 (RGPD), Art. 5, 12, 15, 77 und 79  
+Bausteine: Entretien personnel : enregistrement audio, accès et vidéoconférence  
+Bedeutung: hoch  
+Link: https://www.ejustice.just.fgov.be/eli/loi/2026/11/12/2026008461/moniteur
+
+**Worum geht es?** Das Gesetz vom 12. November 2026 über die Daten, die das Ausländeramt verarbeitet (siehe die folgende Information), ändert auch das Asylverfahren. Die Artikel 43 bis 46 regeln die Tonaufzeichnung der persönlichen Anhörung und die Anhörung per Videokonferenz, beim Ausländeramt und beim Generalkommissariat für Flüchtlinge und Staatenlose (Generalkommissariat).
+
+**In Kraft seit dem 25. November 2026.** Die Artikel 43 bis 46 sind am Tag der Veröffentlichung des Gesetzes im Belgischen Staatsblatt in Kraft getreten (Artikel 49 Absatz 3). Der Rest des Gesetzes tritt am 5. Dezember 2026 in Kraft.
+
+Vier Artikel des Gesetzes vom 15. Dezember 1980 sind betroffen:
+
+- Artikel 57/5quinquies (ersetzt): Tonaufzeichnung der Anhörung beim Generalkommissariat;
+- Artikel 57/5sexies (ersetzt): Videokonferenz beim Generalkommissariat;
+- Artikel 51/5/4 (neu): Tonaufzeichnung der Anhörung beim Ausländeramt, im Verfahren zur Bestimmung des zuständigen Mitgliedstaats (« Dublin »);
+- Artikel 51/10/1 (neu): Videokonferenz beim Ausländeramt, für die Erklärung, den Fragebogen und die Anhörung.
+
+**« Zuständiger Mitgliedstaat »: Worum geht es?** Bevor ein Asylantrag geprüft wird, stellt das Ausländeramt fest, welches europäische Land ihn bearbeiten muss. Das ist das sogenannte « Dublin-Verfahren » (Verordnung (EU) 2024/1351). Ist ein anderes Land zuständig, zum Beispiel das Land, das der Person ein Visum erteilt hat, oder das Land, in dem sie schon Asyl beantragt hat, kann Belgien sie dorthin überstellen. Ist « Belgien zuständig », prüft Belgien den Antrag selbst: Die Akte geht dann vom Ausländeramt an das Generalkommissariat.
+
+**Die Tonaufzeichnung beim Generalkommissariat (Artikel 57/5quinquies).**
+
+- Die Anhörung wird mit Ton aufgezeichnet. Eine Bildaufzeichnung gibt es nie. Die Aufzeichnung wird der Akte des Antragstellers beigefügt (§ 1).
+- Nur zwei Verwendungen sind erlaubt: die Qualität der schriftlichen Niederschrift der Anhörung zu überprüfen, wenn daran Zweifel bestehen, und gegebenenfalls als Beweismittel für einen solchen Qualitätsmangel zu dienen, im Rahmen oder im Hinblick auf eine Beschwerde (§ 2 Absatz 1). Hinzu kommt die technische Verwaltung des Systems (§ 2 Absatz 2).
+- Alles andere ist verboten: Die Aufzeichnung und ihre Metadaten werden « nicht zu anderen Zwecken verarbeitet ». Das Gesetz nennt drei Verbote: das Personal des Generalkommissariats zu bewerten, Systeme zur automatischen Spracherkennung oder zur automatischen Übersetzung zu entwickeln oder zu trainieren, und die Niederschrift der Anhörung anhand der Aufzeichnung zu erstellen (§ 2 Absatz 3).
+- Der Antragsteller wird im Voraus über die Aufzeichnung, ihren Zweck, die übrigen wesentlichen Elemente der Verarbeitung seiner Daten und die Maßnahmen zur Vertraulichkeit informiert (§ 3).
+- Der Zugang: Der Antragsteller hat beim Generalkommissariat Zugang zur Aufzeichnung, um eine Beschwerde einzureichen, und danach beim Rat für Ausländerstreitsachen während des Beschwerdeverfahrens (Artikel 2.19 des Gesetzes vom 17. Juni 2026). Der Zugang beim Generalkommissariat muss innerhalb einer Frist gewährt werden, die es dem Antragsteller erlaubt, sich in seiner Beschwerde auf die Aufzeichnung zu berufen. Die Modalitäten werden durch Königlichen Erlass festgelegt (§ 4).
+- Wer die Aufzeichnung anhören darf: der Antragsteller, sein Rechtsanwalt, sein Vormund oder seine Vertrauensperson; der Rat für Ausländerstreitsachen und, bei einem Rechtsstreit, der Staatsrat; die ermächtigten Personalmitglieder des Generalkommissariats, für die das notwendig ist; der Datenschutzbeauftragte und der Berater für Informationssicherheit des Generalkommissariats; die Datenschutzbehörde (§ 5 Absatz 4). Die Liste ist abschließend (nur diese Personen haben Zugang).
+- Der technische Dienstleister hat nur Zugang zu den Metadaten (Datum, Uhrzeiten, Dauer, Aktenzeichen), nie zum Inhalt. Jeder Zugriff wird protokolliert (§ 5 Absätze 5 bis 7).
+- Aufbewahrung: zehn Jahre ab der endgültigen Entscheidung über den Antrag. Vernichtung bei Ablauf dieser Frist oder sobald das Generalkommissariat erfährt, dass die Person die Staatsangehörigkeit eines Mitgliedstaats erworben hat (§ 6).
+
+**Die Tonaufzeichnung beim Ausländeramt (Artikel 51/5/4).** Die Regeln sind ähnlich, schützen aber in drei Punkten weniger.
+
+- Der Zweck ist enger: die Richtigkeit der schriftlichen Zusammenfassung der Anhörung zu überprüfen, wenn daran Zweifel bestehen (§ 2). Das Gesetz sagt hier nicht, dass die Aufzeichnung als Beweis in einer Beschwerde dient.
+- Der Zugang hat keine eigene Garantie. Er richtet sich nach den Rechtsvorschriften über die Öffentlichkeit der Verwaltung und nach Artikel 15 der DSGVO (§ 4). Es gibt also eine Frist, aber es ist die allgemeine Frist: eine Antwort unverzüglich und in jedem Fall innerhalb eines Monats, verlängerbar um zwei Monate (DSGVO, Artikel 12 Absatz 3). Das Gesetz garantiert hier nicht, wie beim Generalkommissariat, einen Zugang rechtzeitig für die Beschwerde.
+- Das Gesetz legt fest, wann die Aufzeichnung gelöscht wird, und das kann sehr schnell geschehen (§ 6). In der Regel wird sie fünf Jahre ab der endgültigen Entscheidung aufbewahrt, die den zuständigen Mitgliedstaat bestimmt. Ist aber Belgien zuständig, wird sie gelöscht, sobald die Akte an das Generalkommissariat übermittelt wird. Und steht am Ende der Anhörung schon fest, dass Belgien zuständig ist, wird sie gar nicht aufbewahrt. In diesen beiden Fällen verschwindet der Beweis dessen, was beim Ausländeramt gesagt wurde, noch vor der Anhörung beim Generalkommissariat.
+- Dieselben Verbote gelten: keine Bewertung des Personals, kein Training automatischer Systeme, keine Erstellung der Zusammenfassung anhand der Aufzeichnung (§ 2 Absatz 3). Zugang haben nur die ermächtigten Personalmitglieder des Ausländeramts, sein Datenschutzbeauftragter und sein Berater für Informationssicherheit. Hinzu kommen der Ausländer, die Aufsichtsbehörden und der Zugang, der sich aus « jeder anderen Gesetzesbestimmung » ergibt (§ 5 Absätze 4 und 5). Diesen letzten Vorbehalt gibt es beim Generalkommissariat nicht: Beim Ausländeramt ist die Liste also weniger abschließend.
+
+**Die Videokonferenz (Artikel 57/5sexies und 51/10/1).**
+
+- Sie ist die Ausnahme: Die persönliche Anhörung findet « nur ausnahmsweise » per Videokonferenz statt, unter « hinreichend begründeten Umständen » (§ 1). Auch die Verordnung (EU) 2024/1348 lässt sie nur abweichend und unter hinreichend begründeten Umständen zu (Artikel 13 Absatz 10).
+- Das Gesetz nennt vier Fälle: den Schutz der öffentlichen Gesundheit; einen Antragsteller, der zu verletzlich ist, um zu reisen oder, aus gesundheitlichen oder familiären Gründen, um zu einer Anhörung zu erscheinen; einen Antragsteller in Haft; die Teilnahme eines spezialisierten Dolmetschers aus der Ferne. Die Liste beginnt mit « insbesondere »: Sie ist also nicht abschließend.
+- Die Umstände, die die Videokonferenz rechtfertigen, müssen in der Akte vermerkt werden (§ 1).
+- Wird die Videokonferenz wegen Schwierigkeiten erwogen, die der Antragsteller selbst geltend macht, findet sie nur auf seinen Antrag statt (§ 2 Absatz 1).
+- In den anderen Fällen kann der Antragsteller schriftlich Einwände erheben, in der Verfahrenssprache, innerhalb einer durch Königlichen Erlass festgelegten Frist (§ 2 Absatz 2). Wird der Grund als stichhaltig angesehen, wird er zu einem späteren Termin vorgeladen, oder er wird gebeten, bestimmte Auskünfte schriftlich zu erteilen (§ 3).
+- Stellt sich während der Anhörung heraus, dass die Videokonferenz nicht angezeigt ist, wird die Anhörung zu einem späteren Termin fortgesetzt oder schriftlich ergänzt (§ 4).
+- Vier Garantien müssen gewährleistet sein (§ 5): tatsächlich teilnehmen und den gesamten Ablauf verfolgen; sich äußern, gesehen und gehört werden « ohne technische Hindernisse », mit « denselben Rechten » wie bei körperlicher Anwesenheit; « wirksam und vertraulich » mit dem Rechtsanwalt oder der unterstützenden Person kommunizieren; einander während der gesamten Anhörung sehen und hören.
+- Bild und Ton werden Ende-zu-Ende verschlüsselt. Der technische Dienstleister hat keinen Zugang dazu (§ 7). Die Videokonferenz wird weder aufgezeichnet noch aufbewahrt: Nur die Tonaufzeichnung der Anhörung bleibt bestehen (§ 8 Absatz 1).
+- Die technischen Verbindungsdaten (E-Mail-Adresse oder Benutzername, IP-Adresse, MAC-Adresse, Name des Netzwerks, Datum, Uhrzeiten, Dauer, Unterbrechungen, Qualität der Verbindung) werden dreißig Tage aufbewahrt. Beanstandet der Antragsteller oder sein Rechtsanwalt den Ablauf der Videokonferenz innerhalb dieser Frist, werden sie aufbewahrt, bis die Entscheidung endgültig ist, und bei einer Beschwerde, die diesen Ablauf beanstandet, bis zum Ende des Beschwerdeverfahrens (§ 6 Absatz 4 und § 8 Absatz 2).
+- Die Vorladung kündigt die Videokonferenz an und informiert über die Datenverarbeitung (§ 9). Ein Unterschied ist zu beachten: Beim Ausländeramt muss die Vorladung auch die Möglichkeit des Einwands und die Frist dafür nennen (Artikel 51/10/1 § 9). Artikel 57/5sexies § 9 sieht das für das Generalkommissariat nicht vor. Dieser Unterschied darf nicht falsch verstanden werden: Das Recht, Einwände zu erheben, besteht auch beim Generalkommissariat (Artikel 57/5sexies § 2 Absatz 2). Es fehlt nur die Pflicht, in der Vorladung darauf hinzuweisen. Der Antragsteller weiß also möglicherweise nicht, dass er dieses Recht hat: Man muss für ihn daran denken und sofort schreiben.
+
+**Worauf zu achten ist, und wie man die Person verteidigt.**
+
+1. Den Zugang zur Aufzeichnung sofort schriftlich beantragen. Die Beschwerdefrist ist kurz (30, 10 oder 5 Tage je nach Verfahren: siehe die Information vom 29. September 2026). Ein Zugang, der nach dieser Frist kommt, nützt nichts. Das Gesetz verlangt einen Zugang innerhalb einer Frist, die es erlaubt, sich in der Beschwerde auf die Aufzeichnung zu berufen (Artikel 57/5quinquies § 4). Die DSGVO gibt zusätzlich das Recht auf eine Kopie der eigenen Daten, unverzüglich und spätestens innerhalb eines Monats (Artikel 12 Absatz 3 und Artikel 15 Absätze 1 und 3). Eine Verweigerung oder Verzögerung berührt das Recht auf einen wirksamen Rechtsbehelf (Artikel 47 der Charta der Grundrechte).
+2. Nicht auf den Königlichen Erlass warten. Die Modalitäten des Zugangs beim Generalkommissariat und die Frist für Einwände gegen die Videokonferenz müssen durch Königlichen Erlass festgelegt werden. Am 29. November 2026 ist uns kein solcher Erlass bekannt. Das Fehlen eines Erlasses setzt die Rechte nicht aus: Sie stehen im Gesetz und in der unmittelbar anwendbaren Verordnung (EU) 2024/1348, nach der der Zugang zur Aufzeichnung auch im Rechtsbehelfsverfahren gewährt wird (Artikel 14 Absatz 6).
+3. Bei Uneinigkeit darüber, was gesagt wurde, geht die Aufzeichnung der Niederschrift vor: Bei Zweifeln an den Aussagen des Antragstellers während der Anhörung ist die Tonaufzeichnung maßgeblich (Verordnung (EU) 2024/1348, Artikel 14 Absatz 4). Wirft die Entscheidung einen Widerspruch oder eine Ungenauigkeit vor, ist zuerst zu prüfen, ob sie in der Aufzeichnung steht oder nur in der Niederschrift oder der Übersetzung.
+4. Die Niederschrift berichtigen, ohne auf eine Aufforderung zu warten. Grundsätzlich muss das Generalkommissariat nach der Anhörung zwei Dinge tun: dem Antragsteller die Möglichkeit geben, Fehler in der Niederschrift zu berichtigen (Übersetzung, Missverständnis, sachlicher Fehler), und ihn bitten zu bestätigen, dass sie richtig wiedergibt, was er gesagt hat (Verordnung (EU) 2024/1348, Artikel 14 Absätze 3 und 4). Die Verordnung streicht aber diese beiden Pflichten, wenn das nationale Recht es erlaubt, die Aufzeichnung im Rechtsbehelfsverfahren als Beweis zu verwenden (Artikel 14 Absatz 5 Buchstabe a). Das neue belgische Gesetz erlaubt das. Das Generalkommissariat kann also geltend machen, dass es den Antragsteller nicht mehr auffordern muss, die Niederschrift vor der Entscheidung durchzulesen und zu berichtigen. Das Risiko: Die Fehler zeigen sich erst nach einer ablehnenden Entscheidung, im Beschwerdeverfahren, mit kurzer Frist. Verlangen Sie die Niederschrift daher gleich nach der Anhörung und schicken Sie Ihre Berichtigungen schriftlich vor der Entscheidung, ohne auf eine Aufforderung zu warten. Der Zugang zur Niederschrift bleibt geschuldet, so schnell wie möglich nach der Anhörung und in jedem Fall rechtzeitig vor der Entscheidung (Artikel 14 Absatz 6).
+5. Beim Ausländeramt noch schneller handeln. Die Aufzeichnung kann gelöscht werden, sobald die Akte an das Generalkommissariat übermittelt wird, oder gar nicht aufbewahrt werden. Ist die schriftliche Zusammenfassung der Anhörung unrichtig, ist das sofort schriftlich zu melden und der Zugang zur Aufzeichnung sowie ihre Aufbewahrung zu beantragen.
+6. Auf verbotene Verwendungen achten. Die Niederschrift darf nicht anhand der Aufzeichnung erstellt werden, und erst recht nicht durch eine Spracherkennungssoftware. Die Aufzeichnung darf weder zum Training eines automatischen Systems noch zur Bewertung des Personals dienen. Jede Verwendung außerhalb der gesetzlichen Zwecke verletzt das Gesetz und den Grundsatz der Zweckbindung (DSGVO, Artikel 5 Absatz 1 Buchstabe b). Mögliche Wege: Beschwerde bei der Datenschutzbehörde (DSGVO, Artikel 77) und gerichtlicher Rechtsbehelf (DSGVO, Artikel 79).
+7. Fragen, wer Zugang hatte. Jeder Zugriff wird protokolliert. Die Person kann fragen, an wen ihre Daten weitergegeben wurden (DSGVO, Artikel 15 Absatz 1 Buchstabe c). Beim Generalkommissariat darf die Aufzeichnung an niemanden außerhalb der gesetzlichen Liste gehen. Auf keinen Fall darf sie den Behörden des Herkunftslands übermittelt werden.
+8. Videokonferenz: schriftlich nach den in der Akte vermerkten « hinreichend begründeten Umständen » fragen und schriftlich Einwände erheben, wenn sie nicht passt (Trauma, Schwierigkeit, sich vor einem Bildschirm anzuvertrauen, Bedarf an der Anwesenheit des Rechtsanwalts oder des Dolmetschers, kein vertraulicher Raum, unzureichende Technik). Das größte Risiko betrifft inhaftierte Personen: Die Haft wird als Grund genannt, aber sie hebt weder den Ausnahmecharakter der Videokonferenz noch die vier Garantien des § 5 auf.
+9. Bei einem technischen Zwischenfall (Unterbrechung, unhörbarer Ton, schlecht verständlicher Dolmetscher, Unmöglichkeit, unter vier Augen mit dem Rechtsanwalt zu sprechen): ihn während der Anhörung vermerken lassen und den Ablauf innerhalb von dreißig Tagen schriftlich beanstanden. Danach werden die technischen Daten, die den Zwischenfall belegen würden, vernichtet.
+
+**In Probasile.** Ein neuer fakultativer Baustein, « Entretien personnel : enregistrement audio, accès et vidéoconférence » (persönliche Anhörung: Tonaufzeichnung, Zugang und Videokonferenz), enthält diese Anträge für einen Antrag auf internationalen Schutz. Er ist nicht standardmäßig angekreuzt. Er steht in « Choisir les blocs… », unter « La demande ».
+
+**Überprüfungen.** Die Artikel des Gesetzes vom 12. November 2026 wurden im Belgischen Staatsblatt vom 25. November 2026 gelesen (S. 61938 bis 61959). Das Staatsblatt enthält nur den französischen und den niederländischen Text: Die Passagen in Anführungszeichen sind unsere Übersetzung. Die Artikel 13, 14 und 72 der Verordnung (EU) 2024/1348 und die Artikel 5, 12, 15, 77 und 79 der DSGVO wurden in der französischen Fassung des Amtsblatts nachgelesen; sie sind hier frei übersetzt, nicht zitiert. Der Link oben ist die amtliche Adresse (ELI), gebildet aus der Nummer des Gesetzes; wir konnten sie nicht öffnen, um sie zu testen.
+
+### 2026-11-29 | Personenbezogene Daten beim Ausländeramt: welche Daten, für wen, wie lange, und welche Rechte
+Texte: Gesetz vom 12. November 2026 über die Verarbeitungen personenbezogener Daten durch die Generaldirektion Ausländeramt, B.S. vom 25. November 2026, S. 61938 (LOI-DONNEES-OE-2026); Verordnung (EU) 2016/679 des Europäischen Parlaments und des Rates vom 27. April 2016 zum Schutz natürlicher Personen bei der Verarbeitung personenbezogener Daten, zum freien Datenverkehr und zur Aufhebung der Richtlinie 95/46/EG (Datenschutz-Grundverordnung), ABl. L 119, 4.5.2016, S. 1 (RGPD), Art. 5, 9, 12 bis 22, 44 bis 49, 77 und 79; Gesetz vom 15. Dezember 1980 über die Einreise ins Staatsgebiet, den Aufenthalt, die Niederlassung und das Entfernen von Ausländern, B.S. vom 31. Dezember 1980 (LOI1980), Art. 30bis  
+Bedeutung: hoch  
+Link: https://www.ejustice.just.fgov.be/eli/loi/2026/11/12/2026008461/moniteur
+
+**Worum geht es?** Zum ersten Mal legt ein Gesetz fest, welche personenbezogenen Daten das Ausländeramt verarbeiten darf, über wen, zu welchen Zwecken, an wen es sie weitergeben darf, wie lange es sie aufbewahrt und wie die Rechte der Personen eingeschränkt werden können. Das Gesetz gilt « unbeschadet » der DSGVO und des Gesetzes vom 30. Juli 2018 über den Datenschutz: Diese Texte bleiben voll anwendbar (Artikel 2 § 1). Regelt ein besonderes Gesetz eine Verarbeitung bereits, gilt das neue Gesetz nur für das, was dieses besondere Gesetz nicht regelt.
+
+**Inkrafttreten (Artikel 49).**
+
+- Am 5. Dezember 2026: das Gesetz insgesamt (zehnter Tag nach der Veröffentlichung vom 25. November 2026).
+- Am 25. November 2026: die Artikel 43 bis 46 über die Aufzeichnung der Anhörung und die Videokonferenz (siehe die vorige Information).
+- An einem Datum, das der König festlegen muss: die Artikel 11 bis 13 und 15 bis 18, also fast alle Regeln über die Aufbewahrungsfristen. Solange dieser Königliche Erlass nicht ergangen ist, sind diese Fristen nicht in Kraft. In diesem Kapitel gelten nur Artikel 14 (Fingerabdrücke und Gesichtsbilder) und Artikel 16 (anhängige Streitsachen).
+
+**Die Aufträge, die die Verarbeitung rechtfertigen (Artikel 4 § 1).** Sechs Aufträge: die Anträge auf Einreise und Aufenthalt; die Registrierung der Anträge auf internationalen Schutz und die Bestimmung des zuständigen Mitgliedstaats; die Aufenthaltsanträge schutzbedürftiger Personen, insbesondere der Opfer von Menschenhandel und der unbegleiteten Minderjährigen; die Entfernung; die Verwaltung der geschlossenen Zentren und der FITT-Häuser; die Verwaltung offener Aufnahmezentren.
+
+**Die betroffenen Personen (Artikel 8).** Sechs Kategorien:
+
+1. Personen, die ein Visum oder eine Reisegenehmigung beantragt haben;
+2. Personen, die sich an den Außengrenzen einfinden;
+3. Ausländer, die sich in Belgien oder in einem anderen Mitgliedstaat befinden;
+4. Ausländer außerhalb Belgiens mit Einreiseverbot;
+5. Personen in einem Neuansiedlungsverfahren;
+6. Belgier und Ausländer, die eine « familiäre, berufliche, wirtschaftliche, soziale oder sonstige Verbindung » zu einer dieser Personen haben, wenn diese Verbindung zu berücksichtigen ist.
+
+Diese sechste Kategorie ist sehr weit. Sie umfasst die Familie, den Arbeitgeber, den Bürgen, aber auch die Person, die jemanden beherbergt, und die Person, die eine Bescheinigung oder eine Zeugenaussage unterschreibt. Ihre Daten werden so lange aufbewahrt wie die des betroffenen Ausländers (Artikel 15). Es ist sinnvoll, sie darauf hinzuweisen.
+
+**Die Daten (Artikel 6 § 1).** Neunzehn Kategorien:
+
+1. Identifizierungsdaten, einschließlich Gesichtsbilder und Fingerabdrücke;
+2. finanzielle Besonderheiten;
+3. persönliche Merkmale;
+4. Lebensgewohnheiten;
+5. Daten über Persönlichkeit, Charakter oder Verhalten;
+6. Zusammensetzung des Haushalts;
+7. Hobbys und Interessen;
+8. Mitgliedschaften (außer beruflichen, politischen oder gewerkschaftlichen);
+9. Straftaten und Verurteilungen;
+10. Konsumgewohnheiten;
+11. Merkmale der Wohnung;
+12. Gesundheit, einschließlich genetischer Daten;
+13. Studium und Ausbildung;
+14. Beruf und Beschäftigung;
+15. rassische oder ethnische Herkunft;
+16. Sexualleben und sexuelle Orientierung;
+17. politische Meinungen;
+18. Gewerkschaftszugehörigkeit;
+19. weltanschauliche oder religiöse Überzeugungen.
+
+**Die sensiblen Daten (Artikel 4 §§ 2 bis 4 und Artikel 7).**
+
+- Herkunft, politische Meinungen, Überzeugungen, Gewerkschaftszugehörigkeit, genetische Daten, Sexualleben und sexuelle Orientierung: nur, wenn es aus Gründen eines erheblichen öffentlichen Interesses auf gesetzlicher Grundlage oder für einen Rechtsanspruch vor Gericht notwendig ist.
+- Biometrische Daten: nur aus Gründen eines erheblichen öffentlichen Interesses auf gesetzlicher Grundlage.
+- Gesundheit: für einen Rechtsanspruch vor Gericht, aus Gründen eines erheblichen öffentlichen Interesses, für eine Diagnose oder Versorgung, oder für die öffentliche Gesundheit. Gesundheitsdaten werden « unter der Aufsicht einer Fachkraft der Gesundheitspflege » verarbeitet, die dem Berufsgeheimnis unterliegt (Artikel 7). Das ist für Anträge nach Artikel 9ter wichtig.
+
+**Die Zwecke (Artikel 9).** Siebzehn Zwecke: die Personen identifizieren; Visa und Reisegenehmigungen bearbeiten; an den Grenzen kontrollieren; den Aufenthalt kontrollieren und über Entfernung und Einreiseverbot entscheiden; Aufenthaltsanträge bearbeiten; Neuansiedlung; das Verfahren des internationalen Schutzes (Registrierung, zuständiger Mitgliedstaat, Übermittlung an das Generalkommissariat, Verfolgung des Aufenthalts, Anträge auf Entziehung des Status); Aufenthaltstitel ausstellen und entziehen; Zurückweisung, Entfernung und Überstellung organisieren, einschließlich der Beschaffung von Reisedokumenten und der Zwangsmaßnahmen; Einreiseverbote verfolgen; Geldbußen verhängen und eintreiben; Streitsachen verwalten; Identitätsbetrug und Verfahrensmissbrauch bekämpfen; Kosten für Gesundheitspflege, Aufenthalt und Entfernung zurückfordern; Verstöße ermitteln und feststellen; europäische und internationale Verpflichtungen erfüllen. Hinzu kommen Berichte und Statistiken (§ 2).
+
+**An wen das Ausländeramt Daten weitergeben darf: die vollständige Liste (Artikel 10 § 1).** Achtundvierzig Empfänger oder Kategorien von Empfängern. Jeder darf Daten nur zu dem genannten Zweck erhalten.
+
+1. Die diplomatischen oder konsularischen Vertretungen eines anderen Mitgliedstaats: Visaerteilung.
+2. Die belgischen diplomatischen oder konsularischen Vertretungen: Visaerteilung; Suche nach der dauerhaften Lösung für einen unbegleiteten minderjährigen Ausländer, dessen Vormund einen Aufenthaltsantrag gestellt hat.
+3. Die Generaldirektion Konsularische Angelegenheiten des FÖD Auswärtige Angelegenheiten: Visaerteilung.
+4. Die externen Dienstleister, mit denen Belgien zusammenarbeitet: Visaerteilung.
+5. Die gewerblichen Vermittler, mit denen Belgien zusammenarbeitet: Visaerteilung.
+6. Die Grenzkontrollbehörden an den Außengrenzen, belgische oder eines anderen Mitgliedstaats: Überprüfung und Überwachung; Entscheidungen über Einreise, Zurückweisung und Festhaltung; Entgegennahme von Anträgen auf internationalen Schutz an der Grenze; Entscheidungen gegen Beförderungsunternehmen.
+7. Die Beförderungsunternehmen: Kontrolle der Passagiere; Zurückweisung und Entfernung; Verwaltungssanktionen; Rückforderung der Kosten.
+8. Die Gemeinden: Identifizierung; Verfolgung des Aufenthalts, einschließlich einer etwaigen Entfernung und Festhaltung; Visum- und Aufenthaltsanträge; Aufenthaltstitel; Führung der Register; Notifizierung der Entscheidungen.
+9. Die Rechtsanwälte, Personen und Behörden, die den belgischen Staat vor den Gerichten vertreten oder verteidigen.
+10. Die Gerichte, bei denen ein Rechtsbehelf eingelegt wurde.
+11. Die öffentlichen Sozialhilfezentren (ÖSHZ) und der FÖD Sozialeingliederung: prüfen, ob die Person dem Sozialhilfesystem nicht zur Last fällt; Aufenthalts- und Gesundheitskosten zurückfordern; Sozialhilfeleistungen zurückfordern.
+12. Die Einrichtungen der sozialen Sicherheit: Belastung des Sozialhilfesystems; Krankenversicherung; Berechtigung der Ärzte, die in Aufenthaltsverfahren tätig werden.
+13. Der FÖD Finanzen: Zahlungsfähigkeit des Bürgen; ausreichende Existenzmittel; Eintreibung der Geldbußen und der Kosten für Gesundheitspflege, Aufenthalt und Entfernung; Hinterlegungs- und Konsignationskasse; Notifizierung von Entscheidungen durch den Zoll.
+14. Die föderale und die lokale Polizei: für die Einhaltung der Rechtsvorschriften über Einreise, Aufenthalt und Entfernung sorgen.
+15. Das Generalkommissariat für Flüchtlinge und Staatenlose: Bearbeitung der Anträge auf internationalen Schutz; Verfolgung des Aufenthalts der Antragsteller und der Begünstigten, einschließlich der Anträge auf Entziehung oder Aufhebung des Status; Neuansiedlung; Aufenthaltsanträge als Staatenloser.
+16. Fedasil (Föderalagentur für die Aufnahme von Asylsuchenden): Aufnahme und materielle Hilfe; freiwillige Rückkehr; Neuansiedlung; Verfolgung der Anträge auf internationalen Schutz und der Aufenthaltsanträge der untergebrachten Personen; Verfolgung ihres Aufenthalts, « einschließlich ihrer etwaigen Entfernung ».
+17. Die Bildungseinrichtungen, in Belgien oder in einem anderen Mitgliedstaat: Aufenthalt zu Studien- oder Ausbildungszwecken.
+18. Der Vormundschaftsdienst und die Vormunde: Anträge unbegleiteter minderjähriger Ausländer; Identifizierung, einschließlich der medizinischen Untersuchung zur Altersbestimmung; Notifizierungen an die Vormunde; Suche nach der Familie und dauerhafte Lösung.
+19. Die föderalen, regionalen und gemeinschaftlichen Verwaltungen, die für ausländische Arbeitnehmer zuständig sind: Arbeitserlaubnisse und Berufskarten; Verfolgung von Aufenthalt und Arbeit; Titel und Erlaubnisse; Ermittlung von Verstößen.
+20. Die Zentralen Behörden für Adoption: Familienzusammenführung der Adoptiveltern.
+21. Die ausländischen Botschaften und Konsulate in Belgien: Identifizierung im Hinblick auf Zurückweisung, Entfernung oder Überstellung; Beschaffung der Reisedokumente; Ausführung der Rückübernahmeabkommen; Fortsetzung der medizinischen Behandlung entfernter Personen.
+22. Die föderalen Ombudsmänner: Beschwerden und Untersuchungen über die Arbeitsweise des Ausländeramts.
+23. Die staatlichen oder nichtstaatlichen Organisationen und die Vereinigungen, an die sich Ausländer wenden können, um informiert, unterstützt oder verteidigt zu werden.
+24. Die Gefängnisse, die Einrichtungen zum Schutz der Gesellschaft und die Strafvollstreckungsgerichte: Anträge und Verfolgung des Aufenthalts von Inhaftierten und Internierten; Entfernung; Strafverfahren, die eine Ausreise bedeuten; Fortsetzung der Pflege bei einer Verlegung in ein geschlossenes Zentrum.
+25. Der Föderale Interne Auditdienst.
+26. Die regionalen und gemeinschaftlichen Verwaltungen, die für die Familienleistungen zuständig sind.
+27. Die zuständigen Behörden der Mitgliedstaaten und der Drittstaaten: Visa, Reisegenehmigungen und Aufenthalt; Verfolgung des Aufenthalts; Zurückweisung, Entfernung und Überstellung, « insbesondere die Verfahren zur Identifizierung und zur Beschaffung der erforderlichen Reisedokumente », die Rückübernahmeabkommen und die Organisation der Ausreise, freiwillig oder nicht; Fortsetzung der medizinischen Behandlung.
+28. Die Zentrale Behörde des Personenstands: Anerkennung ausländischer Urkunden und Urteile.
+29. Der Dienst für Kulte und Laizität des FÖD Justiz: Aufenthalt der Diener der Kulte.
+30. Die Organe, Einrichtungen und Agenturen der Europäischen Union: Visa, Grenzen, Freizügigkeit, internationaler Schutz, Migration, Rückkehr und Wiedereingliederung.
+31. Das Hohe Flüchtlingskommissariat der Vereinten Nationen: Erfüllung seiner Aufgaben.
+32. Die Staatssicherheit: ihre gesetzlichen Aufträge; Bewertung der Bedrohung für die öffentliche Ordnung und die nationale Sicherheit durch das Ausländeramt.
+33. Der Allgemeine Nachrichten- und Sicherheitsdienst: idem.
+34. Das Koordinierungsorgan für die Bedrohungsanalyse (KOBA): idem.
+35. Das Nationale Krisenzentrum: Bewältigung nationaler Krisen.
+36. Die belgischen Polizei- oder Gerichtsbehörden: Ermittlung, Verfolgung und Ahndung von Straftaten; Strafverfahren, die bedeuten, dass eine Person Belgien verlässt oder sich dorthin begibt; Bewertung der Bedrohung für die öffentliche Ordnung oder die nationale Sicherheit.
+37. Das Staatsarchiv: Hinterlegung der Dokumente, die älter als dreißig Jahre sind.
+38. Die Internationale Organisation für Migration: freiwillige Rückkehr und Wiedereingliederung; Neuansiedlung.
+39. Das Organ für die Kontrolle der polizeilichen Informationen, der Ständige Ausschuss für die Kontrolle über die Nachrichten- und Sicherheitsdienste und die Datenschutzbehörde: Anträge auf Zugang und Beschwerden.
+40. Der Rechnungshof.
+41. Das Rote Kreuz: Wiederherstellung von Familienkontakten.
+42. Child Focus: Verschwinden und Ausbeutung von Kindern.
+43. Die Generalinspektion der föderalen Polizei und der lokalen Polizei: Kontrolle der Entfernung.
+44. Die Direktion Integritätsbewertung für die öffentlichen Behörden: Risikoanalysen und Stellungnahmen für die Gemeinden.
+45. Die Krankenhäuser, die die DNA-Tests zur Abstammung bei der Familienzusammenführung durchführen.
+46. Die Fluggastdatenzentralstelle: Grenzkontrolle und Bekämpfung der illegalen Einwanderung.
+47. Die nationale ETIAS-Stelle: Reisegenehmigungen.
+48. Die Generaldirektion Identität und Bürgerangelegenheiten: Warteregister, Richtigkeit der Register, Streitigkeiten über den Hauptwohnort.
+
+Der König kann diese Liste durch einen im Ministerrat beratenen Erlass « näher bestimmen oder ergänzen », nach Stellungnahme der Datenschutzbehörde (Artikel 10 § 2). Die Liste kann also ohne neues Gesetz länger werden.
+
+**Was problematisch ist, und wie man die Person verteidigt.**
+
+1. Das Herkunftsland. Die ausländischen Botschaften und Konsulate (Nr. 21) und die Behörden von Drittstaaten (Nr. 27) können Daten erhalten, um eine Person zu identifizieren und ein Passersatzpapier zu beschaffen. Artikel 10 enthält keine ausdrückliche Ausnahme für Personen, die internationalen Schutz beantragen. Dieser Schutz besteht aber an anderer Stelle, und das Gesetz hebt ihn nicht auf. Die Verordnung (EU) 2024/1348 verbietet den Behörden, während des gesamten Verfahrens und auch nach der endgültigen Entscheidung, den mutmaßlichen Urhebern von Verfolgung oder ernsthaftem Schaden Informationen über einen einzelnen Antrag auf internationalen Schutz offenzulegen oder die Tatsache, dass ein Antrag gestellt wurde (Artikel 7 Absatz 2 Buchstabe a). Das Verbot gilt also auch nach einer Ablehnung: Selbst um ein Passersatzpapier zu beschaffen, darf das Ausländeramt der Botschaft nicht mitteilen, dass die Person Asyl beantragt hat. Die DSGVO lässt eine Übermittlung in einen Drittstaat außerdem nur zu, wenn die Bedingungen ihres Kapitels V eingehalten werden (Artikel 44 bis 49). In jedem Antrag einer Person, die ihre Behörden fürchtet, ist es ratsam, schwarz auf weiß zu schreiben, dass sie sich jedem Kontakt mit diesen Behörden widersetzt, und an dieses Verbot zu erinnern.
+2. Noch ist nicht bekannt, welche Daten an wen gehen. Das Gesetz sagt, dass das Ausländeramt « bestimmte » der Daten weitergeben darf. Ein Königlicher Erlass muss die Datenkategorien, die Personen, die Zwecke und die Empfänger miteinander verknüpfen (Artikel 6 § 2 und Artikel 9 § 3). Bis dahin setzt die DSGVO die Grenze: Nur Daten, die dem Zweck angemessen und erheblich sowie auf das notwendige Maß beschränkt sind, dürfen übermittelt werden (Artikel 5 Absatz 1 Buchstabe c). Eine Übermittlung von Daten über Gesundheit, sexuelle Orientierung oder politische Meinungen an einen Empfänger, der sie nicht braucht, ist anfechtbar.
+3. Die Nachrichtendienste und die Polizei (Nr. 14, 32 bis 34, 36) erhalten Daten, um die « Bedrohung für die öffentliche Ordnung und die nationale Sicherheit » zu bewerten. Diese Bewertung wirkt sich auf das Einreiseverbot, die Ausreisefrist, die Haft und, ab dem 1. März 2027, die Wohnungsbetretung aus (siehe die folgende Information). Umso wichtiger ist es, Zugang zu dem zu verlangen, worauf sich diese Bewertung stützt.
+4. Die ÖSHZ, die soziale Sicherheit und die Steuerverwaltung (Nr. 11 bis 13): Die Daten werden ausgetauscht, um zu prüfen, ob eine Person dem Sozialhilfesystem nicht « zur Last fällt ». Ein Hilfeantrag kann dem Ausländeramt also bekannt werden.
+5. Fedasil (Nr. 16) erhält Daten, um den Aufenthalt der untergebrachten Personen zu verfolgen, « einschließlich ihrer etwaigen Entfernung ».
+6. Die Vereinigungen (Nr. 23). Das Ausländeramt darf ihnen Daten mitteilen. Daraus entsteht für eine Vereinigung keinerlei Pflicht, dem Ausländeramt Daten zu übermitteln.
+
+**Die Aufbewahrungsfristen (Artikel 11 bis 18).** Zur Erinnerung: Die Artikel 11 bis 13 und 15 bis 18 warten auf einen Königlichen Erlass.
+
+- Allgemeine Regel: Die Daten sind fünf Jahre lang « verfügbar und einsehbar » (Artikel 12 § 1).
+- Diese fünf Jahre beginnen nicht, solange die Person in Belgien ist. Sie laufen ab dem Zeitpunkt, zu dem das Ausländeramt erfährt, dass sie das Staatsgebiet verlassen hat, es sei denn, sie hat noch ein gültiges Visum oder unterliegt einem Einreiseverbot (Artikel 13 § 3). Bei einem Einreiseverbot laufen sie ab dessen Ablauf oder Aufhebung (Artikel 13 § 5). In der Praxis werden die Daten also während des gesamten Aufenthalts und danach noch fünf Jahre aufbewahrt.
+- Andere Ausgangspunkte: bei einem Visum der Ablauf des Visums oder die Ablehnungsentscheidung (Artikel 13 § 1); an der Grenze die Zurückweisung (§ 2); bei einer Neuansiedlung die Auswahlstellungnahme des Generalkommissariats (§ 6).
+- Im geschlossenen Zentrum: Die Daten über das Leben im Zentrum sind bis zum Verlassen des Zentrums einsehbar (Artikel 12 § 3) und werden es bei einer erneuten Festhaltung wieder (Artikel 17 § 3).
+- Fingerabdrücke und Gesichtsbilder, die auf der Grundlage von Artikel 30bis des Gesetzes vom 15. Dezember 1980 genommen wurden: fünf Jahre, danach Vernichtung. Sofortige Vernichtung bei Tod oder Erwerb der belgischen Staatsangehörigkeit (Artikel 14). Der Königliche Erlass vom 21. April 2007 über diese Frist wird aufgehoben (Artikel 48), ebenso Artikel 30bis § 2 Absatz 2 (Artikel 42).
+- Bei Tod oder Erwerb der belgischen Staatsangehörigkeit werden die anderen Daten archiviert und unzugänglich gemacht (Artikel 12 § 2).
+- Ist am Ende der Frist eine Streitsache anhängig, bleiben die Daten nur für diese Streitsache einsehbar (Artikel 16).
+- Nach der Frist werden die Daten nicht vernichtet: Sie werden bis zu ihrer Übergabe an das Staatsarchiv oder ihrer Vernichtung archiviert (Artikel 17 § 1). Sie werden in fünf Fällen wieder einsehbar, darunter eine individuelle und begründete Entscheidung des Generaldirektors und der Antrag der Person selbst, um ihre Rechte auszuüben (Artikel 17 § 2).
+
+**Die Rechte der Person (Artikel 19 bis 25).**
+
+- Der Antrag ist an das Ausländeramt zu richten (Artikel 19). Er betrifft die Rechte der Artikel 13 bis 22 der DSGVO: Information, Auskunft, Berichtigung, Löschung, Einschränkung, Widerspruch.
+- Das Ausländeramt kann fünf Rechte « aufschieben, einschränken oder ausschließen »: Information, Auskunft, Berichtigung, Löschung und Einschränkung der Verarbeitung (Artikel 21). Das Widerspruchsrecht (DSGVO, Artikel 21) steht nicht in dieser Liste.
+- Nur fünf Gründe (Artikel 20): die öffentliche Ordnung und die nationale Sicherheit; die Verhütung, Aufdeckung und Verfolgung von Straftaten; Verstöße gegen die Berufsethik reglementierter Berufe; der Schutz der betroffenen Person oder der Rechte und Freiheiten anderer; das Berufsgeheimnis.
+- Die Einschränkung gilt nur für die Daten, die mit diesen Interessen « zusammenhängen » (Artikel 22). Für den Rest der Akte bleibt die Auskunft geschuldet.
+- Sie wird alle sechs Monate überprüft, und beim Abschluss des Verwaltungs-, Disziplinar- oder Strafverfahrens (Artikel 23).
+- Die Person wird schriftlich über die Einschränkung und ihre Gründe informiert, außer wenn das das geschützte Interesse gefährdet (Artikel 24 § 1). Sie wird über die Möglichkeit informiert, Beschwerde bei der Datenschutzbehörde einzulegen und einen gerichtlichen Rechtsbehelf einzulegen (Artikel 24 § 3), und über das Ende der Einschränkung (§ 4).
+- Die Gründe werden in ein Register eingetragen, das der Datenschutzbehörde zur Verfügung steht (Artikel 24 § 2). Der Datenschutzbeauftragte des Ausländeramts wird über jede Einschränkung informiert und kann eine Überprüfung verlangen (Artikel 25).
+
+In der Praxis: Eine Antwort wie « Auskunft aus Gründen der öffentlichen Ordnung verweigert » genügt nicht. Fragen Sie, welche Daten betroffen sind, erinnern Sie daran, dass der Rest der Akte mitgeteilt werden muss, verlangen Sie eine Überprüfung durch den Datenschutzbeauftragten und wenden Sie sich danach an die Datenschutzbehörde.
+
+**Die Datenbanken des Ausländeramts (Artikel 26 bis 39).**
+
+- Das Personal hat nur Zugang zu den Daten, die es braucht, ist zur Vertraulichkeit verpflichtet und muss geschult werden (Artikel 26 bis 28).
+- Die belgischen öffentlichen Behörden und die öffentlichen Einrichtungen belgischen Rechts können Zugang zu den Datenbanken beantragen (Artikel 29). Der Generaldirektor gewährt ihn unter vier Bedingungen (Rechtmäßigkeit, festgelegte Zwecke, angemessene und nicht übermäßige Daten, Sicherheit), nach Stellungnahme des Datenschutzbeauftragten (Artikel 31).
+- Diese Ermächtigungen und Stellungnahmen werden auf der Website des Ausländeramts veröffentlicht (Artikel 32). So lässt sich feststellen, welche Verwaltungen direkten Zugang haben.
+- Jede Verarbeitung wird protokolliert: Urheber, Datum und Uhrzeit, Art, betroffene Person und, bei einer Weitergabe, die Identität des Empfängers (Artikel 33 und 34). Diese Protokolle werden zehn Jahre aufbewahrt (Artikel 36). Sie erlauben eine genaue Antwort auf die Frage « An wen wurden meine Daten weitergegeben? » (DSGVO, Artikel 15 Absatz 1 Buchstabe c).
+- Die vor dem Gesetz gewährten Zugänge bleiben gültig, wenn ihre Anpassung innerhalb von vier Monaten beginnt und innerhalb von zwei Jahren endet; sonst werden sie widerrufen (Artikel 40).
+
+**Überprüfungen.** Alle zitierten Artikel des Gesetzes vom 12. November 2026 wurden im Belgischen Staatsblatt vom 25. November 2026 gelesen; die Passagen in Anführungszeichen sind unsere Übersetzung, ebenso die deutschen Bezeichnungen der Behörden. Die Liste der Empfänger ist vollständig, ihre Zwecke sind aber zusammengefasst: Für die Einzelheiten siehe Artikel 10 im Staatsblatt. Artikel 7 der Verordnung (EU) 2024/1348 und die Artikel 5, 15 und 44 der DSGVO wurden in der französischen Fassung des Amtsblatts nachgelesen und hier frei übersetzt; die anderen Artikel der DSGVO sind ohne Nachlesen wiedergegeben. Am 29. November 2026 war kein Ausführungserlass bekannt.
+
+### 2026-11-29 | Wohnungsbetretung: Ab dem 1. März 2027 darf die Polizei für eine Entfernung eine Wohnung betreten
+Texte: Gesetz vom 12. November 2026 zur Abänderung des Gesetzes vom 15. Dezember 1980 über die Einreise ins Staatsgebiet, den Aufenthalt, die Niederlassung und das Entfernen von Ausländern in Bezug auf die Wohnungsbetretung, B.S. vom 25. November 2026, S. 61959 (LOI-VISITE-2026); Gesetz vom 15. Dezember 1980 über die Einreise ins Staatsgebiet, den Aufenthalt, die Niederlassung und das Entfernen von Ausländern, B.S. vom 31. Dezember 1980 (LOI1980), Art. 74/7 und 74/7/1  
+Bedeutung: hoch  
+Link: https://www.ejustice.just.fgov.be/eli/loi/2026/11/12/2026008468/moniteur
+
+**Worum geht es?** Das Gesetz vom 12. November 2026 erlaubt der Polizei, den Aufenthaltsort eines Ausländers zu betreten, um ihn im Hinblick auf seine Entfernung festzunehmen, mit der Ermächtigung eines Untersuchungsrichters. Es ersetzt Artikel 74/7 des Gesetzes vom 15. Dezember 1980 und fügt einen Artikel 74/7/1 ein.
+
+**Nicht vor dem 1. März 2027.** Das Gesetz tritt am 1. März 2027 in Kraft. Der König kann ein früheres Datum festlegen (Artikel 7 des Gesetzes). Am 29. November 2026 war kein solcher Erlass bekannt. Bis dahin ändert sich nichts: Die Wohnung ist unverletzlich (Artikel 15 der Verfassung), und die Polizei darf für eine Aufenthaltskontrolle keine Wohnung ohne die Zustimmung des Bewohners betreten.
+
+**Wer betroffen sein kann: sechs Bedingungen, die alle erfüllt sein müssen (Artikel 74/7/1 § 1).**
+
+1. Es bestehen « vernünftige Gründe zu der Annahme, dass der Ausländer eine Gefahr für die öffentliche Ordnung oder die nationale Sicherheit darstellt ».
+2. Gegen ihn besteht eine vollstreckbare Maßnahme der Zurückweisung, der Entfernung oder der Überstellung.
+3. Er wirkt an der Ausführung dieser Maßnahme nicht mit.
+4. Er hält sich an einem nicht öffentlich zugänglichen Ort auf, und es bestehen vernünftige Gründe zu der Annahme, dass er sich dort befindet.
+5. Die Ermächtigung ist notwendig, und « keine andere, weniger einschneidende Maßnahme » kann wirksam angewandt werden.
+6. Die Ermächtigung ist verhältnismäßig im Hinblick auf die Interessen des Ausländers und der Dritten, die an dieser Adresse wohnen.
+
+Das Gesetz fügt drei Grenzen hinzu:
+
+- Gegen einen Minderjährigen kann keine Ermächtigung zur Wohnungsbetretung beantragt werden.
+- Der bloße Umstand, sich illegal im Staatsgebiet aufzuhalten, stellt für sich genommen keine Gefahr für die öffentliche Ordnung oder die nationale Sicherheit dar.
+- Auch eine Straftat genügt für sich allein nicht, selbst wenn sie berücksichtigt werden kann.
+
+**Bei wem.** Am Aufenthaltsort des Ausländers, auch wenn es sich um den Wohnsitz oder Aufenthaltsort eines Dritten handelt (§ 1). Die Person, die jemanden beherbergt, ist also betroffen.
+
+**Das Verfahren (Artikel 74/7/1 § 2).**
+
+- Der Minister oder sein Beauftragter (das Ausländeramt) befasst den Untersuchungsrichter des Aufenthaltsorts mit einem einseitigen und begründeten Antrag. Die betroffene Person wird weder benachrichtigt noch angehört.
+- Der Antrag enthält sechs Elemente: die Identität des Ausländers und seine bekannten Verletzlichkeiten; die Adresse; die Rechtsgrundlage; alle Unterlagen, aus denen hervorgeht, dass die Bedingungen erfüllt sind; die Identität der Dritten, die an der Adresse wohnen, und ihre bekannten Verletzlichkeiten; die Familiensituation des Ausländers. Die vollständige Verwaltungsakte wird beigefügt.
+- Der Richter kann zusätzliche Informationen verlangen. Er trifft innerhalb von sieben Werktagen eine begründete Entscheidung und legt die Modalitäten der Ausführung fest.
+- Gegen diese Entscheidung kann keine Berufung eingelegt werden.
+- Bei einer Ablehnung ist ein neuer Antrag nur « auf der Grundlage eines neuen Elements » möglich, und er muss die früheren Anträge und Entscheidungen nennen.
+- Die Ermächtigung wird « innerhalb einer angemessenen Frist » ausgeführt.
+
+**Die Kinder (§ 2).** Wohnen Minderjährige an der Adresse, prüft der Richter, ob die Ermächtigung im Hinblick auf das « Wohl des Kindes » verhältnismäßig ist, und legt die Modalitäten der Ausführung ihnen gegenüber fest. In ihrer Anwesenheit wird ein möglichst wenig einschneidendes Vorgehen gewählt, unter Beachtung des Rechts der Kinder auf Information und unter Vermeidung der Trennung der Familienmitglieder. Das Gesetz kündigt eine « multidisziplinäre Begleitung mit klaren Richtlinien und struktureller Nachsorge » an.
+
+**Der Ablauf (§§ 3 und 4 und Artikel 74/7).**
+
+- Nur zwischen 5 Uhr und 21 Uhr (§ 3).
+- Die Polizei kann einen Schlosser hinzuziehen (§ 3).
+- Die Polizei wird von einem oder mehreren Beamten des Ausländeramts begleitet (Artikel 74/7 Absatz 3).
+- Nur die Person, für die die Ermächtigung gilt, darf festgenommen werden: Im Rahmen einer Wohnungsbetretung kann « nur der Ausländer, für den diese Ermächtigung erwirkt wurde », administrativ festgenommen werden (Artikel 74/7 Absatz 2). Die anderen Anwesenden dürfen bei dieser Gelegenheit nicht festgenommen werden, wie auch immer ihre Aufenthaltssituation ist.
+- Die administrative Festnahme dauert höchstens vierundzwanzig Stunden (Artikel 74/7 Absatz 1).
+- Es wird ein Protokoll erstellt und der betroffenen Person ausgehändigt. Eine Kopie der vom Richter unterzeichneten Ermächtigung wird ihr während der Wohnungsbetretung ausgehändigt (§ 3).
+- Die anderen Anwesenden, die in der Wohnung wohnen oder deren Eigentümer sind, können auf Antrag Zugang zum Protokoll und zur Ermächtigung erhalten. Ihre Identität wird überprüft und im Protokoll vermerkt (§ 3).
+- Die Polizei kann die betroffene Person nach ihren Identitätsdokumenten fragen. Nur wenn sie dem nicht nachkommt, darf die Polizei in der Wohnung nach diesen Identitäts- oder Aufenthaltsdokumenten suchen (§ 4 Absatz 1).
+- Wird die Person festgenommen, werden die gefundenen oder vorgelegten Dokumente mitgenommen und im Protokoll vermerkt (§ 4 Absatz 2).
+
+**Wie man die Person verteidigt.**
+
+1. Vor dem 1. März 2027 (oder dem vom König festgelegten Datum) kann auf dieser Grundlage keine Wohnungsbetretung stattfinden.
+2. Die Ermächtigung verlangen. Sie muss von einem Untersuchungsrichter unterzeichnet sein und eine namentlich genannte Person und eine genaue Adresse nennen. Eine Kopie muss ausgehändigt werden. Die Bewohner und der Eigentümer haben das Recht, sie einzusehen.
+3. Die Uhrzeit notieren. Vor 5 Uhr oder nach 21 Uhr ist die Wohnungsbetretung rechtswidrig.
+4. Prüfen, wer festgenommen wird. Nur die in der Ermächtigung genannte Person darf es. Die Festnahme eines anderen Anwesenden, etwa eines anderen Bewohners ohne Aufenthaltstitel, hat in diesem Gesetz keine Grundlage.
+5. Die sechs Bedingungen prüfen, vor allem die erste. Illegaler Aufenthalt genügt nicht. Eine Verurteilung genügt für sich allein nicht. Fragen Sie, auf welche konkreten Tatsachen sich die « Gefahr für die öffentliche Ordnung » stützt. Prüfen Sie auch, ob die Entfernungsmaßnahme wirklich vollstreckbar ist: Ein Rechtsbehelf mit aufschiebender Wirkung oder ein laufender Antrag auf internationalen Schutz steht dem entgegen.
+6. Die « fehlende Mitwirkung » und das Fehlen einer weniger einschneidenden Maßnahme prüfen. Eine Person, die den Vorladungen gefolgt ist, eine bekannte Adresse hat oder an einem Rückkehrprogramm teilnimmt, kann geltend machen, dass diese Bedingungen nicht erfüllt sind.
+7. Die Durchsuchung ist begrenzt. Sie betrifft nur Identitäts- oder Aufenthaltsdokumente, und nur, wenn die Person der Aufforderung, sie vorzulegen, nicht nachgekommen ist. Das Gesetz nennt weder Telefone noch Computer noch die Papiere der anderen Bewohner. Alles, was mitgenommen wird, muss im Protokoll stehen.
+8. Die Kinder. Prüfen Sie, ob der Richter ihr Wohl geprüft und Modalitäten festgelegt hat, ob die Familie nicht getrennt wurde und ob die Kinder informiert wurden.
+9. Die Person, die jemanden beherbergt. Der Richter muss ihre Interessen und Verletzlichkeiten berücksichtigt haben (Bedingung 6; Antrag, Nr. 5). Ihre Identität wird aufgenommen. Sie darf in diesem Rahmen nicht festgenommen werden.
+10. Die Rechtsbehelfe. Gegen die Entscheidung des Untersuchungsrichters kann keine Berufung eingelegt werden. Die administrative Festnahme selbst (höchstens vierundzwanzig Stunden, Artikel 74/7) gehört nicht zu den Maßnahmen, die nach Artikel 71 des Gesetzes vom 15. Dezember 1980 angefochten werden können. Die Haft, die danach im Hinblick auf die Entfernung angeordnet wird (Artikel 7), kann dagegen mit einem Antrag bei der Ratskammer des Korrektionalgerichts des Aufenthaltsorts oder des Ortes, an dem die Person angetroffen wurde, angefochten werden. Dieser Rechtsbehelf kann von Monat zu Monat erneut eingelegt werden (Artikel 71). Dort, und im Rechtsbehelf gegen die Entfernungsmaßnahme, kann die Unregelmäßigkeit der Wohnungsbetretung (Ermächtigung, Uhrzeit, Bedingungen, festgenommene Person) geltend gemacht werden. Bewahren Sie das Protokoll und die Kopie der Ermächtigung auf und notieren Sie die Namen der Zeugen.
+11. Der Verfassungsgerichtshof. Eine Nichtigkeitsklage kann innerhalb von sechs Monaten nach der Veröffentlichung eingereicht werden, also bis zum 25. Mai 2027. Eine Klage auf einstweilige Aufhebung muss innerhalb von drei Monaten eingereicht werden, also bis zum 25. Februar 2027, vor dem Inkrafttreten am 1. März 2027 (Sondergesetz vom 6. Januar 1989 über den Verfassungsgerichtshof, Artikel 3 § 1 und Artikel 21). Es gibt einen Präzedenzfall. Im Jahr 2017 hat der Gerichtshof die Bestimmung für nichtig erklärt, die eine Haussuchung über die « Mini-Untersuchung » erlaubte, ohne Eröffnung einer gerichtlichen Untersuchung. Er entschied, dass die Haussuchung wegen der Schwere des Eingriffs in das Recht auf Achtung des Privatlebens und in die Unverletzlichkeit der Wohnung nur in einem Rahmen erlaubt werden kann, in dem die Betroffenen ein geregeltes Recht haben, Einsicht in die Akte zu beantragen, und in dem die Ordnungsmäßigkeit des Verfahrens kontrolliert werden kann (Entscheid Nr. 148/2017 vom 21. Dezember 2017, B.22.4; Verstoß gegen die Artikel 10, 11, 15 und 22 der Verfassung). Dieser Entscheid betrifft das Strafverfahren: Es ist ein Argument durch Analogie. Es hat Gewicht, weil die Wohnungsbetretung hier auf einseitigen Antrag erlaubt wird, ohne dass die Person Einsicht in die Akte hat, und ohne Berufung.
+12. Die Bewertung. Der Minister muss der Kammer spätestens achtzehn Monate nach dem Inkrafttreten eine Bewertung vorlegen, mit besonderer Aufmerksamkeit für die Auswirkungen auf Minderjährige (Artikel 6 des Gesetzes). Die von Vereinigungen und Rechtsanwälten dokumentierten Zwischenfälle gehören dorthin.
+
+**In Probasile.** Kein Baustein ändert sich. Die Wohnungsbetretung betrifft die zwangsweise Vollstreckung, nicht den Antrag auf Nichterteilung einer Anweisung, das Staatsgebiet zu verlassen. Die Rechtsbeobachtung (« Vérifier la législation… ») wird die Artikel 74/7 und 74/7/1 melden, sobald Justel sie in das Gesetz vom 15. Dezember 1980 aufgenommen hat.
+
+**Überprüfungen.** Die Artikel 74/7 und 74/7/1 wurden im Belgischen Staatsblatt vom 25. November 2026 gelesen (S. 61959 bis 61961); die Passagen in Anführungszeichen sind unsere Übersetzung. Der Entscheid Nr. 148/2017 des Verfassungsgerichtshofs wurde auf Französisch nachgelesen (Erwägung B.22.4 und Tenor) und hier frei übersetzt. Artikel 71 des Gesetzes vom 15. Dezember 1980 wurde auf Justel nachgelesen, und die Fristen von sechs und drei Monaten im Sondergesetz vom 6. Januar 1989. Ein Punkt wurde nicht nachgelesen: die Beschreibung der Lage vor dem 1. März 2027, wiedergegeben nach dem Grundsatz von Artikel 15 der Verfassung. Der Link oben ist die amtliche Adresse (ELI), gebildet aus der Nummer des Gesetzes; wir konnten sie nicht öffnen, um sie zu testen.
+
+### 2026-11-29 | Probasile 1.2.2: ein Baustein zur Aufzeichnung der Anhörung, zwei Gesetze in den Referenzen
+Bedeutung: Information
+
+**Baustein.** Ein neuer fakultativer Baustein für den Antrag auf internationalen Schutz: « Entretien personnel : enregistrement audio, accès et vidéoconférence » (siehe die erste Information oben). Er ist nicht standardmäßig angekreuzt. Kein anderer Baustein wurde geändert. Wie bei jeder neuen Version wird die Bibliothek aktualisiert, wenn Sie sie nicht geändert hatten. Andernfalls wird die neue Version neben Ihre gelegt.
+
+**Referenzen.** Drei Referenzen wurden hinzugefügt: das Gesetz vom 12. November 2026 über die Daten, die das Ausländeramt verarbeitet (LOI-DONNEES-OE-2026), das Gesetz vom 12. November 2026 über die Wohnungsbetretung (LOI-VISITE-2026) und die Datenschutz-Grundverordnung (RGPD). Der Vermerk « à vérifier » beim Gesetz vom 15. Dezember 1980 weist auf die zwei Gesetze hin, die es ändern.
+
+**Rechtsbeobachtung.** « Vérifier la législation… » verfolgt nun das Gesetz vom 12. November 2026 über die Daten, die das Ausländeramt verarbeitet. Die Änderungen des Gesetzes vom 15. Dezember 1980 (Artikel 30bis, 51/5/4, 51/10/1, 57/5quinquies, 57/5sexies, 57/11/1, 74/7 und 74/7/1) erscheinen im Bericht, sobald Justel sie aufgenommen hat.
+
 ### 2026-10-31 | Neue europäische Rückführungsverordnung: was heute gilt und was ab dem 17. Oktober 2027 gilt
 Texte: Verordnung (EU) 2026/2280 des Europäischen Parlaments und des Rates vom 7. Oktober 2026 zur Einrichtung eines gemeinsamen Systems für die Rückkehr illegal in der Union aufhältiger Drittstaatsangehöriger und zur Aufhebung der Richtlinie 2008/115/EG des Europäischen Parlaments und des Rates, der Richtlinie 2001/40/EG des Rates und der Entscheidung 2004/191/EG des Rates, ABl. L, 2026/2280, 15. Oktober 2026 (REG2026-2280) ; Richtlinie 2008/115/EG des Europäischen Parlaments und des Rates vom 16. Dezember 2008 über gemeinsame Normen und Verfahren in den Mitgliedstaaten zur Rückführung illegal aufhältiger Drittstaatsangehöriger, ABl. L 348 vom 24. Dezember 2008, S. 98 (DIR2008-115) ; Gesetz vom 15. Dezember 1980 über die Einreise ins Staatsgebiet, den Aufenthalt, die Niederlassung und das Entfernen von Ausländern, B.S. vom 31. Dezember 1980 (LOI1980), Art. 7, 74/11, 74/13, 74/14 und 74/17 ; Gesetz vom 17. Juni 2026 über den Rat für Ausländerstreitsachen, B.S. vom 19. Juni 2026 (LOI-CCE-2026)  
 Bausteine: Retour : ce qui s’applique aujourd’hui et à partir du 17 octobre 2027 ; Convention de Genève : la Belgique est liée, et le droit de l’Union doit la respecter ; Non-refoulement : vérifier le risque et reporter l’éloignement ; Recours : effet suspensif et délai de trente jours ; Intérêt supérieur de l’enfant : ce qui s’applique déjà ; Pays de retour et accords avec des pays tiers (« hubs de retour ») ; Délai de départ et interdiction d’entrée : la mesure la moins lourde ; Rétention et mesures de contrainte : les garde-fous ; Après un refus : une décision de retour toujours soumise au non-refoulement ; Personne gravement malade : protection contre l’éloignement en droit de l’Union ; Dispositif  
@@ -608,7 +1490,7 @@ Die Bausteine von Probasile decken beide Regelungen ab: Sie zitieren die heutige
 - Prüfung des Risikos. Schon heute verlangen die Richtlinie und Artikel 74/13 des Gesetzes, das Risiko vor der Entscheidung zu prüfen. Ab dem 17. Oktober 2027 muss die Behörde, sobald die Person ein Risiko geltend macht oder sie davon Kenntnis erhält, die Person an das Asylverfahren verweisen oder das Risiko prüfen, spätestens vor der Abschiebung (Artikel 10 Absatz 7). Achtung: Eine neue Prüfung erfolgt nur bei « belegten » Informationen. Dokumentieren Sie das Risiko also früh, mit Unterlagen und Quellen.
 - Das Gericht. Der Rechtsbehelf umfasst « eine umfassende Prüfung sowohl der Tatsachen als auch der Rechtsfragen », und das Gericht prüft die Nichtzurückweisung, wenn die Akte auf ein Risiko hindeutet (Artikel 26). Unentgeltliche Rechtsberatung ist auf Antrag zu gewähren, vorbehaltlich von Ausnahmen (Artikel 25 Absätze 1 und 4).
 - Kinder. Das Kindeswohl ist « eine vorrangige Erwägung » (Artikel 15, anwendbar seit dem 16. Oktober 2026). Die Verordnung bestätigt damit eine Anforderung, die schon heute für jede Rückkehrentscheidung gilt (Richtlinie, Artikel 5; Gesetz vom 15. Dezember 1980, Artikel 74/13). Unbegleitete Minderjährige dürfen nicht in einen « Rückkehr-Hub » geschickt werden (Artikel 14 Absatz 5, anwendbar seit dem 16. Oktober 2026) und müssen ab dem 17. Oktober 2027 angehört werden (Artikel 17). Die Weigerung, sich einer Altersbestimmung zu unterziehen, begründet nur eine widerlegbare Vermutung (Artikel 16 Absatz 6).
-- Die Genfer Flüchtlingskonvention ist verbindlich. Belgien hat sie am 22. Juli 1953 ratifiziert und ist am 8. April 1969 dem Protokoll von 1967 beigetreten. Das Unionsrecht muss sie achten, und die europäischen Vorschriften sind im Einklang mit ihr auszulegen (Artikel 78 AEUV; Artikel 18 der Charta; EuGH, Urteil M, 14. Mai 2019, Randnummern 74 und 81). Das Gesetz vom 15. Dezember 1980 behält selbst die « günstigeren Bestimmungen eines internationalen Vertrags » vor (Artikel 7). Zudem wahrt Artikel 351 AEUV die Pflichten aus Übereinkünften, die vor 1958 geschlossen wurden; das betrifft die Konvention von 1951 (nicht aber das Protokoll von 1967).
+- Die Genfer Flüchtlingskonvention ist verbindlich. Belgien hat sie am 22. Juli 1953 ratifiziert und ist am 8. April 1969 dem Protokoll von 1967 beigetreten. Das Unionsrecht muss sie achten, und die europäischen Vorschriften sind im Einklang mit ihr auszulegen (Artikel 78 AEUV; Artikel 18 der Charta; EuGH, Urteil M, 14. Mai 2019, Randnummern 74 und 81). Das Gesetz vom 15. Dezember 1980 behält selbst die « günstigeren Bestimmungen eines internationalen Vertrags » vor (Artikel 7). Zudem wahrt Artikel 351 AEUV die Pflichten aus Übereinkünften, die vor 1958 geschlossen wurden; das betrifft die Konvention von 1951 (nicht aber das Protokoll von 1967). Der Baustein zeigt, dass Artikel 33 in allen drei Annahmen gilt: Hat er unmittelbare Wirkung, geht er dem Gesetz vor (Kassationshof, 27. Mai 1971, Le Ski); hat er sie nicht, bleibt Belgien gebunden, behält das Gesetz günstigere Verträge vor, und der Verfassungsgerichtshof prüft die Einhaltung der Verträge, ohne unmittelbare Wirkung zu verlangen (Schiedshof, 22. Juli 2003, Nr. 106/2003, B.4.2); schließlich schreibt das Unionsrecht ihn unmittelbar vor, da die Verordnung (EU) 2024/1347 die Achtung der Nichtzurückweisung « im Einklang mit dem Unionsrecht und dem Völkerrecht » verlangt (Artikel 21), ohne die Ausnahmen der früheren Richtlinie.
 
 **Was ab dem 17. Oktober 2027 strenger wird.**
 
@@ -626,12 +1508,12 @@ Die Bausteine von Probasile decken beide Regelungen ab: Sie zitieren die heutige
 
 1. In einem Antrag auf Nichterteilung einer Anweisung, das Staatsgebiet zu verlassen, sind die neuen Bausteine « Retour… », « Convention de Genève… » und « Non-refoulement… » standardmäßig angekreuzt. Sie zitieren bereits Artikel 4 der Verordnung, der seit dem 16. Oktober 2026 gilt; der Baustein zum Kindeswohl zitiert Artikel 15.
 2. Belegen Sie das Risiko so früh wie möglich: Das ist die Voraussetzung für eine neue Prüfung (Artikel 10 Absatz 7).
-3. Legen Sie nach einer Entscheidung sofort Rechtsbehelf ein und beantragen Sie die Aussetzung. Prüfen Sie die in der Entscheidung angegebene Frist: Sie kann kürzer sein, wenn auf die Rückkehrentscheidung eine Abschiebungsentscheidung folgt oder die Person in Haft ist.
+3. Legen Sie nach einer Entscheidung sofort Rechtsbehelf ein und beantragen Sie die Aussetzung bereits in der Klageschrift: Das Gesetz vom 17. Juni 2026 verlangt, dass der Antrag « in der ersten möglichen Verfahrenshandlung » gestellt wird, und der Richter ist verpflichtet, die Rückkehrentscheidung auszusetzen, wenn er ein Risiko einer Verletzung des Grundsatzes der Nichtzurückweisung, der Artikel 2 oder 3 der Europäischen Menschenrechtskonvention oder des Artikels 4 der Charta feststellt (Artikel 2.31 § 4). Der Rechtsbehelf gegen eine Abschiebungsentscheidung hat von Rechts wegen aufschiebende Wirkung (Artikel 2.31 § 5). Die Frist beträgt 30 Tage (Artikel 2.15 § 1), verkürzt sich aber auf 5 Tage ab einer Abschiebungsentscheidung, die auf die Rückkehrentscheidung folgt, und auf 10 Tage, wenn die Person in Haft ist oder die Rückkehrentscheidung mit einer Abschiebungsentscheidung verbunden ist (Artikel 2.15 §§ 1 und 2).
 4. Berufen Sie sich bei Kindern auf Artikel 15 der Verordnung und Artikel 74/13 des Gesetzes vom 15. Dezember 1980.
 
-**Zu prüfen.** Die Zitate aus der Verordnung wurden im Amtsblatt nachgelesen. Die Urteile des Gerichtshofs in den neuen Bausteinen (Gnandi, Abdida, B. gegen ÖSHZ Lüttich, M. A., K.A., TQ, X (medizinisches Cannabis), AA, FMS, Kadzoev, Prüfung der Haft von Amts wegen) werden für ihre Aussage zitiert: Die Randnummern konnten hier nicht nachgelesen werden. Sie sind in den Referenzen von Probasile als « à vérifier » markiert. Die kürzeren belgischen Rechtsbehelfsfristen (5 oder 10 Tage) wurden in dem im Ausschuss angenommenen Text gelesen (Parl. Dok. Kammer 56 1399/007), nicht im Belgischen Staatsblatt. Am 31. Oktober 2026 war kein belgisches Durchführungsgesetz zur Verordnung bekannt. Schließlich enthält die Verordnung keine Übergangsbestimmung für Entscheidungen, die vor dem 17. Oktober 2027 erlassen und danach vollstreckt oder angefochten werden.
+**Überprüfungen.** Die Zitate aus der Verordnung wurden im Amtsblatt nachgelesen. Die in den neuen Bausteinen zitierten Urteile des Gerichtshofs der Europäischen Union und des Europäischen Gerichtshofs für Menschenrechte wurden in ihrem amtlichen Text nachgelesen (Spruchkörper, ECLI, Randnummern). Das Gesetz vom 17. Juni 2026 wurde in Justel nachgelesen (Artikel 2.15 und 2.31). Am 1. November 2026 war kein belgisches Durchführungsgesetz zur Verordnung bekannt. Schließlich enthält die Verordnung keine Übergangsbestimmung für Entscheidungen, die vor dem 17. Oktober 2027 erlassen und danach vollstreckt oder angefochten werden.
 
-### 2026-10-31 | Probasile 1.2: die Rückführungsverordnung in den Bausteinen, der Rechtsbeobachtung und der Rechtsprechung
+### 2026-10-31 | Probasile 1.2.1: die Rückführungsverordnung in den Bausteinen, der Rechtsbeobachtung und der Rechtsprechung
 Bedeutung: Information
 
 **Bausteine.** Zehn neue Bausteine behandeln die Verordnung (EU) 2026/2280 und die Richtlinie 2008/115/EG (siehe die Information oben). Der Antragsteil des Antrags auf Nichterteilung einer Anweisung, das Staatsgebiet zu verlassen, beantragt hilfsweise auch den Aufschub der Abschiebung und den Verzicht auf ein Einreiseverbot. Der Standardbaustein « Non-refoulement (renvois) » des Antrags auf internationalen Schutz übernimmt den Baustein zur Genfer Flüchtlingskonvention. Wie bei jeder neuen Version wird die Bibliothek aktualisiert, wenn Sie sie nicht geändert hatten. Andernfalls wird die neue Version neben Ihre gelegt.
@@ -673,7 +1555,7 @@ Diese Fristen fügen sich in den Rahmen der Verordnung (EU) 2024/1348 ein: 5 bis
 
 Weitere Änderungen: Die mündliche Verhandlung wird zur Ausnahme (sie muss beantragt werden), die Beschwerdeschrift wird in ihrer Länge begrenzt, und das Gericht kann vertrauliche Unterlagen einsehen.
 
-Zu prüfen: Die obigen Angaben stammen aus Sekundärquellen (Ausländeramt, Presse, Anwaltskanzleien). Der Gesetzestext konnte hier nicht nachgelesen werden, insbesondere nicht die genaue Zuordnung der Entscheidungen zu den drei Verfahren. Maßgeblich ist die Frist, die in der zugestellten Entscheidung angegeben ist; diese muss die Rechtsbehelfe nennen (Verordnung (EU) 2024/1348, Artikel 36 Absatz 3). Die Rechtsbeobachtung von Probasile verfolgt dieses Gesetz ab jetzt.
+Aktualisierung vom 1. November 2026: Diese Fristen wurden im Gesetzestext überprüft (Justel, Artikel 2.15). Siehe auch die Information vom 31. Oktober 2026 zur Rückkehr mit den Fristen für Rückkehr- und Abschiebungsentscheidungen und zur Aussetzung (Artikel 2.31). Maßgeblich ist die Frist, die in der zugestellten Entscheidung angegeben ist; diese muss die Rechtsbehelfe nennen (Verordnung (EU) 2024/1348, Artikel 36 Absatz 3). Die Rechtsbeobachtung von Probasile verfolgt dieses Gesetz ab jetzt.
 
 ### 2026-09-29 | Probasile 1.0.4: der Reiter Jurisprudence wird erweitert
 Bedeutung: Information

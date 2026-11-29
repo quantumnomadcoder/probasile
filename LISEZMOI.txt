@@ -1,4 +1,4 @@
-PROBASILE – mode d'emploi (version 1.2.0)
+PROBASILE – mode d'emploi (version 1.2.2)
 ==========================================
 
 À quoi sert ce programme

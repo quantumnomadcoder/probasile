@@ -151,23 +151,72 @@ DEFAUT = [
         "non-refoulement[[REG2026-2280, considérant 11, et art. 4]]. Au surplus, les obligations nées de conventions "
         "conclues par un État membre avec des États tiers avant le 1er janvier 1958 sont préservées[[TFUE, art. 351]], "
         "ce qui est le cas de la Convention de Genève, ratifiée par la Belgique en 1953.",
-        "En droit belge, une norme de droit international ayant des effets directs l’emporte sur une loi interne qui "
-        "lui serait contraire[[CASS-LE-SKI]], et la loi du 15 décembre 1980 réserve elle-même, en matière d’ordre de "
-        "quitter le territoire, les « dispositions plus favorables contenues dans un traité international »[[LOI1980, "
-        "art. 7, al. 1er]]. Les dispositions européennes, quant à elles, doivent être interprétées et appliquées "
-        "conformément à la Convention de Genève[[TFUE, art. 78, §1er ; CHARTE, art. 18]][[REG2026-2280, art. 4]]. "
-        "Aucune disposition relative au retour, nationale ou européenne, ne peut donc être appliquée d’une manière qui "
-        "conduirait la Belgique à méconnaître l’article 33 de la Convention de Genève, l’article 3 de la Convention "
-        "contre la torture ou l’article 3 de la Convention européenne des droits de l’homme. L’interdiction prévue par "
-        "ces deux derniers articles est absolue, quel que soit le comportement de la personne concernée[[SAADI]]."]),
+        "En droit belge, la Cour de cassation a jugé, dans son arrêt Le Ski du 27 mai 1971, qu’en cas de conflit entre "
+        "une norme de droit interne et une norme de droit international ayant des effets directs dans l’ordre juridique "
+        "interne, la règle établie par le traité doit prévaloir : faire primer la norme interne reviendrait à priver "
+        "d’effet la norme conventionnelle[[CASS-LE-SKI]]. L’effet direct est la « caractéristique d’une disposition de "
+        "droit international conférant à son destinataire le droit de s’en prévaloir en justice » : les particuliers "
+        "peuvent alors l’invoquer devant les autorités et les juridictions internes[[SALMON-2001, v° « Effet direct », "
+        "p. 413]].",
+        "Tel est le cas de l’article 33, §1er, de la Convention de Genève. Il est formulé comme une interdiction claire "
+        "et inconditionnelle adressée à l’État (« Aucun des États contractants n’expulsera ou ne refoulera »), il protège "
+        "nommément « un réfugié », qui en est le bénéficiaire direct, il impose une simple abstention et n’appelle aucune "
+        "mesure d’exécution pour être appliqué par une autorité ou par un juge. La Cour de justice confirme que la "
+        "personne peut s’en prévaloir devant le juge national : le recours contre une décision de retour doit « être "
+        "revêtu d’un effet suspensif de plein droit » lorsque cette décision est susceptible d’exposer la personne à des "
+        "« traitements contraires à l’article 18 de la Charte, lu en combinaison avec l’article 33 de la convention de "
+        "Genève »[[CJUE-GNANDI, point 56]] ; et lorsque le renvoi exposerait un réfugié à un risque de violation des "
+        "articles 4 et 19, §2, de la Charte, « l’État membre concerné ne saurait déroger au principe de non-refoulement "
+        "au titre de l’article 33, paragraphe 2, de la convention de Genève »[[CJUE-M, point 95]]. Le législateur belge "
+        "le traduit lui-même en règles directement invocables : l’éloignement « est reporté » s’il expose la personne à "
+        "une violation du principe de non-refoulement[[LOI1980, art. 74/17, §1er]], et le juge « est tenu » de suspendre "
+        "une décision de retour dont l’exécution comporte un tel risque[[LOI-CCE-2026, art. 2.31, §4]]. Il en va de même, "
+        "par leur formulation, de l’article 3 de la Convention contre la torture et de l’article 3 de la Convention "
+        "européenne des droits de l’homme, que les juridictions belges appliquent directement[[CCE-212381]].",
+        "À supposer même que l’effet direct de l’article 33 soit contesté, la Convention lie la Belgique, qui doit "
+        "l’exécuter de bonne foi et ne peut invoquer son droit interne pour justifier son inexécution, selon des "
+        "règles du droit international coutumier codifiées par la Convention de Vienne[[VIENNE1969, art. 26 et 27]]. "
+        "Le principe de non-refoulement est d’ailleurs lui-même une règle de droit international coutumier, "
+        "« contraignante pour tous les Etats », y compris ceux qui ne sont pas parties à la Convention[[GICQUEL]], et "
+        "l’article 33 compte parmi les dispositions auxquelles aucune réserve n’est permise[[GENEVE, art. 42, §1er]]. Trois conséquences en découlent. D’abord, la loi du 15 décembre 1980 réserve elle-même, sans "
+        "exiger d’effet direct, les « dispositions plus favorables contenues dans un traité international »[[LOI1980, "
+        "art. 7, al. 1er]]. Ensuite, la Cour constitutionnelle contrôle le respect par le législateur des conventions "
+        "qui lient la Belgique, invoquées en combinaison avec les articles 10 et 11 de la Constitution, sans devoir "
+        "« examiner si celle-ci a effet direct dans l’ordre interne »[[CC-106-2003, B.4.2]]. Enfin, le droit interne "
+        "doit, autant que possible, être interprété conformément aux obligations internationales de la Belgique.",
+        "En tout état de cause, le respect de l’article 33 s’impose aussi par le droit de l’Union, qui est directement "
+        "applicable et prime le droit interne. Le règlement (UE) 2024/1347, applicable depuis le 12 juin 2026, dispose "
+        "que « le principe de non-refoulement est respecté conformément au droit de l’Union et au droit "
+        "international »[[REG2024-1347, art. 21]], et un règlement est obligatoire dans tous ses éléments et "
+        "directement applicable dans tout État membre[[TFUE, art. 288]]. Une obligation qui n’est assortie d’aucune "
+        "condition et dont l’exécution ne dépend d’aucun acte ultérieur est, selon la Cour de justice, « juridiquement "
+        "parfaite et, en conséquence, susceptible de produire des effets directs dans les relations entre les Etats "
+        "membres et les justiciables »[[COSTA-ENEL]] : c’est le cas de cette disposition. À la différence de la directive 2011/95/UE "
+        "qu’il remplace, qui permettait dans certains cas de refouler un réfugié lorsque les obligations "
+        "internationales ne l’interdisaient pas[[DIR2011-95, art. 21, §2]], cet article ne prévoit aucune exception. "
+        "Les dispositions européennes relatives au retour doivent de même être interprétées et appliquées "
+        "conformément à la Convention de Genève[[TFUE, art. 78, §1er ; CHARTE, art. 18]][[REG2026-2280, art. 4]], que "
+        "l’article 78 TFUE élève, selon la doctrine, « au rang de droit primaire » de l’Union[[GICQUEL]].",
+        "Que l’on retienne l’effet direct de l’article 33, qu’on le conteste ou que l’on passe par le droit de l’Union, "
+        "la conclusion est donc la même : aucune disposition relative au retour, nationale ou européenne, ne peut être "
+        "appliquée d’une manière qui conduirait la Belgique à méconnaître l’article 33 de la Convention de Genève, "
+        "l’article 3 de la Convention contre la torture ou l’article 3 de la Convention européenne des droits de "
+        "l’homme. L’interdiction prévue par ces deux derniers articles est absolue, quel que soit le comportement de "
+        "la personne concernée[[SAADI]]."]),
     ("oqt", "IV. La demande", "Non-refoulement : vérifier le risque et reporter l’éloignement", True, [
         "Dès aujourd’hui, l’autorité doit examiner le risque de refoulement avant d’adopter une décision de "
         "retour[[DIR2008-115, art. 5]][[LOI1980, art. 74/13]]. Sous le régime de la directive, la Cour de justice a "
-        "jugé qu’une décision de retour ne peut pas être adoptée lorsqu’il est établi que l’éloignement est exclu, pour "
-        "une durée indéterminée, par le principe de non-refoulement[[CJUE-AA-2023]]. La Cour européenne des droits de "
-        "l’homme impose aux autorités qui ont connaissance d’un risque de l’apprécier d’office[[FG-SUEDE]] ; elle a "
-        "condamné la Belgique pour avoir éloigné une personne vers le Soudan sans avoir suffisamment évalué les risques "
-        "qu’elle y courait[[MA-BELGIQUE-2020]]. En toute hypothèse, la loi prévoit que « l’éloignement est reporté "
+        "jugé que l’article 5 de la directive « s’oppose à l’adoption d’une décision de retour à l’égard d’un "
+        "ressortissant d’un pays tiers lorsqu’il est établi qu’un éloignement de celui-ci vers le pays de destination "
+        "envisagé est, en vertu du principe de non-refoulement, exclu pour une durée indéterminée »[[CJUE-AA-2023, "
+        "dispositif, point 2]]. La Cour européenne des droits de l’homme juge que « si un État contractant est informé "
+        "de faits, relatifs à un individu donné, propres à exposer celui-ci à un risque de mauvais traitements "
+        "contraires auxdites dispositions en cas de retour dans le pays en question, les obligations découlant pour les "
+        "États des articles 2 et 3 de la Convention impliquent que les autorités évaluent ce risque d’office »[[FG-SUEDE, "
+        "§127]], et que la situation générale du pays de destination « doit être établie d’office par les autorités "
+        "nationales »[[MA-BELGIQUE-2020, §82]]. Elle a condamné la Belgique parce que l’évaluation faite par l’Office "
+        "des étrangers « ne saurait passer pour un examen préalable suffisant des risques encourus au regard de "
+        "l’article 3 de la Convention »[[MA-BELGIQUE-2020, §§104 et 111]]. En toute hypothèse, la loi prévoit que « l’éloignement est reporté "
         "temporairement si la décision de reconduite ou d’éloignement aux frontières du territoire expose le "
         "ressortissant du pays tiers à une violation du principe de non-refoulement »[[LOI1980, art. 74/17, §1er]], "
         "conformément à la directive[[DIR2008-115, art. 9, §1er, a)]].",
@@ -195,10 +244,14 @@ DEFAUT = [
     ("oqt", "IV. La demande", "Recours : effet suspensif et délai de trente jours", False, [
         "Lorsqu’une personne soutient que son éloignement l’exposerait à un risque réel de traitement contraire à "
         "l’article 3 de la Convention européenne des droits de l’homme, « l’effectivité requiert également que les "
-        "intéressés disposent d’un recours de plein droit suspensif »[[DE-SOUZA-RIBEIRO, §82]]. La Cour de justice a "
-        "jugé, sur la base des articles 19, §2, et 47 de la Charte, que le recours contre une décision de retour dont "
-        "l’exécution peut exposer la personne à un tel risque, ou à un risque de détérioration grave et irréversible de "
-        "son état de santé, doit avoir un effet suspensif[[CJUE-GNANDI ; CJUE-ABDIDA ; CJUE-B-CPAS-2020]].",
+        "intéressés disposent d’un recours de plein droit suspensif »[[DE-SOUZA-RIBEIRO, §82]]. La Cour de justice juge "
+        "de même que le recours contre une décision de retour doit « être revêtu d’un effet suspensif de plein droit, "
+        "dès lors que cette décision est susceptible d’exposer ce ressortissant à un risque réel d’être soumis à des "
+        "traitements contraires à l’article 18 de la Charte, lu en combinaison avec l’article 33 de la convention de "
+        "Genève, ou à des traitements contraires à l’article 19, paragraphe 2, de la Charte »[[CJUE-GNANDI, point 56]]. "
+        "Il en va de même lorsque l’exécution de la décision est susceptible d’exposer une personne gravement malade à "
+        "« un risque sérieux de détérioration grave et irréversible de son état de santé »[[CJUE-ABDIDA, point 53 ; "
+        "CJUE-B-CPAS-2020, dispositif]].",
         "À partir du 17 octobre 2027, le règlement ne prévoit pas d’effet suspensif automatique, mais les États "
         "membres veillent, « dans le respect intégral de l’article 47 de la Charte », à ce que l’éloignement puisse être "
         "suspendu par la juridiction de première instance ; la suspension peut être demandée pendant le délai de recours "
@@ -216,10 +269,19 @@ DEFAUT = [
         "octobre 2026, prévoient dans leur droit national des délais de recours de trente jours ou plus, peuvent "
         "maintenir ou fixer dans leur législation nationale un délai d’introduction de recours ne dépassant pas trente "
         "jours »[[REG2026-2280, art. 27, §1er]]. Le droit belge prévoyait à cette date un délai général de trente jours "
-        "devant le Conseil du contentieux des étrangers[[LOI-CCE-2026]] : rien n’oblige donc la Belgique à le "
-        "raccourcir. [Vérifier le délai applicable à la décision attaquée, tel qu’il est indiqué dans la décision "
-        "notifiée : le délai peut être plus court lorsque la décision de retour est suivie d’une décision "
-        "d’éloignement ou que la personne est détenue.]"]),
+        "devant le Conseil du contentieux des étrangers[[LOI-CCE-2026, art. 2.15, §1er, al. 1er]] : rien n’oblige donc "
+        "la Belgique à le raccourcir. Ce délai est toutefois ramené à cinq jours à compter de la notification d’une "
+        "décision d’éloignement qui suit la décision de retour, et il est de dix jours lorsque la personne est maintenue "
+        "ou que la décision de retour est assortie d’une décision d’éloignement[[LOI-CCE-2026, art. 2.15, §1er, al. 2, "
+        "et §2]].",
+        "Le droit belge garantit déjà la suspension. Lorsque la décision de retour n’est pas suspendue automatiquement, "
+        "le juge peut la suspendre d’office ou à la demande de la personne, et « le juge est tenu de le faire s’il "
+        "constate que l’exécution de la décision comporte un risque de violation du principe de non-refoulement, des "
+        "articles 2 ou 3 de la Convention européenne de sauvegarde des droits de l’homme et des libertés fondamentales "
+        "ou de l’article 4 de la Charte des droits fondamentaux de l’Union européenne » ; la demande doit être "
+        "formulée « dans le premier acte de procédure possible »[[LOI-CCE-2026, art. 2.31, §4]]. Le recours contre une "
+        "décision d’éloignement suspend automatiquement son exécution pendant le délai de recours et pendant l’examen "
+        "du recours[[LOI-CCE-2026, art. 2.31, §5]]. [Demander la suspension dès la requête.]"]),
     ("oqt", "IV. La demande", "Intérêt supérieur de l’enfant : ce qui s’applique déjà", False, [
         "Depuis le 16 octobre 2026, le règlement (UE) 2026/2280 consacre déjà, pour les dispositions qui s’appliquent, "
         "que « l’intérêt supérieur de l’enfant est une considération primordiale lors de l’application du présent "
@@ -231,11 +293,14 @@ DEFAUT = [
         "social du mineur à court, moyen et long terme, de considérations tenant à la sûreté et à la sécurité et de "
         "l’avis du mineur en fonction de son âge et de sa maturité, y compris de son passé »[[REG2026-2280, considérant "
         "37]].",
-        "La Cour de justice a jugé que l’intérêt supérieur de l’enfant doit être pris en compte avant l’adoption d’une "
-        "décision de retour, même lorsque cette décision vise le parent et non l’enfant[[CJUE-MA-2021]], et que la vie "
-        "familiale doit être examinée avant toute décision de retour[[CJUE-KA-2018]]. Pour un mineur non accompagné, "
-        "l’État doit s’assurer, avant de prendre une décision de retour, qu’un accueil adéquat existe dans l’État de "
-        "retour[[CJUE-TQ-2021]]. Depuis le 16 octobre 2026, un mineur non accompagné ne peut pas être renvoyé, en vertu "
+        "La Cour de justice a jugé, dans une affaire belge, que les États membres « sont tenus de prendre dûment en "
+        "compte l’intérêt supérieur de l’enfant avant d’adopter une décision de retour, assortie d’une interdiction "
+        "d’entrée, même lorsque le destinataire de cette décision est non pas un mineur, mais le père de "
+        "celui-ci »[[CJUE-MA-2021, dispositif]], et qu’un État membre ne peut adopter une décision de retour « sans "
+        "prendre en compte les éléments pertinents de la vie familiale » que la personne a fait valoir[[CJUE-KA-2018, "
+        "point 104]]. Pour un mineur non accompagné, l’État doit, avant toute décision de retour, « effectuer une "
+        "appréciation générale et approfondie de la situation de ce mineur » et « s’assurer qu’un accueil adéquat est "
+        "disponible » pour lui dans l’État de retour[[CJUE-TQ-2021, dispositif, point 1]]. Depuis le 16 octobre 2026, un mineur non accompagné ne peut pas être renvoyé, en vertu "
         "d’un accord ou d’un arrangement conclu avec un pays tiers, vers un pays qui n’est ni son pays d’origine ni "
         "celui de sa résidence habituelle[[REG2026-2280, art. 14, §5]] ; en cas de doute sur l’âge, le refus de se "
         "soumettre à une évaluation « ne peut être considéré que comme une présomption réfragable » que la personne "
@@ -266,9 +331,9 @@ DEFAUT = [
         "dégradants[[CHARTE, art. 19]]. Selon le règlement, le droit à un recours effectif « doit être garanti dans tous "
         "les pays de retour déterminés dans la décision »[[REG2026-2280, considérant 19]] et, à partir du 17 octobre "
         "2027, la personne doit être informée suffisamment à l’avance du pays vers lequel elle sera "
-        "éloignée[[REG2026-2280, art. 24, §3]]. La Cour de justice a jugé que la modification du pays de destination par "
-        "l’administration équivaut à une nouvelle décision de retour, qui doit pouvoir faire l’objet d’un recours "
-        "effectif[[CJUE-FMS-2020]].",
+        "éloignée[[REG2026-2280, art. 24, §3]]. La Cour de justice a jugé qu’« une modification du pays de destination "
+        "mentionné dans une décision de retour antérieure constitue une nouvelle décision de retour », contre laquelle "
+        "la personne « doit disposer d’une voie de recours effective »[[CJUE-FMS-2020, point 123]].",
         "[À vérifier pour {demandeur} : un pays de retour autre que {le_pays} est-il envisagé ? Ce pays est-il partie à "
         "la Convention de Genève et à la Convention contre la torture (onglet ONU, cadre 4, « Élargir ») ? Un accord "
         "a-t-il été conclu, publié, et prévoit-il un contrôle indépendant ?]"]),
@@ -296,9 +361,11 @@ DEFAUT = [
         "aussi brève que possible » et levée dès que ses motifs ne sont plus réunis[[REG2026-2280, art. 30, §§1er et "
         "2]] ; la vulnérabilité de la personne doit être prise en compte[[REG2026-2280, art. 29, §5]], et les mineurs "
         "et les familles avec mineurs ne sont placés en rétention qu’en dernier ressort[[REG2026-2280, art. 33, "
-        "§1er]]. La Cour de justice impose la libération lorsqu’il n’existe plus de perspective raisonnable "
-        "d’éloignement[[CJUE-KADZOEV]] et oblige le juge à relever d’office toute illégalité de la "
-        "rétention[[CJUE-RETENTION-2022]].",
+        "§1er]]. La Cour de justice a précisé qu’une perspective raisonnable d’éloignement « n’existe pas lorsqu’il "
+        "paraît peu probable que l’intéressé soit accueilli dans un pays tiers » dans les délais maximaux de "
+        "rétention[[CJUE-KADZOEV, dispositif, point 5]], et que le juge doit « relever d’office, sur la base des "
+        "éléments du dossier portés à sa connaissance, […] l’éventuel non-respect d’une condition de légalité qui n’a "
+        "pas été invoquée par la personne concernée »[[CJUE-RETENTION-2022, dispositif]].",
         "La présomption de risque de fuite cède devant la preuve contraire (« sauf preuve du contraire ») et, hors des "
         "cas énumérés, le risque résulte d’une « évaluation globale des circonstances propres à chaque "
         "cas »[[REG2026-2280, art. 19]]. La réduction des prestations en cas de manque de coopération ne peut entraîner "
@@ -905,6 +972,81 @@ DEFAUT = [
         "même si ces risques ne relèvent pas des critères de la protection internationale[[REG2026-2280, art. 4, et "
         "considérant 16]][[CHARTE, art. 19, §2]].",
         "[[BLOC Recours : effet suspensif et délai de trente jours]]"]),
+    # Textes vérifiés sur le Moniteur belge du 25 novembre 2026 (loi du 12 novembre 2026 relative aux traitements de
+    # données à caractère personnel par l'Office des étrangers, art. 43 à 46, en vigueur le 25 novembre 2026) ;
+    # règlement (UE) 2024/1348, art. 13 et 14, et RGPD, art. 5, 12 et 15, relus sur le Journal officiel.
+    ("pi", "6. La demande", "Entretien personnel : enregistrement audio, accès et vidéoconférence", False, [
+        "[Bloc facultatif, à adapter : gardez les paragraphes utiles. Ce bloc vise l’entretien au Commissariat "
+        "général aux réfugiés et aux apatrides (articles 57/5quinquies et 57/5sexies de la loi du 15 décembre 1980). "
+        "Pour l’entretien à l’Office des étrangers sur l’État responsable, les règles sont proches mais pas "
+        "identiques : articles 51/5/4 (enregistrement) et 51/10/1 (vidéoconférence) de la même loi.]",
+        "L’entretien personnel {du_demandeur} fait l’objet d’un enregistrement audio, sans enregistrement vidéo, et "
+        "cet enregistrement est ajouté à son dossier[[LOI1980, art. 57/5quinquies, §1er]][[REG2024-1348, art. 14, "
+        "§2]]. La loi en limite strictement l’usage. L’enregistrement sert à « vérifier la qualité de la "
+        "transcription écrite de l’entretien personnel en cas de doute à cet égard » et à « servir, le cas échéant, "
+        "de moyen de preuve d’un tel défaut de qualité dans le cadre ou en vue de l’introduction d’un "
+        "recours »[[LOI1980, art. 57/5quinquies, §2, al. 1er]]. Pour le reste, l’enregistrement et ses métadonnées "
+        "« ne sont pas traités à d’autres fins » : ni pour évaluer le personnel, ni pour développer ou entraîner "
+        "des systèmes de reconnaissance vocale ou de traduction automatiques, ni pour établir la transcription "
+        "elle-même[[LOI1980, art. 57/5quinquies, §2, al. 3]]. Tout autre usage méconnaîtrait la loi et le principe "
+        "de limitation des finalités[[RGPD, art. 5, §1er, b)]].",
+        "{Le_demandeur} {demande|demandent} dès à présent à avoir accès à cet enregistrement. La loi garantit cet "
+        "accès auprès du Commissariat général « en vue d’introduire un recours », et il doit être accordé « dans un "
+        "délai permettant au demandeur de se prévaloir de l’enregistrement audio dans le cadre de son "
+        "recours »[[LOI1980, art. 57/5quinquies, §4]]. Son avocat, son tuteur ou la personne de confiance qui "
+        "l’assiste y ont accès au même titre[[LOI1980, art. 57/5quinquies, §5, al. 4, 1°]]. Le droit de l’Union "
+        "le confirme : « L’accès à l’enregistrement est aussi fourni dans le cadre de la procédure de "
+        "recours »[[REG2024-1348, art. 14, §6]], et, « [e]n cas de doute quant aux déclarations faites par le "
+        "demandeur pendant l’entretien individuel, l’enregistrement audio prévaut »[[REG2024-1348, art. 14, §4]]. "
+        "L’enregistrement est en outre une donnée à caractère personnel : la personne concernée a le droit d’en "
+        "obtenir une copie, « dans les meilleurs délais et en tout état de cause dans un délai d’un mois »[[RGPD, "
+        "art. 12, §3, et 15, §§1er et 3]]. Tant que l’arrêté royal qui doit fixer les modalités d’accès n’est pas "
+        "adopté, ce droit s’exerce directement sur la base de ces dispositions : l’absence de modalités ne peut pas "
+        "priver {le_demandeur} d’un accès que la loi {lui} reconnaît. Le délai de recours étant court, un accès "
+        "refusé ou tardif porterait atteinte au droit à un recours effectif[[CHARTE, art. 47]].",
+        "Si la transcription de l’entretien s’écarte de ce que {le_demandeur} {a|ont} dit (erreur de traduction, "
+        "passage omis, propos résumés ou déformés), {il} {demande|demandent} que l’enregistrement soit écouté avant "
+        "toute décision et que la transcription soit corrigée[[REG2024-1348, art. 14, §§3 et 4]]. Une contradiction "
+        "ou une imprécision qui n’apparaît que dans la transcription, et non dans l’enregistrement, ne peut pas "
+        "être retenue contre {lui}. [Indiquer ici les passages contestés : page de la transcription, propos "
+        "transcrits, propos réellement tenus.]",
+        "L’accès à l’enregistrement est réservé aux personnes que la loi énumère : {le_demandeur} et les personnes "
+        "qui l’assistent, le Conseil du contentieux des étrangers et, si un litige lui est soumis, le Conseil "
+        "d’État, les membres habilités du personnel du Commissariat général pour lesquels cet accès est nécessaire, "
+        "son délégué à la protection des données et son conseiller en sécurité de l’information, et l’Autorité de "
+        "protection des données[[LOI1980, art. 57/5quinquies, §5, al. 4]]. Cette liste est limitative (« Seules les "
+        "personnes suivantes ont accès ») : l’enregistrement ne peut être communiqué à aucune autre autorité, et en "
+        "particulier pas aux autorités {de_pays}. Le prestataire technique n’a pas accès à son contenu, et tout "
+        "accès est consigné[[LOI1980, art. 57/5quinquies, §5, al. 5 à 7]]. {Le_demandeur} {demande|demandent} à "
+        "être {informé/informée|informés/informées} des destinataires auxquels l’enregistrement aurait été "
+        "communiqué[[RGPD, art. 15, §1er, c)]].",
+        "[Si une vidéoconférence est annoncée ou a eu lieu.] L’entretien personnel n’a lieu par vidéoconférence "
+        "qu’« à titre exceptionnel », dans des « circonstances dûment justifiées » qui doivent être consignées dans "
+        "le dossier[[LOI1980, art. 57/5sexies, §1er]] ; le droit de l’Union ne l’admet lui aussi qu’« à titre "
+        "dérogatoire »[[REG2024-1348, art. 13, §10]]. {Le_demandeur} "
+        "{demande|demandent} à connaître ces circonstances et {s’oppose|s’opposent} à la vidéoconférence pour les "
+        "raisons suivantes : [raisons : état de santé ou traumatisme, difficulté à se confier devant un écran, "
+        "besoin de la présence physique de l’avocat ou de l’interprète, absence de local confidentiel, connexion "
+        "ou matériel insuffisants…]. La loi permet de faire valoir ces raisons par écrit, dans la langue de la "
+        "procédure ; si elles sont jugées valables, le Commissaire général convoque à nouveau le demandeur à une "
+        "date ultérieure ou lui demande certains renseignements par écrit[[LOI1980, art. 57/5sexies, §§2 et 3]]. "
+        "Lorsque la vidéoconférence est envisagée en raison de difficultés que le demandeur a lui-même invoquées, "
+        "elle n’a lieu qu’à sa demande[[LOI1980, art. 57/5sexies, §2, al. 1er]].",
+        "Si l’entretien a néanmoins lieu par vidéoconférence, son organisation doit garantir que chaque "
+        "participant peut y prendre effectivement part et en suivre intégralement le déroulement, s’exprimer, être "
+        "vu et entendu « sans obstacles techniques », jouir « des mêmes droits » que lors d’un entretien en "
+        "présence physique, et que le demandeur peut « communiquer de manière effective et confidentielle » avec "
+        "son avocat ou la personne qui l’assiste[[LOI1980, art. 57/5sexies, §5]]. Lorsqu’il est constaté en cours "
+        "d’entretien que la vidéoconférence n’est pas indiquée, l’entretien doit être poursuivi à une date "
+        "ultérieure ou complété par écrit[[LOI1980, art. 57/5sexies, §4]]. Les images et les sons sont chiffrés de "
+        "bout en bout ; la vidéoconférence elle-même n’est ni enregistrée ni conservée, seul l’enregistrement "
+        "audio de l’entretien étant versé au dossier[[LOI1980, art. 57/5sexies, §§7 et 8]]. [Le cas échéant : "
+        "décrire les incidents (coupures, son inaudible, interprète mal entendu, impossibilité de parler seul à "
+        "seul avec l’avocat), avec l’heure. Les données techniques de connexion ne sont conservées que trente "
+        "jours, sauf si le déroulement de la vidéoconférence est contesté dans ce délai par le demandeur ou son "
+        "avocat : il faut donc contester par écrit sans attendre.] {Le_demandeur} {conteste|contestent} dès lors "
+        "le déroulement de la vidéoconférence et {demande|demandent} que les données qui s’y rapportent soient "
+        "conservées[[LOI1980, art. 57/5sexies, §8, al. 2]]."]),
     ("pi", "6. La demande", "Dispositif (protection internationale)", True, [
         "Au regard de tout ce qui précède, nous demandons respectueusement [au Commissariat général aux réfugiés et aux "
         "apatrides] :",
@@ -976,11 +1118,16 @@ DEFAUT = [
      "l’Union", False, [
         "Le droit de l’Union protège aussi la personne gravement malade contre l’éloignement. La Cour de justice a jugé, "
         "dans des affaires belges, que le recours contre une décision de retour doit avoir un effet suspensif lorsque "
-        "l’exécution de cette décision peut exposer une personne gravement malade à un risque sérieux de détérioration "
-        "grave et irréversible de son état de santé, et que ses besoins de base doivent alors être "
-        "couverts[[CJUE-ABDIDA ; CJUE-B-CPAS-2020]]. Elle a précisé que l’éloignement est exclu lorsqu’il exposerait la "
-        "personne à un risque réel d’augmentation rapide, significative et irrémédiable de la douleur causée par sa "
-        "maladie, faute de traitement approprié dans le pays de destination[[CJUE-CANNABIS-2022]]. La loi du 15 décembre "
+        "l’exécution de cette décision « est susceptible d’exposer ce ressortissant de pays tiers à un risque sérieux de "
+        "détérioration grave et irréversible de son état de santé », et que ses besoins de base doivent alors être pris "
+        "en charge, dans la mesure du possible, afin que les soins médicaux d’urgence et le traitement indispensable des "
+        "maladies puissent effectivement être prodigués[[CJUE-ABDIDA, dispositif ; CJUE-B-CPAS-2020, dispositif]]. Elle a "
+        "précisé que la directive s’oppose à une décision de retour ou à une mesure d’éloignement « lorsqu’il existe des "
+        "motifs sérieux et avérés de croire que l’intéressé serait exposé, dans le pays tiers vers lequel il serait "
+        "éloigné, au risque réel d’une augmentation significative, irrémédiable et rapide de sa douleur »[[CJUE-CANNABIS-"
+        "2022, dispositif, point 1]], et que les conséquences de l’éloignement sur la santé ne peuvent pas être "
+        "examinées seulement pour savoir si la personne est en état de voyager[[CJUE-CANNABIS-2022, dispositif, point "
+        "2]]. La loi du 15 décembre "
         "1980 impose de tenir compte de l’état de santé lors de toute décision d’éloignement et permet de reporter "
         "l’éloignement en raison de l’état physique ou mental de la personne[[LOI1980, art. 74/13 et 74/17, §2]] ; une "
         "interdiction d’entrée ne peut contrevenir à la demande d’autorisation de séjour visée à l’article "
@@ -1102,6 +1249,25 @@ REFERENCES_CORRIGEES = [
      "C-759/24", "points à vérifier"),
     ("CJUE-LH-2020", "C.J.U.E., arrêt LH c. Bevándorlási és Menekültügyi Hivatal, 19 mars 2020, aff. C-564/18",
      "points à vérifier"),
+    # 1.2.0 : arrêts relus sur les textes officiels (formation, ECLI, points) ; délais de la loi C.C.E. vérifiés
+    ('LOI-CCE-2026', 'Loi du 17 juin 2026 relative au Conseil du contentieux des étrangers, M.B., 19 juin 2026', 'articles fixant les délais de recours à vérifier dans le texte'),
+    ('CJUE-GNANDI', 'C.J.U.E. (gde ch.), arrêt Gnandi c. État belge, 19 juin 2018, aff. C-181/16, EU:C:2018:465', 'points à vérifier dans l’arrêt'),
+    ('CJUE-ABDIDA', 'C.J.U.E. (gde ch.), arrêt Centre public d’action sociale d’Ottignies-Louvain-la-Neuve c. Moussa Abdida, 18 décembre 2014, aff. C-562/13', 'formation de jugement et points à vérifier dans l’arrêt'),
+    ('CJUE-B-CPAS-2020', 'C.J.U.E., arrêt B. c. Centre public d’action sociale de Liège, 30 septembre 2020, aff. C-233/19', 'formation de jugement et points à vérifier dans l’arrêt'),
+    ('CJUE-KA-2018', 'C.J.U.E. (gde ch.), arrêt K.A. e.a. c. Belgische Staat, 8 mai 2018, aff. C-82/16', 'formation de jugement et points à vérifier dans l’arrêt'),
+    ('CJUE-MA-2021', 'C.J.U.E., arrêt M. A. c. État belge, 11 mars 2021, aff. C-112/20', 'intitulé et points à vérifier dans l’arrêt'),
+    ('CJUE-TQ-2021', 'C.J.U.E., arrêt TQ c. Staatssecretaris van Justitie en Veiligheid, 14 janvier 2021, aff. C-441/19', 'points à vérifier dans l’arrêt'),
+    ('CJUE-CANNABIS-2022', 'C.J.U.E. (gde ch.), arrêt X c. Staatssecretaris van Justitie en Veiligheid (Éloignement – Cannabis thérapeutique), 22 novembre 2022, aff. C-69/21', 'points à vérifier dans l’arrêt'),
+    ('CJUE-AA-2023', 'C.J.U.E., arrêt Bundesamt für Fremdenwesen und Asyl c. AA, 6 juillet 2023, aff. C-663/21', 'formation de jugement et points à vérifier dans l’arrêt'),
+    ('CJUE-FMS-2020', 'C.J.U.E. (gde ch.), arrêt FMS e.a., 14 mai 2020, aff. jointes C-924/19 PPU et C-925/19 PPU', 'formation de jugement et points à vérifier dans l’arrêt'),
+    ('CJUE-RETENTION-2022', 'C.J.U.E. (gde ch.), arrêt Staatssecretaris van Justitie en Veiligheid (Examen d’office de la rétention), 8 novembre 2022, aff. jointes C-704/20 et C-39/21', 'formation de jugement et points à vérifier dans l’arrêt'),
+    ('CJUE-KADZOEV', 'C.J.U.E. (gde ch.), arrêt Kadzoev, 30 novembre 2009, aff. C-357/09 PPU', 'formation de jugement et points à vérifier dans l’arrêt'),
+    ('MA-BELGIQUE-2020', 'Cour eur. D.H., arrêt M.A. c. Belgique, 27 octobre 2020, req. n° 19656/18', 'paragraphes à vérifier dans l’arrêt'),
+    ('FG-SUEDE', 'Cour eur. D.H. (Gde Ch.), arrêt F.G. c. Suède, 23 mars 2016, req. n° 43611/11', 'paragraphes à vérifier dans l’arrêt'),
+    # 1.2.2 : la loi du 15 décembre 1980 est modifiée par les deux lois du 12 novembre 2026
+    ("LOI1980", None, "oui (modifiée par la loi du 16 juin 2026)"),
+    # 1.2.1 : référence au Recueil ajoutée pour Costa c. E.N.E.L.
+    ('COSTA-ENEL', 'C.J.C.E., 15 juillet 1964, Costa c. E.N.E.L., aff. 6/64, cité par J. Salmon (dir.), Dictionnaire de droit international public, Bruxelles, Bruylant, 2001, v° « Effet direct », p. 413', ''),
 ]
 
 
@@ -1137,7 +1303,7 @@ def _migrer_references(c, defaut):
         os.replace(tmp, c)
 
 
-BIB_VERSION = 15  # à augmenter quand les blocs par défaut changent
+BIB_VERSION = 17  # à augmenter quand les blocs par défaut changent
 
 
 def _empreinte(chemin):
